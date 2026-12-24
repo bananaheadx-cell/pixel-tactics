@@ -558,6 +558,31 @@ header{flex:none;flex-wrap:nowrap;margin:0;position:relative;z-index:12}
 @media(prefers-reduced-motion:reduce){.stg button.cur,#panelBox{animation:none}}
 @media(max-width:900px){#boardWrap{clip-path:none!important}#overlay{position:fixed;z-index:40;background:rgba(20,12,32,.55)}}
 .ucard.dim{opacity:1;filter:grayscale(.75) brightness(.72)}.shopItem.sold{opacity:1;filter:grayscale(.7) brightness(.8)}.skB:disabled{opacity:1}
+/* ── V1.4 ปุ่มใหญ่ขึ้น ── */
+.btn,.gbtn,.chip,.seg button{background-image:linear-gradient(rgba(255,255,255,.3) 0 46%,transparent 46%)}
+.btn{min-height:46px;font-size:15.5px;padding:8px 15px 11px;box-shadow:inset 0 3px 0 rgba(255,255,255,.6),inset 0 -5px 0 rgba(36,26,48,.24)}
+.btn.main{background-color:#2e8b43;color:#fff;background-image:linear-gradient(rgba(255,255,255,.1) 0 46%,transparent 46%)}.btn.red{background-color:#c0303a;color:#fff;background-image:linear-gradient(rgba(255,255,255,.1) 0 46%,transparent 46%)}#btnStart.risk{background-color:#b9501f}
+.btn:disabled{background-image:none}
+.btn.sm{min-height:40px;font-size:14px;padding:5px 12px 8px}.seg button{min-height:44px;font-size:14.5px}.seg button.on{background-color:#ffc94a}
+.flt input,.flt select,.chapRow select,.tinfo input{min-height:44px}.dock .btn{min-height:46px}.dock{width:142px}.toolbar .btn{min-height:50px}.topbar .chip{min-height:40px}.pgr .btn{min-width:76px;min-height:44px}.dkEnd{justify-content:flex-end}#btnVer{min-height:32px;min-width:52px}
+.term{position:relative}.term::after{content:'';position:absolute;inset:-11px -5px}
+.fav{width:42px;height:40px;display:flex;align-items:flex-start;justify-content:flex-end;padding:5px 6px;font-size:16px;line-height:1}.fav .ic{width:20px;height:20px}.fav:not(.on){opacity:.38;filter:grayscale(1)}.fav:not(.on):hover{opacity:.8}
+.ucard.chosen{background:#ffe27a;box-shadow:inset 0 0 0 4px #e08a1c}.ucard .ui small,.ucard .hint{color:#5c4a3c}
+.cvInfo{justify-content:flex-start}.cvInfo [data-a=cvgo]{flex:none}.cvD{opacity:.8}.cvD.on{opacity:1}
+body:has(#battleView.hide) #btnSpeed{display:none}
+.unit.picked{filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 0 5px #ffc400);animation:pickGlow .6s steps(2) infinite alternate}@keyframes pickGlow{to{filter:drop-shadow(2px 0 0 #ffe14a) drop-shadow(-2px 0 0 #ffe14a) drop-shadow(0 2px 0 #ffe14a) drop-shadow(0 -2px 0 #ffe14a) drop-shadow(0 0 9px #ffc400)}}
+#askBox{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(20,12,32,.72)}.abIn{width:min(420px,100%);background:var(--paper);color:var(--ink);border:4px solid var(--ink);clip-path:var(--nc);padding:18px 18px 20px;text-align:center;box-shadow:inset 0 -6px 0 rgba(168,106,60,.25)}.abIn h3{margin:0 0 6px;font-size:21px}.abIn p{margin:0 0 16px;font-size:15.5px;line-height:1.55}.abRow{display:flex;gap:14px}.abRow .btn{flex:1;min-height:52px}
+.pin.tight{gap:5px}.pin.tight .hint:not(.keep),.pin.tight .cvD svg,.pin.tight .cvD small{display:none}.pin.tight .cvTop{grid-template-rows:minmax(50px,1fr) auto}.pin.tight .col{gap:5px}
+.weak b{display:block!important;font-size:13px}
+.iIn.c3 .iPow,.iIn.c3 .weak,.iIn.c3 .trs{display:none}
+@media(max-width:900px){.dock{width:auto}.dock .btn{min-height:54px;font-size:13px}.btn.sm{min-height:44px}
+ #btnAcc,#btnSnd,.phead .back{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;gap:1px;min-width:48px}#btnAcc::after{content:'บัญชี';font-size:11px}#btnSnd::after{content:'เสียง';font-size:11px}.phead .back::after{content:'เมือง';font-size:11.5px}.topbar .chip{min-height:44px}
+ .tentTwo>.col:first-child{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 10px;align-items:center}.tentTwo>.col:first-child>.seg,.tentTwo .bonus{grid-column:1/-1}.tentTwo>.col:first-child>.row{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0}.tentTwo>.col:first-child>.row .btn{padding:4px 4px 7px}.tentTwo>.col:first-child>.row .btn:first-child,.tentTwo>.col:first-child>.row .btn:last-child{grid-column:1/-1}
+ .tight .bonus{height:60px;overflow:hidden}.tight .bonus>:nth-child(n+3){display:none}.tight .tgrid{--c:54px}.tight .keep{font-size:12.5px;padding-block:2px}.tight .mergeRow .ucard{min-height:0}.tight .mergeRow .ucard svg{width:44px;height:40px}.tight .fltBarS,.tight .flt input{display:none}
+ .toolbar .btn{font-size:14px}.iTop{display:grid;grid-template-columns:1fr auto;gap:6px}.iTop .seg{grid-column:1/-1}.iTop .gold:last-child{grid-column:1/-1}.iTop .btn{font-size:14px;padding-inline:8px}}
+@media(max-width:560px){.seg button{font-size:13.5px;padding:3px 4px 6px}.hPick button{font-size:11px;padding:2px 0 5px}.hPick svg{width:36px;height:33px}.chapRow .btn.sm .lbl{display:inline;font-size:12px}.chapRow .btn.sm{flex-direction:column;padding:2px 6px 6px;line-height:1.1}}
+@media(max-height:480px) and (orientation:landscape){.dock{width:112px}.dock .btn{min-height:0;font-size:12.5px}.toolbar .btn,.toolbar .btn.main{min-height:42px;font-size:13px}.btn.sm,.seg button{min-height:38px}.phead .back{min-height:40px;flex-direction:row}.tight .cvTop{grid-template-columns:minmax(0,.4fr) minmax(0,1fr);grid-template-rows:none}}
+@media(prefers-reduced-motion:reduce){.unit.picked{animation:none}}
 </style>
 </head>
 <body>
@@ -592,9 +617,9 @@ header{flex:none;flex-wrap:nowrap;margin:0;position:relative;z-index:12}
   <div id="townView">
     <nav class="dock" id="dockL" aria-label="สถานที่ในเมือง">
       <button class="btn hot" data-go="battle">🗺️ <span>สนามรบ</span></button><button class="btn" data-go="tower">🗼 <span>หอคอย</span></button><button class="btn" data-go="cave">😈 <span>ถ้ำปีศาจ</span></button>
-      <button class="btn" data-go="tent">🏰 <span>เต็นท์ จัดทัพ</span></button><button class="btn" data-go="tavern">🛒 <span>โรงเตี๊ยม</span></button>
+      <button class="btn" data-go="tent">🏰 <span>จัดทัพ</span></button><button class="btn" data-go="tavern">🛒 <span>โรงเตี๊ยม</span></button>
       <button class="btn" data-go="train">⚒️ <span>ลานฝึก</span></button><button class="btn" data-go="gacha">💎 <span>เรียกทหาร</span></button>
-      <button class="btn" data-go="chest">🎒 <span>หีบ คลังทหาร</span></button><button class="btn" data-go="quest">📜 <span>เควส</span></button>
+      <button class="btn" data-go="chest">🎒 <span>คลังทหาร</span></button><button class="btn" data-go="quest">📜 <span>เควส</span></button>
     </nav>
     <div id="townWrap"><svg id="town" viewBox="0 0 1520 856" xmlns="http://www.w3.org/2000/svg"></svg></div>
     <nav class="dock" id="dockR" aria-label="เมนู">
@@ -602,7 +627,7 @@ header{flex:none;flex-wrap:nowrap;margin:0;position:relative;z-index:12}
       <button class="btn" id="btnRank">🏆 <span>อันดับ</span></button><button class="btn" id="btnFb">💬 <span>ส่งข้อเสนอแนะ</span></button>
       <button class="btn" id="btnAch" data-go="ach">🏅 <span>ความสำเร็จ</span></button><button class="btn" data-go="deco">🎀 <span>ตกแต่งเมือง</span></button>
       <button class="btn gold hide" id="btnFbAll">🔍 <span>ดูข้อเสนอแนะ</span></button>
-      <div id="authBar"></div><div class="dkEnd"><a href="#" id="btnReset">เริ่มเกมใหม่</a><button id="btnVer" title="ประวัติอัปเดต" aria-label="ประวัติอัปเดต">V1.3</button></div>
+      <div id="authBar"></div><div class="dkEnd"><button id="btnVer" title="ประวัติอัปเดต" aria-label="ประวัติอัปเดต">V1.3</button></div>
     </nav>
   </div>
 
@@ -622,7 +647,7 @@ header{flex:none;flex-wrap:nowrap;margin:0;position:relative;z-index:12}
     <div class="toolbar" id="deployBtns">
       <button class="btn" id="btnTown">🏰 กลับเมือง</button>
       <button class="btn gold" id="btnAuto">🤖 ออโต้: ปิด</button>
-      <button class="btn gold" id="btnAutoNext">🔁 เล่นต่ออัตโนมัติ: ปิด</button>
+      <button class="btn gold" id="btnAutoNext">🔁 ไปต่อเอง: ปิด</button>
       <button class="btn" id="btnUndo">↩️ ย้อนการจัดทัพ</button>
       <button class="btn main" id="btnStart">⚔️ เริ่มการต่อสู้</button>
       <div class="counter">ทหาร <b id="cnt">0</b> / 6 · ลากเพื่อย้ายที่</div>
@@ -1657,7 +1682,8 @@ function renderTiles(){
       t.g.style.opacity = (S.phase==='deploy' && side!==S.deploySide && S.mode!=='bot' && S.mode!=='adv') ? .55 : 1;
     }
   });
-  views.forEach(v=>v.sel.style.display = S.attacker===v.u ? '' : 'none');
+  views.forEach(v=>{ const on=S.attacker===v.u; v.sel.style.display=on?'':'none'; v.g.classList.toggle('picked',on); });
+  if(S.phase==='battle'&&S.attacker) SIDES.forEach(sd=>S.g[sd].forEach((row,r)=>row.forEach((u,c)=>{ if(u&&u===S.attacker) mark(sd,r,c,'#ffe14a'); })));
 }
 
 function onRightCell(side,r,c){
@@ -1682,9 +1708,9 @@ function onCell(side,r,c){
     if(S.attacker===u){ S.attacker=null; renderTiles(); return setTurnBanner(); }
     S.attacker=u; sfx('pick'); renderTiles();
     const T=UNIT_TYPES[u.type];
-    setBanner(`🎯 ${nameOf(u)} — ${T.ds}${T.heal?' (คลิกตัวเองเพื่อฮีลตัวเองได้)':''}`, me);
+    setBanner(`🎯 ${nameOf(u)} — ${T.ds}${T.heal?' (แตะตัวเองเพื่อฮีลตัวเองได้)':''}`, me);
   }else{
-    if(!S.attacker) return setBanner('⚠️ คลิกยูนิตของคุณก่อน แล้วค่อยเลือกเป้าหมาย', me);
+    if(!S.attacker) return setBanner('⚠️ แตะยูนิตของคุณก่อน แล้วค่อยเลือกเป้าหมาย', me);
     doAction({kind:'attack', from:S.attacker, r, c});
   }
 }
@@ -1706,7 +1732,7 @@ function deployClick(side,r,c){
   if(g[r][c]){
     if(g[r][c].boss) return;
     S.selected={side,r,c}; S.pick=null; sfx('pick');
-    setBanner(`📍 เลือก ${nameOf(g[r][c])} (${coord(r,c)}) — คลิกช่องอื่นเพื่อย้าย/สลับ`, side);
+    setBanner(`📍 เลือก ${nameOf(g[r][c])} (${coord(r,c)}) — แตะช่องอื่นเพื่อย้าย/สลับ`, side);
     return renderAll();
   }
   setBanner('💡 คลิกทหารบนกระดานเพื่อย้ายตำแหน่ง · เพิ่ม/ถอดทหารได้ที่เต๊นท์ทหาร', side);
@@ -2258,15 +2284,15 @@ const questReady=()=>G.quests.list.filter(q=>q.prog>=q.n&&!q.claimed).length;
    10) TOWN (pixel-art SVG)
    ════════════════════════════════════════════════════════════ */
 const BUILDINGS=[
-  {k:'gacha',  name:'ลานเรียกทหาร', desc:'ใช้คริสตัลเรียกฮีโร่และทหาร'},
+  {k:'gacha',  name:'เรียกทหาร', desc:'ใช้คริสตัลเรียกฮีโร่และทหาร'},
   {k:'tavern', name:'โรงเตี๊ยม', desc:'ซื้อทหาร'},
   {k:'battle', name:'สนามรบ', desc:'ตะลุยด่าน'},
   {k:'tower',  name:'หอคอย', desc:'ปีนไปเรื่อยๆ ไม่มีชั้นสุดท้าย'},
   {k:'cave',   name:'ถ้ำปีศาจ', desc:'บอสยักษ์ประจำวัน วันละ 5 ครั้ง'},
-  {k:'tent',   name:'เต๊นท์ทหาร', desc:'จัดทัพ · preset'},
-  {k:'chest',  name:'หีบ', desc:'คลังทหาร · แลกคริสตัล · สมุดสะสม'},
+  {k:'tent',   name:'จัดทัพ', desc:'เต็นท์ทหาร · เก็บได้ 3 ทัพ'},
+  {k:'chest',  name:'คลังทหาร', desc:'หีบ · แลกคริสตัล · สมุดสะสม'},
   {k:'train',  name:'ลานฝึก', desc:'ผสมดาว · เสริมแกร่ง · ทักษะ'},
-  {k:'quest',  name:'กระดานเควส', desc:'ภารกิจรายวัน'},
+  {k:'quest',  name:'เควส', desc:'ภารกิจรายวัน'},
 ];
 let TOWN_CLOUDS=[], TOWN_ROOT=null, TOWN_LAYERS=[], TOWN_MID=false;
 function buildTown(){
@@ -2388,7 +2414,7 @@ $('town').addEventListener('mouseleave',()=>townHover());
    11) PANELS
    ════════════════════════════════════════════════════════════ */
 let PANEL=null;
-function openPanel(k){ PANEL=k; PAGES={}; hideTerm(); if(k==='gacha') secretCry(); FLT={...FLT0}; EX.ask=EX.old=false; TRAIN.warn=TRAIN.low=false; GACHA.res=null; sfx('pick'); $('panel').classList.add('show'); renderPanel(); }
+function openPanel(k){ PANEL=k; TENT.unit=TENT.pick=null; PAGES={}; hideTerm(); if(k==='gacha') secretCry(); FLT={...FLT0}; EX.ask=EX.old=false; TRAIN.warn=TRAIN.low=false; GACHA.res=null; sfx('pick'); $('panel').classList.add('show'); renderPanel(); }
 function closePanel(){ PANEL=null; $('panelBg').dataset.k=''; hideTerm(); $('panel').classList.remove('show'); renderTown(); }
 /* ── ฉากเต็มจอ: แบ่งหน้าให้พอดีจอแทนการเลื่อน ──
    .pg = ตะแกรงที่กินที่ที่เหลือ ถ้าของเกินจะขึ้นปุ่มพลิกหน้า · ถ้าส่วนอื่นยังล้น จะย่อทั้งหน้าลงทีละนิด */
@@ -2405,12 +2431,13 @@ function paginate(el){
   const p=document.createElement('div'); p.className='pgr'; p.innerHTML=`<button class="btn sm" data-pgd="-1" aria-label="หน้าก่อน">${ARW(-1)}</button><b></b><button class="btn sm" data-pgd="1" aria-label="หน้าถัดไป">${ARW(1)}</button>`; el.after(p);
   const rows=Math.max(1,Math.floor((H()+gap+1)/(rowH+gap))), per=rows*cols, n=Math.ceil(it.length/per), k=pgKey(el), at=PAGES[k]=Math.max(0,Math.min(n-1,PAGES[k]||0));
   it.forEach((x,i)=>{ if(i<at*per||i>=(at+1)*per) x.style.display='none'; }); p.children[1].textContent=`${at+1} / ${n}`; p.children[0].disabled=!at; p.children[2].disabled=at>=n-1; el._pg={k,n};
-  return rowH<=H()+1&&rows>=Math.min(need,+el.dataset.min||1);
+  return rowH<=H()+1&&rows>=Math.min(need,el.closest('.tight')?1:+el.dataset.min||1);
 }
 function fitPanel(){
   const b=$('panelBox').querySelector('.pbody'), pin=b?.firstElementChild; if(!pin||!PANEL) return; emoWalk($('panelBox'));
-  const pages=[...pin.querySelectorAll('.pg')], cols=[pin,...pin.querySelectorAll('.col,.hInfo,.fbCard,.pull')]; pin.style.zoom=''; const W=b.clientWidth, H=b.clientHeight;
-  for(const z of [...(W>=1500&&H>=800?[Math.min(1.7,W/1450,H/680)]:[]),1,.94,.88,.82,.76,.7,.64,.58,.52,.46]){
+  const pages=[...pin.querySelectorAll('.pg')], cols=[pin,...pin.querySelectorAll('.col,.hInfo,.fbCard,.pull,.cvInfo')]; pin.style.zoom=''; const W=b.clientWidth, H=b.clientHeight;
+  for(let z of [...(W>=1500&&H>=800?[Math.min(1.7,W/1450,H/680)]:[]),1,0,.94,.88,.82,.76,.7,.64,.58,.52,.46]){
+    if(z>=1) pin.classList.remove('tight'); else pin.classList.add('tight'); if(!z) z=1;   // แน่นไป: ซ่อนของรองก่อน แล้วค่อยย่อ
     pin.style.zoom=z; pin.style.height=H/z+'px'; pin.style.width=Math.min(z>1?1120:1120/Math.max(z,.82),W/z)+'px';
     const ok=pages.map(paginate).every(Boolean); if(ok&&cols.every(c=>c.scrollHeight<=c.clientHeight+1)) break;
   }
@@ -2428,7 +2455,7 @@ function fitBattle(){
   const v=$('battleView'); if(v.classList.contains('hide')) return; const side=getComputedStyle(v).gridTemplateColumns.split(' ').length>1, H=v.clientHeight-$('hud').offsetHeight-$('deployBtns').offsetHeight-12, W=v.clientWidth;
   const w=side?Math.min(W-Math.max(290,W*.23),H/.54):Math.min(W,H*.62/.54); v.style.setProperty('--bw',Math.floor(w)+'px'); fitIntel();
 }
-function fitIntel(){ const o=$('intel'), i=o.firstElementChild; if(!i||o.classList.contains('hide')) return; emoWalk(i); for(const [z,k] of [...(o.clientWidth>400?[[o.clientWidth/330,''],[o.clientWidth/370,'']]:[]),[1,''],[.92,''],[.84,''],[.84,'c1'],[.76,'c1'],[.76,'c1 c2'],[.7,'c1 c2'],[.62,'c1 c2'],[.55,'c1 c2']]){ i.style.zoom=z; i.className='iIn '+k; if(i.getBoundingClientRect().height<=o.getBoundingClientRect().height+1) break; } }
+function fitIntel(){ const o=$('intel'), i=o.firstElementChild; if(!i||o.classList.contains('hide')) return; emoWalk(i); for(const [z,k] of [...(o.clientWidth>400?[[o.clientWidth/330,''],[o.clientWidth/370,'']]:[]),...(innerWidth>900?[[1,''],[.92,''],[.88,'c1'],[.84,'c1 c2'],[.76,'c1 c2'],[.66,'c1 c2 c3']]:[[1,''],[1,'c1'],[1,'c1 c2'],[1,'c1 c2 c3'],[.92,'c1 c2 c3'],[.84,'c1 c2 c3'],[.76,'c1 c2 c3'],[.66,'c1 c2 c3']])]){ i.style.zoom=z; i.className='iIn '+k; if(i.getBoundingClientRect().height<=o.getBoundingClientRect().height+1) break; } }
 let fitT=0; addEventListener('resize',()=>{ cancelAnimationFrame(fitT); fitT=requestAnimationFrame(()=>{ fitTown(); fitBattle(); fitPanel(); }); });
 document.fonts?.ready?.then?.(()=>{ fitTown(); fitBattle(); fitPanel(); });
 /* อีโมจิทุกตัวบนหน้าเว็บ → ไอคอนพิกเซลชุดเดียวกัน (วาดใน art/ui/icons.py) */
@@ -2447,11 +2474,11 @@ function toast(msg){ const t=$('toast'); t.textContent=msg; t.classList.add('sho
 function unitCard(u, extra='', cls=''){
   const s=unitStat(u), need=u.hero&&u.id&&u.star<MAX_STAR?HERO_DUP[u.star-1]:0;
   const tags=presetsUsing(u.id).map(i=>`<span class="tag">ทัพ ${i+1}</span>`).join('');
-  return `<div class="ucard ${u.hero?'hero':''} ${cls}" data-id="${u.id||''}">${u.id?`<button class="fav ${u.fav?'on':''}" data-fav="${u.id}" aria-pressed="${!!u.fav}" aria-label="ติดดาวตัวโปรด" title="ติดดาว: อยู่หน้าสุด ขาย แลก ส่งสงคราม หรือใช้ผสมไม่ได้">★</button>`:''}${uIcon(u)}<div class="ui"><div class="nm">${ICON[u.type]} ${uName(u)}</div>
+  return `<div class="ucard ${u.hero?'hero':''} ${cls}" data-id="${u.id||''}">${u.id?`<button class="fav ${u.fav?'on':''}" data-fav="${u.id}" aria-pressed="${!!u.fav}" aria-label="ล็อกตัวโปรด" title="ล็อก: อยู่หน้าสุด ขาย แลก ส่งสงคราม หรือใช้ผสมไม่ได้">🔒</button>`:''}${uIcon(u)}<div class="ui"><div class="nm">${ICON[u.type]} ${uName(u)}</div>
     <div class="stars s${u.star}">${stars(u.star)}</div><div class="st">❤ <span class="${u.boost?'gr':''}">${s.hp}</span> · ⚔ <span class="${u.boost?'gr':''}">${s.atk}</span></div>${need?`<div class="st">ตัวซ้ำ ${u.dup||0}/${need}</div>`:''}${tags}${extra}</div></div>`;
 }
 /* ติดดาว: จับก่อนตัวการ์ด ไม่ให้กลายเป็นเลือกหรือลาก */
-['pointerdown','click'].forEach(ev=>document.addEventListener(ev,e=>{ const b=e.target.closest?.('[data-fav]'); if(!b) return; e.stopPropagation(); if(ev!=='click') return; const u=unitById(+b.dataset.fav); if(!u) return; if(u.fav) delete u.fav; else u.fav=1; EX.sel.delete(u.id); sfx('pick'); toast(u.fav?`★ ติดดาว ${uName(u)} แล้ว จะไม่ถูกขาย แลก ส่งสงคราม หรือใช้ผสม`:`เอาดาวออกจาก ${uName(u)} แล้ว`); save(); renderPanel(); },true));
+['pointerdown','click'].forEach(ev=>document.addEventListener(ev,e=>{ const b=e.target.closest?.('[data-fav]'); if(!b) return; e.stopPropagation(); if(ev!=='click') return; const u=unitById(+b.dataset.fav); if(!u) return; if(u.fav) delete u.fav; else u.fav=1; EX.sel.delete(u.id); sfx('pick'); toast(u.fav?`🔒 ล็อก ${uName(u)} แล้ว จะไม่ถูกขาย แลก ส่งสงคราม หรือใช้ผสม`:`ปลดล็อก ${uName(u)} แล้ว`); save(); renderPanel(); },true));
 function renderPanel(){
   const k=PANEL; if(!k) return; dragEnd();
   const B=BUILDINGS.find(b=>b.k===k)||EXTRA_PANELS[k];
@@ -2606,28 +2633,29 @@ function placeArmy(us){
 }
 
 /* ── เต๊นท์ทหาร ── */
-let TENT={p:0, pick:null};
+let TENT={p:0, pick:null, unit:null};
 function tentHTML(){
   const P=G.presets[TENT.p];
-  const tabs=G.presets.map((p,i)=>`<button class="${TENT.p===i?'on':''}" data-a="tp" data-v="${i}">${p.name}${G.active===i?' ⭐':''}</button>`).join('');
+  const tabs=G.presets.map((p,i)=>`<button class="${TENT.p===i?'on':''}" data-a="tp" data-v="${i}">${p.name}${G.active===i?' · ออกรบ':''}</button>`).join('');
   let grid='';
   for(let r=0;r<N;r++) for(let c=0;c<N;c++){
     const id=P.slots[r+','+c], u=id&&unitById(id);
-    grid+=`<button class="cell ${c===2?'front':''} ${u&&u.hero?'hero':''} ${TENT.pick===r+','+c?'sel':''}" data-a="tc" data-v="${r},${c}"${u?` data-id="${u.id}"`:''}>${u?uIcon(u)+`<span class="cs s${u.star}">${stars(u.star)}</span>`:'<span class="emp">+</span>'}</button>`;
+    grid+=`<button class="cell ${c===2?'front':''} ${u&&u.hero?'hero':''} ${TENT.pick===r+','+c?'sel':''} ${TENT.unit?'can':''}" data-a="tc" data-v="${r},${c}"${u?` data-id="${u.id}"`:''}>${u?uIcon(u)+`<span class="cs s${u.star}">${stars(u.star)}</span>`:'<span class="emp">+</span>'}</button>`;
   }
   const types=Object.values(P.slots).map(id=>unitById(id)?.type).filter(Boolean);
   return `<div class="two tentTwo"><div class="col"><div class="seg">${tabs}</div>
    <div class="gwrap"><div class="tgrid">${grid}</div></div>
-   <div class="row"><button class="btn sm gold" data-a="auto" ${G.roster.length?'':'disabled'}>🤖 จัดอัตโนมัติ</button><button class="btn sm" data-a="undo" ${undoStack(TENT.p).length?'':'disabled'}>↩️ ย้อน</button><button class="btn sm" data-a="pclr">🧹 ล้าง</button><button class="btn sm ${G.active===TENT.p?'':'main'}" data-a="pact" ${G.active===TENT.p?'disabled':''}>${G.active===TENT.p?'⭐ ใช้ออกรบอยู่':'⭐ ใช้ทัพนี้'}</button></div>
+   <div class="row"><button class="btn sm gold" data-a="auto" ${G.roster.length?'':'disabled'}>🤖 จัดอัตโนมัติ</button><button class="btn sm" data-a="undo" ${undoStack(TENT.p).length?'':'disabled'}>↩️ ย้อน</button><button class="btn sm" data-a="pclr">🧹 ล้าง</button><button class="btn sm ${G.active===TENT.p?'':'main'}" data-a="pact" ${G.active===TENT.p?'disabled':''}>${G.active===TENT.p?'✔ ทัพนี้ออกรบอยู่':'⚔️ ใช้ทัพนี้ออกรบ'}</button></div>
    <div class="bonus" id="bonusBox">${bonusHTML(P.slots)}</div></div>
    <div class="col tentTop"><div class="row tinfo" style="justify-content:flex-start;flex-wrap:nowrap"><input id="pname" value="${esc(P.name)}" maxlength="12" aria-label="ชื่อทัพ"><button class="btn sm" data-a="pren">เปลี่ยนชื่อ</button><p class="hint">ทหาร ${types.length}/${MAX_UNITS}</p></div>
-   ${fltBar(true)}<p class="hint">${TENT.pick?'เลือกช่องแล้ว แตะทหารเพื่อใส่ หรือแตะช่องอื่นเพื่อย้าย':'ลากทหารลงตาราง ขวาสุดคือแนวหน้า ลากออกเพื่อถอด (มือถือแตะค้างแล้วลาก)'}</p><div class="pg" id="fltGrid" data-min="2">${GRID.tent()}</div></div></div>`;
+   ${fltBar(true)}<p class="hint keep">${TENT.unit?'แตะช่องที่อยากวาง · แตะทหารตัวเดิมเพื่อยกเลิก':TENT.pick?'เลือกช่องแล้ว แตะทหารเพื่อใส่ หรือแตะช่องอื่นเพื่อย้าย':'แตะทหารแล้วแตะช่อง หรือลากลงตาราง · ขวาสุดคือแนวหน้า · แตะ 2 ครั้งเพื่อถอด'}</p><div class="pg" id="fltGrid" data-min="2">${GRID.tent()}</div></div></div>`;
 }
-ACT.tp=v=>{ TENT.p=+v; TENT.pick=null; };
+ACT.tp=v=>{ TENT.p=+v; TENT.pick=TENT.unit=null; };
 ACT.pact=()=>{ G.active=TENT.p; toast('ตั้ง '+G.presets[TENT.p].name+' เป็นทัพออกรบ'); };
-ACT.pclr=()=>{ setSlots(TENT.p,{}); TENT.pick=null; };
+ACT.pclr=()=>{ setSlots(TENT.p,{}); TENT.pick=TENT.unit=null; };
 ACT.pren=()=>{ const v=$('pname').value.trim(); if(v) G.presets[TENT.p].name=v.slice(0,12); };
 ACT.tc=v=>{
+  if(TENT.unit){ const sl=G.presets[TENT.p].slots, id=TENT.unit, next=moveSlots(sl,{id},v); TENT.unit=null; if(next){ setSlots(TENT.p,next); sfx('pick'); } else toast(whyNot(sl,id)); return; }
   const sl=G.presets[TENT.p].slots, k=TENT.pick;
   if(!k){ TENT.pick=v; return; }
   TENT.pick=null;
@@ -2635,10 +2663,11 @@ ACT.tc=v=>{
   const from=sl[k]!==undefined?k:v, to=from===k?v:k;
   if(sl[from]!==undefined) setSlots(TENT.p,moveSlots(sl,{k:from,id:sl[from]},to));
 };
-ACT.undo=()=>{ TENT.pick=null; if(undoArmy(TENT.p)) sfx('pick'); };
-ACT.auto=()=>{ TENT.pick=null; const ok=setSlots(TENT.p,bestArmy(G.roster)); sfx('pick'); toast(ok?'จัดทัพให้แล้ว กดย้อนกลับได้ถ้าไม่ชอบ':'ทัพนี้ดีที่สุดเท่าที่มีแล้ว'); };
+ACT.undo=()=>{ TENT.pick=TENT.unit=null; if(undoArmy(TENT.p)) sfx('pick'); };
+ACT.auto=()=>{ TENT.pick=TENT.unit=null; const ok=setSlots(TENT.p,bestArmy(G.roster)); sfx('pick'); toast(ok?'จัดทัพให้แล้ว กดย้อนกลับได้ถ้าไม่ชอบ':'ทัพนี้ดีที่สุดเท่าที่มีแล้ว'); };
 $('panelBox').addEventListener('click',e=>{
-  if(PANEL!=='tent'||!TENT.pick) return;
+  if(PANEL!=='tent') return;
+  if(!TENT.pick){ const b=e.target.closest('.ucard.bench'); if(b){ const id=+b.dataset.id; TENT.unit=TENT.unit===id?null:id; sfx('pick'); renderPanel(); } return; }
   const c=e.target.closest('.ucard.pickable'); if(!c) return;
   const P=G.presets[TENT.p], id=+c.dataset.id;
   const next=moveSlots(P.slots,{id},TENT.pick); if(!next){ toast(whyNot(P.slots,id)); return; }
@@ -2680,7 +2709,8 @@ ACT.buse=()=>{ const u=boostUs(); if(!u?.roll) return; u.boost=u.roll; delete u.
 ACT.gsk=t=>{ const n=gsk(t); if(n>=3||G.skills[t]<=n||G.gold<GSK_COST[n]) return; G.gold-=GSK_COST[n]; G.gsk[t]=n+1; sfx('merge'); toast(`${UNIT_TYPES[t].name}: ${GSK_TXT[n]}`); };
 const gskBtn=t=>{ const n=gsk(t), c=GSK_COST[n]; return `<button class="skB gold ${n>=3?'got':''}" data-a="gsk" data-v="${t}" ${n<3&&G.skills[t]>n&&G.gold>=c?'':'disabled'}><small>ขั้นทอง ${n}/3${n<3?G.skills[t]>n?` · 💰${c.toLocaleString()}`:` · ต้องมีขั้น ${n+1} ก่อน`:' ✓'}</small>${n<3?GSK_TXT[n]:'เลือด โจมตี คริ ครบแล้ว'}</button>`; };
 ACT.skill=t=>{ const lv=G.skills[t]; if(lv>=3||skillFree()<SKILL_COST[lv]) return; G.skills[t]=lv+1; sfx('merge'); toast(`${UNIT_TYPES[t].name}: ${skillText(t,lv)}`); };
-ACT.skreset=()=>{ if(G.gold<SKILL_RESET||!skillSpent()) return; G.gold-=SKILL_RESET; ORDER.forEach(t=>G.skills[t]=0); sfx('coin'); toast('คืนแต้มทักษะทั้งหมดแล้ว'); };
+ACT.skreset=()=>{ if(G.gold<SKILL_RESET||!skillSpent()) return; askAct('คืนแต้มทักษะทั้งหมด?',`ใช้ 💰${SKILL_RESET} แล้วเลือกทักษะใหม่ได้`,'คืนแต้ม',skResetGo,false); };
+const skResetGo=()=>{ G.gold-=SKILL_RESET; ORDER.forEach(t=>G.skills[t]=0); sfx('coin'); toast('คืนแต้มทักษะทั้งหมดแล้ว'); };
 function mergeTarget(a,b){ return a&&b&&!a.hero&&!b.hero&&a.id!==b.id&&a.type===b.type&&a.star===b.star&&a.star<MAX_STAR&&!(a.fav&&b.fav); }
 function doMerge(a,b){
   const cost=mergeCost(a.star); if(G.gold<cost) return false;
@@ -2706,7 +2736,7 @@ function trainHTML(){
   const [a,b]=sel, ok=mergeTarget(a,b);
   const slot=u=>u?unitCard(u):'<div class="ucard empty">เลือกทหาร</div>';
   const res= a? unitCard({type:a.type,star:Math.min(MAX_STAR,a.star+1),boost:bestBoost(a,b)},'','preview') : '<div class="ucard empty">?</div>';
-  return tabs+`<div class="two"><div class="col"><p class="hint">อาชีพเดียวกัน ดาวเท่ากัน 2 ตัว รวมเป็นดาว +1${a?.fav&&b?.fav?' · <b>สองตัวนี้ติดดาวทั้งคู่ เอาดาวออกก่อนตัวหนึ่ง</b>':''}</p>
+  return tabs+`<div class="two"><div class="col"><p class="hint">อาชีพเดียวกัน ดาวเท่ากัน 2 ตัว รวมเป็นดาว +1${a?.fav&&b?.fav?' · <b>สองตัวนี้ล็อกทั้งคู่ ปลดล็อกก่อนตัวหนึ่ง</b>':''}</p>
    <div class="mergeRow">${slot(a)}<b>+</b>${slot(b)}<b>=</b>${res}</div>
    <div class="row"><button class="btn main" data-a="merge" ${ok&&G.gold>=mergeCost(a.star)?'':'disabled'}>⚒️ ผสม ${ok?'💰'+mergeCost(a.star):''}</button><button class="btn" data-a="tclr" ${sel.length?'':'disabled'}>ยกเลิก</button>${ok?lack(mergeCost(a.star)):''}</div>
    <div class="row"><button class="btn gold" data-a="automerge" ${ready.length?'':'disabled'}>🤖 ผสมอัตโนมัติ (${ready.reduce((s,g)=>s+Math.floor(g.length/2),0)} คู่)</button></div>
@@ -2723,7 +2753,8 @@ $('panelBox').addEventListener('click',e=>{
 });
 ACT.tclr=()=>{ TRAIN.sel=[]; };
 ACT.merge=()=>{ const [a,b]=TRAIN.sel.map(unitById); if(!mergeTarget(a,b)) return; const k=doMerge(a,b); if(k){ sfx('merge'); toast(`ได้ ${UNIT_TYPES[k.type].name} ${stars(k.star)}!`); } TRAIN.sel=[]; };
-ACT.automerge=()=>{
+ACT.automerge=()=>{ const m={}; soldiers().forEach(u=>{ if(u.star<MAX_STAR&&!u.fav){ const k=u.type+u.star; m[k]=(m[k]||0)+1; } }); const n=Object.values(m).reduce((a,v)=>a+(v>>1),0); if(!n) return toast('ไม่มีคู่ให้ผสม'); askAct('⚒️ ผสมทุกคู่เลย?',`ตอนนี้มี ${n} คู่ จะผสมต่อเนื่องจนหมดคู่หรือเงินหมด รวมทหารที่อยู่ในทัพด้วย และย้อนกลับไม่ได้ · ตัวที่ล็อกไว้ไม่ถูกใช้`,'ผสมเลย',autoMergeGo,false); };
+const autoMergeGo=()=>{
   let n=0, loop=true;
   while(loop){ loop=false;
     for(const s of [1,2,3,4]) for(const t of ORDER){
@@ -2743,11 +2774,12 @@ const warReady=()=>{ ensureWar(); return G.war.list.filter(w=>!w.done&&warUnits(
 const prizeText=q=>[q.gold?`💰${q.gold}`:'',q.cry?`💎${q.cry}`:'',q.tic?`🎫${q.tic}`:''].filter(Boolean).join(' ');
 function warHTML(){
   ensureWar();
-  return `<p class="hint">ใช้ทหารธรรมดาที่ไม่ได้อยู่ในทัพและไม่ได้ติดดาวแลกรางวัล ทหารที่ส่งไปจะไม่กลับมา · งานเปลี่ยนใหม่ทุกวัน · 🎫 = ตั๋วเสริมแกร่งฟรี (มี ${G.item.tic})</p><div class="pg papers" data-pg="war">${G.war.list.map((w,i)=>{ const q=WAR[w.i], us=warUnits(q), ok=us.length>=q.n&&G.roster.length>q.n;
+  return `<p class="hint">ใช้ทหารธรรมดาที่ไม่ได้อยู่ในทัพและไม่ได้ล็อกแลกรางวัล ทหารที่ส่งไปจะไม่กลับมา · งานเปลี่ยนใหม่ทุกวัน · 🎫 = ตั๋วเสริมแกร่งฟรี (มี ${G.item.tic})</p><div class="pg papers" data-pg="war">${G.war.list.map((w,i)=>{ const q=WAR[w.i], us=warUnits(q), ok=us.length>=q.n&&G.roster.length>q.n;
     return `<div class="quest war ${w.done?'done':''}"><div><b>ส่งทหาร <span class="s${q.star}">★${q.star}</span> ${q.n} ตัว</b><div class="warU">${w.done?'':us.map(uIcon).join('')||'<span class="hint">ไม่มีทหารว่างดาวนี้</span>'}</div><span class="hint">พร้อมส่ง ${Math.min(us.length,q.n)}/${q.n} · รางวัล ${prizeText(q)}</span></div>
     <button class="btn ${ok&&!w.done?'main':''}" data-a="war" data-v="${i}" ${ok&&!w.done?'':'disabled'}>${w.done?'ส่งแล้ว':'ส่งเข้าสงคราม'}</button></div>`; }).join('')}</div>`;
 }
-ACT.war=i=>{ ensureWar(); const w=G.war.list[i], q=WAR[w.i], us=warUnits(q); if(w.done||us.length<q.n||G.roster.length<=q.n) return; const ids=new Set(us.map(u=>u.id)); G.roster=G.roster.filter(u=>!ids.has(u.id)); w.done=true;
+ACT.war=i=>{ ensureWar(); const w=G.war.list[i], q=WAR[w.i], us=warUnits(q); if(w.done||us.length<q.n||G.roster.length<=q.n) return; askAct('⚔️ ส่งทหารเข้าสงคราม?',`ทหาร ★${q.star} ${q.n} ตัวจะไม่กลับมา แลกกับ ${prizeText(q)}`,'ส่งเลย',()=>warGo(i)); };
+const warGo=i=>{ ensureWar(); const w=G.war.list[i], q=WAR[w.i], us=warUnits(q); if(w.done||us.length<q.n||G.roster.length<=q.n) return; const ids=new Set(us.map(u=>u.id)); G.roster=G.roster.filter(u=>!ids.has(u.id)); w.done=true;
   G.gold+=q.gold||0; G.stats.goldEarned=(G.stats.goldEarned||0)+(q.gold||0); G.cry+=q.cry||0; G.item.tic+=q.tic||0; G.stats.war=(G.stats.war||0)+1; questProg('war'); sfx('win'); toast(`ทหาร ${q.n} ตัวออกศึกแล้ว ได้ ${prizeText(q)}`); };
 function questHTML(){
   ensureQuests(); const wr=warReady(), tab=`<div class="seg">${[['day','📋 เควสรายวัน'],['war',`⚔️ ส่งทหารเข้าสงคราม${wr?` (${wr})`:''}`]].map(([k,n])=>`<button class="${QTAB===k?'on':''}" data-a="qtab" data-v="${k}">${n}</button>`).join('')}</div>`;
@@ -2934,7 +2966,7 @@ MODES.tower={
       btns=`<button class="btn main" data-e="retry">🔁 เริ่มจากชั้น ${T.cur}</button>`;
     }
     if(S.autoNext&&!win&&S.farm.lose>=3){ S.autoNext=false; S.farm.lose=0; sub+=' · แพ้ 3 รอบ หยุดเล่นอัตโนมัติแล้ว'; }
-    if(S.autoNext){ btns=`<button class="btn" data-e="stopNext">⏸ หยุดเล่นต่ออัตโนมัติ</button>`+btns; clearTimeout(S.autoNextT);
+    if(S.autoNext){ btns=`<button class="btn" data-e="stopNext">⏸ หยุดไปต่อเอง</button>`+btns; clearTimeout(S.autoNextT);
       S.autoNextT=setTimeout(()=>{ if(S.autoNext&&S.phase==='over') autoContinue(); },1800/S.speed); }
     return {sub,btns,reward}; }
 };
@@ -3025,11 +3057,11 @@ MODES.cave={
 };
 function caveHTML(){
   const k=caveKey(), B=CAVE[k], L=caveLv(), best=G.cave.best[k]||0, P=cavePrize(k,L), left=caveLeft(), open=caveOpen();
-  const week=['mon','tue','wed','thu','fri','sat','sun'].map(x=>`<div class="cvD ${x===k?'on':''}" title="${CAVE[x].name}">${iconSVG('cv_'+x,'R')}<b>${CAVE[x].day}</b><small>${CAVE[x].name}</small></div>`).join('');
+  const week=['mon','tue','wed','thu','fri','sat','sun'].map(x=>`<div class="cvD ${x===k?'on':''}" title="${CAVE[x].name}">${iconSVG('cv_'+x,'R')}<b>${x===k?'วันนี้':CAVE[x].day}</b><small>${CAVE[x].name}</small></div>`).join('');
   return modeTabs('cave')+(open?'':`<p class="warn">🔒 ถ้ำปีศาจเปิดเมื่อผ่านบทที่ ${CAVE_OPEN} (${CHAPTERS[CAVE_OPEN-1].name})</p>`)+`<div class="cvTop"><div class="cvPic">${iconSVG('cv_'+k,'R')}</div><div class="cvInfo"><h3>😈 ${B.name}</h3><ul>${B.ds.map(t=>`<li>${t}</li>`).join('')}</ul><p><b>แนะนำ:</b> ${B.need.map(t=>`<span class="tag on">${ICON[t]} ${UNIT_TYPES[t].name}</span>`).join(' ')}<br>${B.tip}</p>
     <div class="cvLv"><button class="btn sm" data-a="cvlv" data-v="-1" ${L>1?'':'disabled'} aria-label="ลดระดับ">${ARW(-1)}</button><b>ระดับ ${L}</b><button class="btn sm" data-a="cvlv" data-v="1" ${L<Math.min(CAVE_MAX,best+1)?'':'disabled'} aria-label="เพิ่มระดับ">${ARW(1)}</button><span>ชนะได้ 💰${P.gold} 💎${P.cry} 🌑${P.shard}</span></div>
     <button class="btn main" data-a="cvgo" ${open&&left?'':'disabled'}>⚔️ ลงถ้ำ (วันนี้เหลือ ${left}/${CAVE_DAY})</button></div></div>
-   <div class="cvWeek">${week}</div><p class="hint">🌑 เศษฮีโร่เงา: มี ${G.item.shard} ชิ้น ครบ ${SHADOW_COST} แลกเรเวนได้ที่ตู้เงา หน้าเรียกทหาร · แพ้ก็ยังได้รางวัลตามเลือดที่ตีได้ · บอสเปลี่ยนทุกเที่ยงคืน</p>${armyPick()}`;
+   <div class="cvWeek" aria-label="บอสประจำวัน">${week}</div><p class="hint">🌑 เศษฮีโร่เงา: มี ${G.item.shard} ชิ้น ครบ ${SHADOW_COST} แลกเรเวนได้ที่ตู้เงา หน้าเรียกทหาร · แพ้ก็ยังได้รางวัลตามเลือดที่ตีได้ · บอสเปลี่ยนทุกเที่ยงคืน</p>${armyPick()}`;
 }
 ACT.cvlv=v=>{ CAVE_LV=caveLv()+ +v; sfx('pick'); };
 ACT.cvgo=()=>{ if(!caveOpen()||!caveLeft()||!needTeam()) return; PANEL=null; $('panel').classList.remove('show'); S.farm={n:0,gold:0,lose:0}; MODES.cave.enter(); };
@@ -3378,7 +3410,7 @@ function heroPoster(t,cur){
    <path fill="#ffd23f" d="M78 138h3v2h3v2h3v2h-3v2h-3v2h-3zM152 138h3v2h3v2h3v2h-3v2h-3v2h-3z"/><g font-family="Kanit,Tahoma,sans-serif" font-weight="800" font-size="7.5" fill="#5a2818" text-anchor="middle">${fig(1,44,0)}${fig(3,120,1)}${fig(5,196,2)}</g></svg>`;
 }
 const skinRow=(t,h)=>`<div class="skins"><small>🎨 ชุดสี (เปลี่ยนแค่หน้าตา)</small><div>${['',...Object.keys(HSKIN)].map(k=>{ const own=!k||G.hown[t+':'+k], cur=(G.hskin[t]||'')===k, K=HSKIN[k]; return `<button class="${cur?'on':''}" data-a="hskin" data-v="${t}:${k}" ${!own&&G.gold<K.cost?'disabled':''} aria-label="ชุด${K?K.name:'เดิม'}">${iconSVG(artName(h),'L',k)}<b>${K?K.name:'เดิม'}</b><small>${cur?'ใส่อยู่':own?'มีแล้ว':'💰'+K.cost.toLocaleString()}</small></button>`; }).join('')}</div></div>`;
-ACT.hskin=v=>{ const [t,k]=v.split(':'), K=HSKIN[k]; if(!heroOf(t)) return; if(K&&!G.hown[v]){ if(G.gold<K.cost) return; G.gold-=K.cost; G.hown[v]=1; sfx('merge'); toast(`ได้ชุด${K.name}ของ ${HEROES[t].name}`); } else sfx('pick'); if(K) G.hskin[t]=k; else delete G.hskin[t]; PEOPLE.forEach(p=>{ if(p) p.frame=''; }); };
+ACT.hskin=(v,_b,sure)=>{ const [t,k]=v.split(':'), K=HSKIN[k]; if(!heroOf(t)) return; if(K&&!G.hown[v]&&sure!==true){ if(G.gold<K.cost) return; return askAct(`ซื้อชุด${K.name}?`,`ชุดของ ${HEROES[t].name} ราคา 💰${K.cost.toLocaleString()} เปลี่ยนแค่หน้าตา`,'ซื้อเลย',()=>ACT.hskin(v,0,true),false); } if(K&&!G.hown[v]){ if(G.gold<K.cost) return; G.gold-=K.cost; G.hown[v]=1; sfx('merge'); toast(`ได้ชุด${K.name}ของ ${HEROES[t].name}`); } else sfx('pick'); if(K) G.hskin[t]=k; else delete G.hskin[t]; PEOPLE.forEach(p=>{ if(p) p.frame=''; }); };
 function pullCard(x,i){
   const c=x.hero?'h':x.star;
   return `<div class="pc r${c}" style="--i:${i}"><div class="pcIn">${x.hero?'<em>ฮีโร่</em>':''}${uIcon(x)}<b>${uName(x)}</b><span class="stars s${x.star}">${stars(x.star)}</span>${x.note?`<small class="nt">${x.note}</small>`:''}${x.full?`<small class="nt">คลังเต็ม แลกเป็น 💎${x.full}</small>`:''}${x.sure?'<small class="nt">ครบการันตี</small>':''}</div></div>`;
@@ -3403,7 +3435,7 @@ function gachaHTML(){
      <div class="pbs">${pullBtn(1)}${pullBtn(10)}<div class="pb"><button class="btn" data-a="gback">กลับหน้าตู้</button></div></div>`}`;
   }
   const rates=[...RATE].reverse().map(r=>`<div class="rt r${r.k}"><div class="ri">${r.k==='h'?iconSVG('hknight1')+iconSVG('harcher1'):iconSVG(['knight','archer','gunner','lancer'][r.k-1]+r.k)}</div><b>${r.p}%</b><span>${r.k==='h'?'ฮีโร่':'ทหาร '+stars(r.k)}</span></div>`).join('');
-  const tabs=`<div class="seg">${[['pull','💎 เรียก'],['hero','👑 ฮีโร่ 7'],['shadow',`🌑 ตู้เงา${G.item.shard>=SHADOW_COST&&(heroOf('raven')?.star||0)<MAX_STAR?` (${Math.floor(G.item.shard/SHADOW_COST)})`:''}`],['rate','🎲 โอกาส']].map(([k,n])=>`<button class="${GACHA.tab===k?'on':''}" data-a="gtab" data-v="${k}">${n}</button>`).join('')}</div>`;
+  const tabs=`<div class="seg">${[['pull','💎 เรียก'],['hero','👑 ฮีโร่ 7'],['shadow',`🌑 ตู้เงา${G.item.shard>=SHADOW_COST&&(heroOf('raven')?.star||0)<MAX_STAR?` (${Math.floor(G.item.shard/SHADOW_COST)})`:''}`],['rate','🎲 อัตราออก']].map(([k,n])=>`<button class="${GACHA.tab===k?'on':''}" data-a="gtab" data-v="${k}">${n}</button>`).join('')}</div>`;
   if(GACHA.tab==='shadow') return tabs+shadowHTML();
   if(GACHA.tab==='rate') return tabs+`<div class="rts">${rates}</div><p class="hint">อาชีพของทหารสุ่มเท่ากันทุกอาชีพ · ทหาร ★5 ได้จากการผสมเท่านั้น · ฮีโร่ที่เพิ่งได้เริ่มที่ ★1 · คริสตัลหาได้ในเกมอย่างเดียว ไม่มีขาย</p>
    <div class="pg mid" style="--w:300px" data-pg="src">${[['ผ่านด่านครั้งแรก',`💎${CRY.first[0]} · บอส 💎${CRY.first[1]}`],['เล่นด่านซ้ำ',`💎${CRY.rep[0]} · บอส 💎${CRY.rep[1]} (วันนี้เหลือ ${cryLeft()}/${CRY.cap})`],['ขึ้นหอคอยชั้นใหม่',`💎${CRY.tower[0]} · ชั้นที่ 10 20 30 ได้ 💎${CRY.tower[1]} · ทุก 50 ชั้นเพิ่ม 💎${TOWER_BIG}`],['ด่านโหมดยากครั้งแรก',`💎${CRY.hard[0]} · บอส 💎${CRY.hard[1]}`],['ชนะดวล',`💎${DUEL.win} (วันละ ${DUEL.day} ครั้ง) · อันดับสัปดาห์สูงสุด 💎${DUEL.prize[0][1]}`],['แลกทหารที่ไม่ใช้',`★1-★5 = 💎${EXCH.join(' / ')} (ที่หีบ)`]].map(([a,b])=>`<div class="stt"><small>${a}</small><b style="font-size:15px">${b}</b></div>`).join('')}</div>`;
@@ -3423,11 +3455,11 @@ let EX={sel:new Set(), ask:false};
 const exSel=()=>soldiers().filter(u=>!u.fav&&EX.sel.has(u.id));
 function exHTML(){
   const L=exSel(), sum=L.reduce((a,u)=>a+exch(u.star),0), risky=EX.old?L:L.filter(riskyEx), olds=oldUnits();
-  if(EX.ask&&L.length) return `<div class="ask"><h3>${EX.old?`♻️ ปลดประจำการทหารเก่า ${L.length} ตัว`:`⚠️ ในนี้มีทหารดาวสูง อยู่ในทัพ หรือเสริมแกร่งแล้ว ${risky.length} ตัว`}</h3><p>${EX.old?'ทุกตัวนี้มีอาชีพเดียวกันที่ดาวสูงกว่าอยู่แล้ว ไม่ได้อยู่ในทัพ และยังไม่เคยเสริมแกร่ง · ':''}แลกแล้วเอาคืนไม่ได้ ตรวจดูอีกครั้งก่อนนะ</p><div class="pg" data-pg="risk" style="height:260px;flex:none">${risky.map(u=>unitCard(u)).join('')}</div>
+  if(EX.ask&&L.length) return `<div class="ask"><h3>${EX.old?`♻️ แลกทหารที่ไม่ได้ใช้ ${L.length} ตัว`:`⚠️ ในนี้มีทหารดาวสูง อยู่ในทัพ หรือเสริมแกร่งแล้ว ${risky.length} ตัว`}</h3><p>${EX.old?'ทุกตัวนี้มีอาชีพเดียวกันที่ดาวสูงกว่าอยู่แล้ว ไม่ได้อยู่ในทัพ และยังไม่เคยเสริมแกร่ง · ':''}แลกแล้วเอาคืนไม่ได้ ตรวจดูอีกครั้งก่อนนะ</p><div class="pg" data-pg="risk" style="height:260px;flex:none">${risky.map(u=>unitCard(u)).join('')}</div>
      <div class="row"><button class="btn" data-a="exno">กลับไปแก้</button><button class="btn main" data-a="exyes">ยืนยันแลก ${L.length} ตัว เป็น 💎${sum}</button></div></div>`;
   const idle=s=>soldiers().filter(u=>u.star===s&&!u.fav&&!presetsUsing(u.id).length);
   return `<p class="hint">แตะทหารที่อยากแลก เลือกได้หลายตัว · ได้คืนตัวละ ${[1,2,3,4,5].map(s=>`★${s} 💎${exch(s)}`).join(' · ')} · ฮีโร่แลกไม่ได้</p>
-   <div class="row" style="justify-content:flex-start">${[1,2].map(s=>`<button class="btn sm" data-a="exq" data-v="${s}" ${idle(s).length?'':'disabled'}>เลือก ★${s} ที่ไม่ได้อยู่ในทัพ (${idle(s).length})</button>`).join('')}<button class="btn sm" data-a="exclr" ${L.length?'':'disabled'}>ล้างที่เลือก</button><button class="btn sm gold" data-a="exold" ${olds.length?'':'disabled'}>♻️ ปลดประจำการทหารเก่า (${olds.length})</button></div>
+   <div class="row" style="justify-content:flex-start">${[1,2].map(s=>`<button class="btn sm" data-a="exq" data-v="${s}" ${idle(s).length?'':'disabled'}>เลือก ★${s} ที่ไม่ได้อยู่ในทัพ (${idle(s).length})</button>`).join('')}<button class="btn sm" data-a="exclr" ${L.length?'':'disabled'}>ล้างที่เลือก</button><button class="btn sm gold" data-a="exold" ${olds.length?'':'disabled'}>♻️ เลือกทหารที่ไม่ได้ใช้ (${olds.length})</button></div>
    <div class="exbar"><b>เลือก ${L.length} ตัว</b><button class="btn main" data-a="exgo" ${L.length?'':'disabled'}>แลกเป็น 💎${sum}</button></div>${fltBar()}<div class="pg" id="fltGrid" data-min="2">${GRID.ex()}</div>`;
 }
 ACT.exq=s=>{ soldiers().forEach(u=>{ if(u.star===+s&&!u.fav&&!presetsUsing(u.id).length) EX.sel.add(u.id); }); };
@@ -3466,8 +3498,8 @@ function fltBar(hero){
 const noUnit=t=>`<p class="hint">${t||'ไม่พบทหารที่ตรงกับที่กรอง'}</p>`;
 const GRID={
   unit:()=>fltApply(G.roster).map(u=>unitCard(u)).join('')||noUnit(),
-  ex:()=>fltApply(soldiers()).map(u=>unitCard(u,u.fav?'<small>★ ติดดาว</small>':`<small class="cr">💎${exch(u.star)}</small>`,u.fav?'dim':(EX.sel.has(u.id)?'chosen ':'')+'pickable2')).join('')||noUnit(),
-  tent:()=>{ const used=new Set(Object.values(G.presets[TENT.p].slots)); return fltApply(G.roster.filter(u=>!used.has(u.id))).map(u=>unitCard(u,'',TENT.pick?'bench pickable':'bench')).join('')||noUnit(G.roster.length>used.size?'':'ทหารทุกตัวอยู่ในทัพแล้ว'); },
+  ex:()=>fltApply(soldiers()).map(u=>unitCard(u,u.fav?'<small>🔒 ล็อกอยู่</small>':`<small class="cr">💎${exch(u.star)}</small>`,u.fav?'dim':(EX.sel.has(u.id)?'chosen ':'')+'pickable2')).join('')||noUnit(),
+  tent:()=>{ const used=new Set(Object.values(G.presets[TENT.p].slots)); return fltApply(G.roster.filter(u=>!used.has(u.id))).map(u=>unitCard(u,'',TENT.pick?'bench pickable':TENT.unit===u.id?'bench chosen':'bench')).join('')||noUnit(G.roster.length>used.size?'':'ทหารทุกตัวอยู่ในทัพแล้ว'); },
   train:()=>TRAIN.tab==='boost'?fltApply(G.roster).map(u=>unitCard(u,u.roll?'<small class="cr">รอเลือกค่า</small>':'',(TRAIN.b===u.id?'chosen ':'')+'pickable2')).join('')||noUnit() : fltApply(soldiers()).map(u=>unitCard(u,'',(TRAIN.sel.includes(u.id)?'chosen ':'')+(u.star>=MAX_STAR?'dim':'pickable2'))).join('')||noUnit(),
 };
 ['input','change'].forEach(ev=>$('panelBox').addEventListener(ev,e=>{ const f=e.target.dataset?.f; if(!f) return; FLT[f]=e.target.value; const g=$('fltGrid'); if(g){ g.innerHTML=GRID[PANEL==='chest'?CHEST_TAB:PANEL](); fitPanel(); } }));
@@ -3522,10 +3554,10 @@ function drawIntel(){
   const n=Object.keys(G.presets[G.active].slots).length;
   const trs=[...new Set(unitsOf('R').map(u=>u.trait).filter(Boolean))];
   box.innerHTML=`<div class="iIn"><div class="iTop"><div class="seg">${G.presets.map((q,i)=>`<button class="${G.active===i?'on':''}" data-i="army" data-v="${i}">${esc(q.name)} (${Object.keys(q.slots).length})</button>`).join('')}</div>
-     <button class="btn gold" data-i="rec" ${INTEL.busy||!G.roster.length?'disabled':''}>${INTEL.busy?'⏳ กำลังลองจัดทัพ...':'🧠 จัดทัพแนะนำสำหรับ'+(S.adv.human?'คู่นี้':'ด่านนี้')+''}</button></div>
+     <button class="btn gold" data-i="rec" ${INTEL.busy||!G.roster.length?'disabled':''}>${INTEL.busy?'⏳ กำลังลองจัดทัพ...':'🧠 จัดทัพแนะนำสำหรับ'+(S.adv.human?'คู่นี้':'ด่านนี้')+''}</button>${weak?'<button class="btn main" data-i="tent">🏰 จัดเอง</button>':''}</div>
    <div class="iPow"><span>เรา <b>${a.toLocaleString()}</b></span><div class="vs" role="img" aria-label="พลังเรา ${a} ศัตรู ${b}"><i style="width:${k}%"></i></div><span><b>${b.toLocaleString()}</b> ศัตรู</span></div>
    <p class="iWin">${wv?'ความอึด':term('win','โอกาสชนะ')} <b class="${p===null||wv?'':p>=70?'hi':p>=35?'md':'lo'}">${!n?'ยังไม่มีทหารในทัพ':p===null?'กำลังคำนวณ...':wv?`คาดว่าถึงราว wave ${Math.max(1,Math.round(r))}`:(p>=98?'มากกว่า 95':p<=2?'น้อยกว่า 5':'ราว '+Math.round(p/5)*5)+'%'}</b> <small>${term('power','พลังรวม')}</small></p>
-   ${weak?`<div class="weak"><b>⚠️ ทัพนี้อ่อนกว่าศัตรูมาก น่าจะแพ้</b><div class="row"><button class="btn sm" data-i="rec" ${INTEL.busy?'disabled':''}>🧠 จัดทัพแนะนำ</button><button class="btn sm main" data-i="tent">🏰 ไปจัดทัพ</button></div></div>`:''}
+   ${weak?`<div class="weak"><b>⚠️ ทัพนี้อ่อนกว่าศัตรูมาก น่าจะแพ้</b></div>`:''}
    ${wonOk||canSkip()?`<div class="row qk">${wonOk?`<button class="btn sm" data-i="won">🏆 ใช้ทัพที่ชนะล่าสุด (${Object.keys(won).length} ตัว)</button>`:''}${canSkip()?`<button class="btn sm gold" data-i="skip" ${skipLeft()?'':'disabled'}>⏩ ข้ามการต่อสู้ (เหลือ ${skipLeft()}/${SKIP_DAY})</button>`:''}</div>`:''}
    ${more.length&&!wv?`<h4>🌊 ทัพเดิมสู้ต่อเนื่อง ${more.length+1} wave</h4><div class="wvs">${more.map((g,i)=>`<div><b>Wave ${i+2}</b>${[...new Set(g.flat().filter(Boolean))].map(u=>`<i class="${u.boss?'bs':''}" title="${nameOf(u)}">${iconSVG(skinOf(u),'R',u.skinVar)}</i>`).join('')}</div>`).join('')}</div>`:''}
    ${S.adv.mode==='cave'?`<h4>😈 ${CAVE[S.adv.k].name}</h4><ul>${CAVE[S.adv.k].ds.map(t=>`<li>${t}</li>`).join('')}<li>🎯 <b>${CAVE[S.adv.k].tip}</b></li></ul>`:''}
@@ -3537,7 +3569,7 @@ const weakArmy=()=>S.phase==='deploy'&&INTEL.rate!==null&&S.adv?.mode!=='endless
 async function runIntel(){
   const sig=INTEL.sig, ok=()=>sig===INTEL.sig&&S.phase==='deploy'; if(!ok()||!unitsOf('L').length) return;
   if(S.adv.mode==='endless'){ const L=armyGrid(G.presets[G.active].slots); let w=0; for(let i=0;i<6;i++){ w+=simFight(L,S.g.R,'hard').waves; await new Promise(r=>setTimeout(r)); if(!ok()) return; } INTEL.rate=w/6; return drawIntel(); }
-  const r=await winRate(armyGrid(G.presets[G.active].slots),S.g.R,aiLevel(),48,ok); if(r===null||!ok()) return; INTEL.rate=r; drawIntel(); $('btnStart').classList.toggle('risk',weakArmy());
+  const r=await winRate(armyGrid(G.presets[G.active].slots),S.g.R,aiLevel(),48,ok); if(r===null||!ok()) return; INTEL.rate=r; drawIntel(); renderAll();
 }
 $('intel').addEventListener('click',async e=>{
   const b=e.target.closest('[data-i]'); if(!b||b.disabled||S.phase!=='deploy'||S.busy) return;
@@ -3620,6 +3652,10 @@ function achHTML(){ const L=[...ACH].sort((a,b)=>{ const s=x=>G.ach[x[0]]?2:achO
 ACT.ach=k=>{ const a=ACH.find(x=>x[0]===k); if(!a||G.ach[k]||!achOk(a)) return; const p=a[5]; G.ach[k]=1; G.gold+=p.gold||0; G.cry+=p.cry||0; G.item.tic+=p.tic||0; G.item.shard+=p.shard||0; sfx('win'); toast(`🏅 ${a[1]}: ได้ ${achPrize(p)}`); };
 /* ── ประวัติอัปเดต: อัปเดตทุกครั้งให้เพิ่มรายการใหม่ไว้บนสุด ── */
 const CHANGELOG=[
+  {v:'1.4', t:'ปุ่มใหม่ กดง่ายขึ้น', L:[
+    ['👆 ปุ่มใหญ่ขึ้น','ทุกหน้ากดง่ายและอ่านชัดขึ้น โดยเฉพาะบนมือถือ'],['⚔️ เห็นตัวที่เลือก','ตัวที่เลือกโจมตีมีขอบสว่างและช่องสีทอง'],['🏰 จัดทัพง่ายขึ้น','แตะทหารแล้วแตะช่องที่อยากวางได้เลย'],
+    ['⚠️ ถามก่อน','ก่อนลบเซฟ ออกจากการต่อสู้ ส่งทหารเข้าสงคราม และผสมทุกคู่'],['🔒 ล็อกตัวโปรด','เปลี่ยนจากดาวเป็นรูปแม่กุญแจ ตัวที่ล็อกไม่ถูกขาย แลก หรือใช้ผสม'],['😈 ถ้ำปีศาจ','ปุ่มลงถ้ำแสดงครบบนมือถือจอเล็ก'],
+  ]},
   {v:'1.3', t:'เรเวน ราชาเงา', L:[
     ['🗡️ ฮีโร่ใหม่ เรเวน ราชาเงา','นักฆ่ามีดคู่ สกิลก้าวเงาวาปไปฟันข้างหลัง ศัตรูที่ล้มลุกขึ้นเป็นเงาช่วยสู้ 2 ตา ลงลานดวลได้ด้วย'],['🌑 ตู้เงา','แลกเรเวนด้วยเศษฮีโร่เงา 100 ชิ้น ที่หน้าเรียกทหาร และดูจำนวนเศษได้ที่แถบบนของเมือง'],['🗺️ ป้ายกลางสนามรบ','บอกด่าน ชื่อด่าน และ Wave ที่กำลังเล่นอยู่'],
     ['★ ติดดาวตัวโปรด','ตัวที่ติดดาวอยู่หน้าสุดเสมอ และไม่ถูกขาย แลก ส่งสงคราม หรือใช้ผสม'],['⚔️ แจ้งเตือนในเมือง','จุดแดงบนปุ่มที่มีของให้รับ บอกเมื่อส่งทหารเข้าสงครามได้หรือค่ายใกล้เต็ม'],['💰 เล่นสะดวกขึ้น','สรุปรางวัลเป็นแถวเดียว ปุ่มเล่นซ้ำหลังชนะ และเตือนก่อนเสริมแกร่งถ้าเงินจะเหลือน้อย'],
@@ -3664,7 +3700,7 @@ MODES.hard={
     }else{ S.farm.lose++; sub='โหมดยากศัตรูครบ 6 ตัวทุกด่าน ลองกดจัดทัพแนะนำ หรืออัปดาวฮีโร่ก่อน'; }
     btns+=`<button class="btn ${win?'gold':''}" data-e="retry">🔁 ${win?'เล่นด่านนี้อีกครั้ง':'ลองอีกครั้ง'}</button>`;
     if(S.autoNext&&!win&&S.farm.lose>=3){ S.autoNext=false; S.farm.lose=0; sub+=' · แพ้ 3 รอบ หยุดเล่นอัตโนมัติแล้ว'; }
-    if(S.autoNext){ S.hardNext=win&&!G.farm?'next':'retry'; btns=`<button class="btn" data-e="stopNext">⏸ หยุดเล่นต่ออัตโนมัติ</button>`+btns; clearTimeout(S.autoNextT); S.autoNextT=setTimeout(()=>{ if(S.autoNext&&S.phase==='over') autoContinue(); },1800/S.speed); }
+    if(S.autoNext){ S.hardNext=win&&!G.farm?'next':'retry'; btns=`<button class="btn" data-e="stopNext">⏸ หยุดไปต่อเอง</button>`+btns; clearTimeout(S.autoNextT); S.autoNextT=setTimeout(()=>{ if(S.autoNext&&S.phase==='over') autoContinue(); },1800/S.speed); }
     return {sub,btns,reward}; }
 };
 let HARD_ON=false, HVIEW=null;
@@ -3714,7 +3750,7 @@ function checkEnd(){
     if(G.farm){ S.farm.n++; S.farm.gold+=gold; S.farm.lose=0; reward+=`<div class="reward"><small>🔁 ฟาร์มแล้ว ${S.farm.n} รอบ รวม 💰${S.farm.gold.toLocaleString()}</small></div>`; }
     if((hasNext||G.farm)&&S.autoNext){
       sub+= G.farm?' · กำลังเล่นด่านนี้ซ้ำ...':' · กำลังไปด่านต่อไป...';
-      btns=`<button class="btn" data-e="stopNext">⏸ ${G.farm?'หยุดฟาร์ม':'หยุดเล่นต่ออัตโนมัติ'}</button>`+btns;
+      btns=`<button class="btn" data-e="stopNext">⏸ ${G.farm?'หยุดฟาร์ม':'หยุดไปต่อเอง'}</button>`+btns;
       clearTimeout(S.autoNextT);
       S.autoNextT=setTimeout(()=>{ if(S.autoNext&&S.phase==='over') autoContinue(); }, 1800/S.speed);
     }
@@ -3798,7 +3834,7 @@ function setBanner(txt, side){ const b=$('banner'); b.textContent=txt; b.classNa
 function setTurnBanner(){
   if(S.phase!=='battle') return;
   const s=S.turn;
-  if(isHuman(s)&&!S.auto) setBanner(`🔵 ตาของคุณ คลิกทหารของคุณ แล้วเลือกเป้าหมายฝั่งตรงข้าม`, s);
+  if(isHuman(s)&&!S.auto) setBanner(`🔵 ตาของคุณ แตะทหารของคุณ แล้วเลือกเป้าหมายฝั่งตรงข้าม`, s);
 }
 function renderTopbar(){
   const sh=n=>innerWidth<=560&&n>=1e4?(n>=1e6?(n/1e6).toFixed(1)+'M':Math.floor(n/1e3)+'k'):n.toLocaleString(); $('gold').textContent=sh(G.gold); $('cry').textContent=sh(G.cry); $('shd').textContent=sh(G.item.shard);   // มือถือ: ย่อเลขหลักหมื่นขึ้นไปให้พอดีแถบ
@@ -3823,17 +3859,17 @@ function renderAll(){
   renderTiles();
   const deploying=S.phase==='deploy';
   $('cnt').textContent=unitsOf('L').length;
-  $('btnAutoNext').textContent=`🔁 ${G.farm&&!S.adv?.mode?'ฟาร์มด่านนี้ซ้ำ':'เล่นต่ออัตโนมัติ'}: ${S.autoNext?'เปิด':'ปิด'}`;
-  $('btnAuto').textContent=`🤖 ออโต้: ${S.auto?'เปิด':'ปิด'}`;
+  $('btnAutoNext').textContent=`🔁 ${G.farm&&!S.adv?.mode?'ฟาร์มซ้ำ':'ไปต่อเอง'}: ${S.autoNext?'เปิด ✔':'ปิด'}`; $('btnAutoNext').classList.toggle('gold',!!S.autoNext); $('btnAuto').classList.toggle('gold',!!S.auto);
+  $('btnAuto').textContent=`🤖 ออโต้: ${S.auto?'เปิด ✔':'ปิด'}`;
   $('btnUndo').classList.toggle('hide',!deploying); $('btnUndo').disabled=!undoStack(G.active).length;
-  const badRule=deploying&&S.adv&&ruleBad(G.presets[G.active].slots); $('btnStart').innerHTML=badRule?`🔒 ผิดกติกา: ${badRule}`:'⚔️ เริ่มการต่อสู้';
+  const badRule=deploying&&S.adv&&ruleBad(G.presets[G.active].slots); $('btnStart').innerHTML=badRule?`🔒 ผิดกติกา: ${badRule}`:deploying&&weakArmy()?'⚔️ เริ่มสู้ (เสี่ยงแพ้)':'⚔️ เริ่มการต่อสู้';
   $('btnStart').disabled=!deploying||S.busy||!!badRule||!unitsOf('L').length; $('btnAutoNext').classList.toggle('hide',['duel','cave','endless'].includes(S.adv?.mode)); $('btnStart').classList.toggle('risk',deploying&&weakArmy());
   $('btnTown').disabled=S.phase==='battle'&&!S.auto&&false;
   $('btnStart').classList.toggle('hide',!deploying); $('logCard').classList.toggle('hide',deploying); drawTag(); drawIntel(); renderTopbar(); fitBattle();
 }
 function clearSide(side){ unitsOf(side).forEach(removeView); S.g[side]=newGrid(); }
 
-$('btnTown').onclick=()=>{ if(duelLeave()) goTown(); };
+$('btnTown').onclick=()=>{ if(!inDuel()&&S.phase==='battle') return askBox('ออกจากการต่อสู้?','การต่อสู้รอบนี้จะหายไป ต้องเริ่มสู้ใหม่','ออกเลย',goTown); if(duelLeave()) goTown(); };
 $('btnSum').onclick=()=>openPanel('sum');
 $('btnUndo').onclick=()=>{ if(S.phase!=='deploy'||S.busy||!undoArmy(G.active)) return; S.selected=null; deployPreset(); save(); sfx('pick'); renderAll(); };
 $('btnAuto').onclick=()=>{
@@ -3843,7 +3879,7 @@ $('btnAuto').onclick=()=>{
 };
 $('btnAutoNext').onclick=()=>{
   S.autoNext=!S.autoNext;
-  if(S.autoNext&&!S.auto){ S.auto=true; if(S.phase==='battle'&&isHuman(S.turn)&&!S.busy) nextTurn(); }
+  if(S.autoNext&&!S.auto){ S.auto=true; toast('เปิดออโต้ให้ด้วย ชนะแล้วจะไปต่อเอง'); if(S.phase==='battle'&&isHuman(S.turn)&&!S.busy) nextTurn(); }
   if(!S.autoNext) clearTimeout(S.autoNextT);
   renderAll();
   if(S.autoNext&&S.phase==='over'){ if(S.adv.mode==='hard') S.hardNext=$('endCard').querySelector('[data-e=next]')&&!G.farm?'next':'retry'; if(G.farm&&!S.adv.mode||S.adv.mode==='hard') return autoContinue(); const n=$('endCard').querySelector('[data-e=next]'), p=$('endCard').querySelector('[data-e=prev]'); if(n) autoContinue(); else if(p) p.click(), S.auto=true, startBattle(); }
@@ -3891,9 +3927,17 @@ function startBattle(){
   log('⚔️ เริ่มการต่อสู้! คุณเริ่มก่อน','sys');
   renderAll(); setTurnBanner(); beginTurn();
 }
-$('btnReset').onclick=e=>{ e.preventDefault(); const b=$('btnReset');
-  if(!b.dataset.arm){ b.dataset.arm=1; b.textContent='กดอีกครั้งเพื่อยืนยันลบเซฟทั้งหมด'; setTimeout(()=>{ delete b.dataset.arm; b.textContent='เริ่มเกมใหม่'; },3000); return; }
-  delete b.dataset.arm; b.textContent='เริ่มเกมใหม่'; G=newSave(); rollShop(); ensureQuests(); save(); goTown(); toast('เริ่มเกมใหม่แล้ว'); };
+/* หน้าต่างถามก่อนทำสิ่งที่ย้อนไม่ได้ */
+function askBox(title,msg,yes,cb,red=true){
+  $('askBox')?.remove(); const d=document.createElement('div'), back=document.activeElement; d.id='askBox'; d.setAttribute('role','alertdialog'); d.setAttribute('aria-modal','true'); d.setAttribute('aria-label',title);
+  d.innerHTML=`<div class="abIn"><h3>${title}</h3><p>${msg}</p><div class="abRow"><button class="btn">ยกเลิก</button><button class="btn ${red?'red':'main'}">${yes}</button></div></div>`;
+  const [no,ok]=d.querySelectorAll('button'), end=()=>{ d.remove(); removeEventListener('keydown',key,true); back?.isConnected&&back.focus?.({preventScroll:true}); };
+  const key=e=>{ e.stopPropagation(); if(e.key==='Escape'){ e.preventDefault(); end(); } else if(e.key==='Tab'){ e.preventDefault(); (document.activeElement===no?ok:no).focus(); } };
+  no.onclick=()=>{ sfx('pick'); end(); }; ok.onclick=()=>{ end(); cb(); }; d.onclick=e=>{ if(e.target===d) end(); };
+  addEventListener('keydown',key,true); document.body.append(d); emoWalk(d); no.focus({preventScroll:true}); sfx('pick');
+}
+const askAct=(t,m,y,cb,red)=>askBox(t,m,y,()=>{ cb(); save(); if(PANEL) renderPanel(); },red);
+ACT.reset=()=>askBox('⚠️ ลบเซฟแล้วเริ่มใหม่?',`ทหาร ฮีโร่ เงิน และด่านทั้งหมดจะหายถาวร${USER?' รวมถึงเซฟในบัญชีที่ล็อกอินอยู่':''} ถ้ายังไม่แน่ใจ ให้คัดลอกรหัสเซฟเก็บไว้ก่อน`,'ลบทั้งหมด',()=>{ G=newSave(); rollShop(); ensureQuests(); save(); closePanel(); goTown(); toast('เริ่มเกมใหม่แล้ว'); });
 
 /* ════════════════════════════════════════════════════════════
    14.1) ลากจัดทัพ: เต๊นท์ (คลัง ↔ ตาราง) และกระดานก่อนเริ่มสู้ · เมาส์ นิ้ว ปากกา
@@ -3928,7 +3972,7 @@ function dragLift(){
   document.body.classList.add('dragging'); sfx('pick');
   if(d.where==='board'){ S.selected=null; hideBadge(); renderTiles(); L_UNITS.appendChild(views.get(d.u).g); }
   else{
-    TENT.pick=null; d.node.classList.add('from');
+    TENT.pick=TENT.unit=null; d.node.classList.add('from');
     const u=unitById(d.src.id), g=document.createElement('div'); g.id='dragGhost'; g.innerHTML=uIcon(u); document.body.appendChild(g); d.ghost=g;
     const w=$('panelBox').querySelector('.gwrap'), b=w.getBoundingClientRect();
     if(!d.src.k&&(b.top<0||b.bottom>innerHeight)){ w.parentNode.style.cssText=`width:${b.width}px;height:${b.height}px`; w.classList.add('float'); }   // ตารางอยู่นอกจอ: ลอยมาให้วาง
@@ -4107,9 +4151,9 @@ function meHTML(){
   const st=G.stats;
   const R=[['ด่านที่ไกลที่สุด',`บท ${stageLabel(maxStage())}`,`ผ่านแล้ว ${Object.keys(G.cleared).length} ด่าน`],['หอคอยสูงสุด',`ชั้น ${G.tower.best}`,''],['ชนะทั้งหมด',`${st.wins||0} ครั้ง`,`ปราบบอส ${st.boss||0} ครั้ง`],['ซื้อและผสม',`${st.buy||0} / ${st.merge||0} ครั้ง`,''],
    ['ทหารในคลัง',`${soldiers().length} ตัว`,[2,3,4,5].map(s=>`★${s} ${soldiers().filter(u=>u.star===s).length}`).join(' · ')],['ฮีโร่',`${G.roster.filter(u=>u.hero).length}/${ALLT.length} ตัว`,`เรียกทหาร ${G.gacha.n} ครั้ง`],['โหมดยาก',`ผ่าน ${Object.keys(G.hard).length} ด่าน`,''],['หนีตาย',`สูงสุด wave ${G.endless.best}`,''],['ถ้ำปีศาจ',`ชนะ ${st.cave||0} ครั้ง`,`🌑 เศษฮีโร่เงา ${G.item.shard} · 🎫 ตั๋ว ${G.item.tic}`],['เงินที่หาได้ทั้งหมด',`💰${Math.floor(st.goldEarned||0).toLocaleString()}`,'']];
-  const tabs=`<div class="seg">${[['stat','📋 สถิติ'],['move','📦 ย้ายเซฟ']].map(([k,n])=>`<button class="${ME_TAB===k?'on':''}" data-a="metab" data-v="${k}">${n}</button>`).join('')}</div>`;
+  const tabs=`<div class="seg">${[['stat','📋 สถิติ'],['move','📦 จัดการเซฟ']].map(([k,n])=>`<button class="${ME_TAB===k?'on':''}" data-a="metab" data-v="${k}">${n}</button>`).join('')}</div>`;
   const body=ME_TAB==='move'?`<p class="hint">คัดลอกรหัสไปวางในเกมอีกที่ แล้วกดนำเข้า</p><div class="codes"><div><b>รหัสเซฟของเกมนี้</b><textarea class="code" id="expCode" readonly aria-label="รหัสเซฟ">${encodeSave(G)}</textarea><button class="btn sm" data-a="expCopy">📋 คัดลอก</button></div>
-   <div><b>นำเข้าเซฟ</b><textarea class="code" id="impCode" placeholder="วางรหัสเซฟ (ขึ้นต้นด้วย A3S1:) ที่นี่" aria-label="วางรหัสเซฟ">${esc(IMP_CODE)}</textarea><button class="btn sm gold" data-a="impSave">📥 นำเข้า (แทนที่เซฟปัจจุบัน)</button></div></div>`
+   <div><b>นำเข้าเซฟ</b><textarea class="code" id="impCode" placeholder="วางรหัสเซฟ (ขึ้นต้นด้วย A3S1:) ที่นี่" aria-label="วางรหัสเซฟ">${esc(IMP_CODE)}</textarea><button class="btn sm gold" data-a="impSave">📥 นำเข้า (แทนที่เซฟปัจจุบัน)</button></div></div><div class="row"><button class="btn sm red" data-a="reset">เริ่มเกมใหม่ (ลบเซฟ)</button></div>`
    :`<div class="pg mid" style="--w:230px" data-pg="st">${R.map(([a,b,c])=>`<div class="stt"><small>${a}</small><b>${b}</b><small>${c}</small></div>`).join('')}</div>`;
   if(!SB) return tabs+`<p class="warn">ตอนนี้เล่นแบบออฟไลน์ เซฟอยู่ในเครื่องนี้เท่านั้น · ล็อกอินได้บน arena-3x3-playtest.vercel.app</p>`+body;
   if(!USER) return tabs+`<p>ล็อกอินเพื่อเก็บเซฟไว้ในบัญชีและขึ้นกระดานคะแนน</p><div class="row"><button class="gbtn" data-a="login">${G_ICON} เข้าสู่ระบบด้วย Google</button></div>`+body;
