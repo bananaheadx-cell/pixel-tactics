@@ -3127,7 +3127,7 @@ const chapNav=(ch,list,id,a)=>`<div class="chapRow"><button class="btn" data-a="
 const foesRow=ch=>`<div class="foes"><span>👹 ${RACES[ch-1].label}</span>${CH_POOL[ch-1].map(t=>`<i title="${monName(ch,t)}">${iconSVG(monSkin(ch,t),'R',RACES[ch-1].v)}</i>`).join('')}<i class="bs" title="${CHAPTERS[ch-1].boss}">${iconSVG('boss'+ch,'R')}</i><span>👑 ${CHAPTERS[ch-1].boss}</span></div>`;
 function battleHTML(){
   if(HARD_ON&&hardOpen()) return hardHTML();
-  const f=frontier(), ch=BVIEW||f.ch, unlocked=CHAPTERS.map((c,i)=>i+1).filter(c=>isUnlocked(c,1));
+  const f=frontier(), ch=BVIEW&&isUnlocked(BVIEW,1)?BVIEW:f.ch, unlocked=CHAPTERS.map((c,i)=>i+1).filter(c=>isUnlocked(c,1));
   let btns='';
   for(let st=1;st<=STAGES;st++){
     const done=isCleared(ch,st), open=isUnlocked(ch,st), R=ruleOf(ch,st), cls=[done?'done':open?'cur':'', st===STAGES?'boss':''].join(' ');
@@ -4088,6 +4088,9 @@ function achHTML(){ const L=[...ACH].sort((a,b)=>{ const s=x=>G.ach[x[0]]?2:achO
 ACT.ach=k=>{ const a=ACH.find(x=>x[0]===k); if(!a||G.ach[k]||!achOk(a)) return; const p=a[5]; G.ach[k]=1; G.gold+=p.gold||0; G.cry+=p.cry||0; G.item.tic+=p.tic||0; G.item.shard+=p.shard||0; sfx('win'); toast(`🏅 ${a[1]}: ได้ ${achPrize(p)}`); };
 /* ── ประวัติอัปเดต: อัปเดตทุกครั้งให้เพิ่มรายการใหม่ไว้บนสุด ── */
 const CHANGELOG=[
+  {v:'2.2', t:'แก้บั๊ก', L:[
+    ['🔧 เริ่มเกมใหม่แล้วเข้าด่าน 1-1 ได้','แก้หน้าสนามรบที่ค้างอยู่บทเก่าหลังเริ่มเกมใหม่ จนกดเข้าด่านไม่ได้ ทั้งโหมดปกติและโหมดยาก'],
+  ]},
   {v:'2.1', t:'เรื่องเล่าของกิลด์', L:[
     ['📖 ประวัติฮีโร่','กดปุ่มประวัติในหน้าฮีโร่และตู้เงา เพื่ออ่านที่มาและบทบาทของฮีโร่ทั้ง 8'],
     ['💬 บทพูดพิเศษ','พาฮีโร่ไปเจอคนในอดีต แล้วจะได้ฟังบทสนทนาสั้นๆ ก่อนสู้ มีทั้งหมด 5 คู่ ลองหาดู'],
@@ -4168,7 +4171,7 @@ let HARD_ON=false, HVIEW=null;
 ACT.hard=v=>{ HARD_ON=v==='1'; PANEL='battle'; };
 ACT.hgo=v=>{ if(!needTeam()) return; const [ch,st]=v.split('-').map(Number); if(!hardOpen()||!hardUnlocked(ch,st)) return; PANEL=null; $('panel').classList.remove('show'); S.farm={n:0,gold:0,lose:0}; if(G.farm) S.auto=S.autoNext=true; S.hardAt={ch,st}; MODES.hard.enter(); };
 function hardHTML(){
-  const f=hardFront(), list=CHAPTERS.map((c,i)=>i+1).filter(c=>hardUnlocked(c,1)), ch=HVIEW||Math.min(f.ch,list.at(-1)); let b='';
+  const f=hardFront(), list=CHAPTERS.map((c,i)=>i+1).filter(c=>hardUnlocked(c,1)), ch=list.includes(HVIEW)?HVIEW:Math.min(f.ch,list.at(-1)); let b='';
   for(let st=1;st<=STAGES;st++){ const D=hardDone(ch,st), o=hardUnlocked(ch,st); b+=`<button class="${D?'done':o?'cur':''} ${st===STAGES?'boss':''}" style="${stgAt(st)}" data-a="hgo" data-v="${ch}-${st}" ${o?'':'disabled'} aria-label="โหมดยาก ${ch}-${st}">${st===STAGES?'👑':st}<small>${D?'':`💎${CRY.hard[st===STAGES?1:0]} `}💰${hardGold(ch,st,!D)}</small></button>`; }
   return modeTabs('battle',1)+chapNav(ch,list,'hardSel','hchv')+mapHTML(ch,b,1)+foesRow(ch)+`<p class="hint">ผ่านโหมดยากแล้ว ${Object.keys(G.hard).length}/${CHAPTERS.length*STAGES} ด่าน · ศัตรูแข็งกว่าเดิมมาก เงิน 2 เท่า · บท ${HARD_CH+1} ขึ้นไปต้องจบบทนั้นแบบปกติก่อน</p>${armyPick()}`;
 }
