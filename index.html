@@ -2,7 +2,14 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2a1f3c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Grid Guild">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
 <title>Grid Guild</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj48dGl0bGU+R3JpZCBHdWlsZDwvdGl0bGU+PHBhdGggZmlsbD0iIzE0MGMxYyIgZD0iTTEgMGgzMHYxaC0zMHpNMCAxaDF2MWgtMXpNMzEgMWgxdjFoLTF6TTAgMmgxdjFoLTF6TTMxIDJoMXYxaC0xek0wIDNoMXYxaC0xek0zMSAzaDF2MWgtMXpNMCA0aDF2MWgtMXpNMzEgNGgxdjFoLTF6TTAgNWgxdjFoLTF6TTYgNWgyMHYxaC0yMHpNMzEgNWgxdjFoLTF6TTAgNmgxdjFoLTF6TTUgNmgyMnYxaC0yMnpNMzEgNmgxdjFoLTF6TTAgN2gxdjFoLTF6TTUgN2gydjFoLTJ6TTEyIDdoMXYxaC0xek0xOCA3aDF2MWgtMXpNMjUgN2gydjFoLTJ6TTMxIDdoMXYxaC0xek0wIDhoMXYxaC0xek01IDhoMnYxaC0yek0xMiA4aDF2MWgtMXpNMTggOGgxdjFoLTF6TTI1IDhoMnYxaC0yek0zMSA4aDF2MWgtMXpNMCA5aDF2MWgtMXpNNSA5aDJ2MWgtMnpNMTIgOWgxdjFoLTF6TTE4IDloMXYxaC0xek0yNSA5aDJ2MWgtMnpNMzEgOWgxdjFoLTF6TTAgMTBoMXYxaC0xek01IDEwaDJ2MWgtMnpNMTIgMTBoMXYxaC0xek0xOCAxMGgxdjFoLTF6TTI1IDEwaDJ2MWgtMnpNMzEgMTBoMXYxaC0xek0wIDExaDF2MWgtMXpNNSAxMWgydjFoLTJ6TTEyIDExaDF2MWgtMXpNMTggMTFoMXYxaC0xek0yNSAxMWgydjFoLTJ6TTMxIDExaDF2MWgtMXpNMCAxMmgxdjFoLTF6TTUgMTJoMjJ2MWgtMjJ6TTMxIDEyaDF2MWgtMXpNMCAxM2gxdjFoLTF6TTUgMTNoMnYxaC0yek0xMiAxM2gxdjFoLTF6TTE4IDEzaDF2MWgtMXpNMjUgMTNoMnYxaC0yek0zMSAxM2gxdjFoLTF6TTAgMTRoMXYxaC0xek01IDE0aDJ2MWgtMnpNMTIgMTRoMXYxaC0xek0xOCAxNGgxdjFoLTF6TTI1IDE0aDJ2MWgtMnpNMzEgMTRoMXYxaC0xek0wIDE1aDF2MWgtMXpNNSAxNWgydjFoLTJ6TTEyIDE1aDF2MWgtMXpNMTggMTVoMXYxaC0xek0yNSAxNWgydjFoLTJ6TTMxIDE1aDF2MWgtMXpNMCAxNmgxdjFoLTF6TTUgMTZoMnYxaC0yek0xMiAxNmgxdjFoLTF6TTE4IDE2aDF2MWgtMXpNMjUgMTZoMnYxaC0yek0zMSAxNmgxdjFoLTF6TTAgMTdoMXYxaC0xek01IDE3aDJ2MWgtMnpNMTIgMTdoMXYxaC0xek0xOCAxN2gxdjFoLTF6TTI1IDE3aDJ2MWgtMnpNMzEgMTdoMXYxaC0xek0wIDE4aDF2MWgtMXpNNSAxOGgyMnYxaC0yMnpNMzEgMThoMXYxaC0xek0wIDE5aDF2MWgtMXpNNSAxOWgydjFoLTJ6TTEyIDE5aDF2MWgtMXpNMTggMTloMXYxaC0xek0yNSAxOWgydjFoLTJ6TTMxIDE5aDF2MWgtMXpNMCAyMGgxdjFoLTF6TTYgMjBoMnYxaC0yek0xMiAyMGgxdjFoLTF6TTE4IDIwaDF2MWgtMXpNMjQgMjBoMnYxaC0yek0zMSAyMGgxdjFoLTF6TTEgMjFoMXYxaC0xek02IDIxaDJ2MWgtMnpNMTIgMjFoMXYxaC0xek0xOCAyMWgxdjFoLTF6TTI0IDIxaDJ2MWgtMnpNMzAgMjFoMXYxaC0xek0xIDIyaDF2MWgtMXpNNyAyMmgydjFoLTJ6TTEyIDIyaDF2MWgtMXpNMTggMjJoMXYxaC0xek0yMyAyMmgydjFoLTJ6TTMwIDIyaDF2MWgtMXpNMSAyM2gxdjFoLTF6TTggMjNoM3YxaC0zek0xMiAyM2gxdjFoLTF6TTE4IDIzaDF2MWgtMXpNMjEgMjNoM3YxaC0zek0zMCAyM2gxdjFoLTF6TTIgMjRoMXYxaC0xek05IDI0aDV2MWgtNXpNMTggMjRoNXYxaC01ek0yOSAyNGgxdjFoLTF6TTIgMjVoMXYxaC0xek0xMSAyNWgxMHYxaC0xMHpNMjkgMjVoMXYxaC0xek0zIDI2aDF2MWgtMXpNMTQgMjZoNHYxaC00ek0yOCAyNmgxdjFoLTF6TTQgMjdoMXYxaC0xek0yNyAyN2gxdjFoLTF6TTUgMjhoMXYxaC0xek0yNiAyOGgxdjFoLTF6TTYgMjloMXYxaC0xek0yNSAyOWgxdjFoLTF6TTcgMzBoMnYxaC0yek0yMyAzMGgydjFoLTJ6TTkgMzFoNHYxaC00ek0xOSAzMWg0djFoLTR6Ii8+PHBhdGggZmlsbD0iI2ZmZmJlMCIgZD0iTTEgMWgyOXYxaC0yOXpNMSAyaDI4djFoLTI4ek0zIDNoMXYxaC0xek0yNyAzaDF2MWgtMXoiLz48cGF0aCBmaWxsPSIjZmZlODhhIiBkPSJNMzAgMWgxdjFoLTF6TTI5IDJoMXYxaC0xek0xIDNoMnYxaC0yek00IDNoMXYxaC0xek0yNiAzaDF2MWgtMXpNMjggM2gxdjFoLTF6TTEgNGgzdjFoLTN6TTEgNWgydjFoLTJ6TTI3IDVoMXYxaC0xek0xIDZoMnYxaC0yek0yNyA2aDJ2MWgtMnpNMSA3aDJ2MWgtMnpNMjcgN2gydjFoLTJ6TTEgOGgydjFoLTJ6TTI3IDhoMXYxaC0xek0xIDloMnYxaC0yek0yNyA5aDF2MWgtMXpNMSAxMGgydjFoLTJ6TTI3IDEwaDF2MWgtMXpNMSAxMWgydjFoLTJ6TTI3IDExaDF2MWgtMXpNMSAxMmgydjFoLTJ6TTI3IDEyaDF2MWgtMXpNMSAxM2gydjFoLTJ6TTI3IDEzaDF2MWgtMXpNMSAxNGgydjFoLTJ6TTI3IDE0aDF2MWgtMXpNMSAxNWgydjFoLTJ6TTI3IDE1aDF2MWgtMXpNMSAxNmgydjFoLTJ6TTI3IDE2aDF2MWgtMXpNMSAxN2gydjFoLTJ6TTI3IDE3aDF2MWgtMXpNMSAxOGgydjFoLTJ6TTI3IDE4aDF2MWgtMXpNMSAxOWgydjFoLTJ6TTI3IDE5aDF2MWgtMXpNMjYgMjBoMnYxaC0yek0yNiAyMWgxdjFoLTF6TTI1IDIyaDJ2MWgtMnpNMjQgMjNoMnYxaC0yek0yMyAyNGgzdjFoLTN6TTkgMjVoMnYxaC0yek0yMSAyNWg0djFoLTR6TTkgMjZoNXYxaC01ek0xOCAyNmg1djFoLTV6TTExIDI3aDExdjFoLTExek0xNSAyOGgydjFoLTJ6Ii8+PHBhdGggZmlsbD0iI2ZmYzgzYyIgZD0iTTMwIDJoMXYxaC0xek01IDNoMjF2MWgtMjF6TTI5IDNoMnYxaC0yek0yNyA0aDR2MWgtNHpNMyA1aDF2MWgtMXpNMjYgNWgxdjFoLTF6TTI4IDVoMXYxaC0xek0zIDZoMXYxaC0xek0zIDdoMXYxaC0xek0zIDhoMXYxaC0xek0yOCA4aDF2MWgtMXpNMyA5aDF2MWgtMXpNMjggOWgxdjFoLTF6TTMgMTBoMXYxaC0xek0yOCAxMGgxdjFoLTF6TTMgMTFoMXYxaC0xek0yOCAxMWgxdjFoLTF6TTMgMTJoMXYxaC0xek0yOCAxMmgxdjFoLTF6TTMgMTNoMXYxaC0xek0yOCAxM2gxdjFoLTF6TTMgMTRoMXYxaC0xek0yOCAxNGgxdjFoLTF6TTMgMTVoMXYxaC0xek0yOCAxNWgxdjFoLTF6TTMgMTZoMXYxaC0xek0yOCAxNmgxdjFoLTF6TTMgMTdoMXYxaC0xek0yOCAxN2gxdjFoLTF6TTMgMThoMXYxaC0xek0yOCAxOGgxdjFoLTF6TTMgMTloMXYxaC0xek0yOCAxOWgxdjFoLTF6TTEgMjBoNXYxaC01ek0yIDIxaDR2MWgtNHpNMjcgMjFoMXYxaC0xek0yIDIyaDV2MWgtNXpNMiAyM2g2djFoLTZ6TTI2IDIzaDF2MWgtMXpNMyAyNGg2djFoLTZ6TTMgMjVoMnYxaC0yek02IDI1aDN2MWgtM3pNOCAyNmgxdjFoLTF6TTIzIDI2aDF2MWgtMXpNMTAgMjdoMXYxaC0xek0xMyAyOGgydjFoLTJ6TTE3IDI4aDJ2MWgtMnoiLz48cGF0aCBmaWxsPSIjZjA5YTI0IiBkPSJNNCA0aDIzdjFoLTIzek00IDVoMnYxaC0yek0yOSA1aDJ2MWgtMnpNNCA2aDF2MWgtMXpNMjkgNmgydjFoLTJ6TTQgN2gxdjFoLTF6TTI5IDdoMnYxaC0yek00IDhoMXYxaC0xek0yOSA4aDJ2MWgtMnpNNCA5aDF2MWgtMXpNMjkgOWgydjFoLTJ6TTQgMTBoMXYxaC0xek0yOSAxMGgydjFoLTJ6TTQgMTFoMXYxaC0xek0yOSAxMWgydjFoLTJ6TTQgMTJoMXYxaC0xek0yOSAxMmgydjFoLTJ6TTQgMTNoMXYxaC0xek0yOSAxM2gydjFoLTJ6TTQgMTRoMXYxaC0xek0yOSAxNGgydjFoLTJ6TTQgMTVoMXYxaC0xek0yOSAxNWgydjFoLTJ6TTQgMTZoMXYxaC0xek0yOSAxNmgydjFoLTJ6TTQgMTdoMXYxaC0xek0yOSAxN2gydjFoLTJ6TTQgMThoMXYxaC0xek0yOSAxOGgydjFoLTJ6TTQgMTloMXYxaC0xek0yOSAxOWgydjFoLTJ6TTI4IDIwaDN2MWgtM3pNMjggMjFoMnYxaC0yek0yNyAyMmgxdjFoLTF6TTUgMjVoMXYxaC0xek0yNSAyNWgxdjFoLTF6TTQgMjZoNHYxaC00ek01IDI3aDV2MWgtNXpNMjIgMjdoMXYxaC0xek02IDI4aDd2MWgtN3pNMTkgMjhoMnYxaC0yek03IDI5aDR2MWgtNHpNOSAzMGgxdjFoLTF6Ii8+PHBhdGggZmlsbD0iI2E4ZTBmZiIgZD0iTTcgN2g0djFoLTR6TTcgOGgxdjFoLTF6TTcgOWgxdjFoLTF6TTcgMTBoMXYxaC0xek03IDExaDF2MWgtMXpNNyAxOWg0djFoLTR6Ii8+PHBhdGggZmlsbD0iIzJjNWNjOCIgZD0iTTExIDdoMXYxaC0xek0xMSA4aDF2MWgtMXpNMTEgOWgxdjFoLTF6TTExIDEwaDF2MWgtMXpNMTEgMTFoMXYxaC0xek0xMSAxOWgxdjFoLTF6TTExIDIwaDF2MWgtMXpNMTEgMjFoMXYxaC0xek0xMSAyMmgxdjFoLTF6TTExIDIzaDF2MWgtMXoiLz48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMTMgN2g0djFoLTR6TTEzIDhoMXYxaC0xek0xMyA5aDF2MWgtMXpNMTMgMTBoMXYxaC0xek0xMyAxMWgxdjFoLTF6TTcgMTNoNHYxaC00ek0xOSAxM2g0djFoLTR6TTI0IDEzaDF2MWgtMXpNNyAxNGgxdjFoLTF6TTE5IDE0aDF2MWgtMXpNNyAxNWgxdjFoLTF6TTE5IDE1aDF2MWgtMXpNNyAxNmgxdjFoLTF6TTE5IDE2aDF2MWgtMXpNNyAxN2gxdjFoLTF6TTE5IDE3aDF2MWgtMXpNMTMgMTloNHYxaC00ek0xMyAyMGgxdjFoLTF6TTEzIDIxaDF2MWgtMXpNMTMgMjJoMXYxaC0xek0xMyAyM2gxdjFoLTF6Ii8+PHBhdGggZmlsbD0iI2UwYzQ5YyIgZD0iTTE3IDdoMXYxaC0xek0xNyA4aDF2MWgtMXpNMTcgOWgxdjFoLTF6TTE3IDEwaDF2MWgtMXpNMTcgMTFoMXYxaC0xek0xMSAxM2gxdjFoLTF6TTIzIDEzaDF2MWgtMXpNMTEgMTRoMXYxaC0xek0yMyAxNGgxdjFoLTF6TTExIDE1aDF2MWgtMXpNMjMgMTVoMXYxaC0xek0xMSAxNmgxdjFoLTF6TTIzIDE2aDF2MWgtMXpNMTEgMTdoMXYxaC0xek0yMyAxN2gydjFoLTJ6TTE3IDE5aDF2MWgtMXpNMTcgMjBoMXYxaC0xek0xNyAyMWgxdjFoLTF6TTE3IDIyaDF2MWgtMXpNMTcgMjNoMXYxaC0xek0xNyAyNGgxdjFoLTF6Ii8+PHBhdGggZmlsbD0iI2ZmYTg4OCIgZD0iTTE5IDdoNHYxaC00ek0yNCA3aDF2MWgtMXpNMTkgOGgxdjFoLTF6TTE5IDloMXYxaC0xek0xOSAxMGgxdjFoLTF6TTE5IDExaDF2MWgtMXpNMTkgMTloNHYxaC00ek0yNCAxOWgxdjFoLTF6TTE5IDIwaDF2MWgtMXpNMTkgMjFoMXYxaC0xek0xOSAyMmgxdjFoLTF6TTE5IDIzaDF2MWgtMXoiLz48cGF0aCBmaWxsPSIjYjgyODM4IiBkPSJNMjMgN2gxdjFoLTF6TTIzIDhoMXYxaC0xek0yMyA5aDF2MWgtMXpNMjMgMTBoMXYxaC0xek0yMyAxMWgydjFoLTJ6TTIzIDE5aDF2MWgtMXpNMjMgMjBoMXYxaC0xek0yMyAyMWgxdjFoLTF6Ii8+PHBhdGggZmlsbD0iIzRjOWNmMCIgZD0iTTggOGgzdjFoLTN6TTggOWgzdjFoLTN6TTggMTBoM3YxaC0zek04IDExaDN2MWgtM3pNOCAyMGgzdjFoLTN6TTggMjFoM3YxaC0zek05IDIyaDJ2MWgtMnoiLz48cGF0aCBmaWxsPSIjZmZmMGQwIiBkPSJNMTQgOGgzdjFoLTN6TTE0IDloM3YxaC0zek0xNCAxMGgzdjFoLTN6TTE0IDExaDN2MWgtM3pNOCAxNGgzdjFoLTN6TTIwIDE0aDN2MWgtM3pNMjQgMTRoMXYxaC0xek04IDE1aDN2MWgtM3pNMjAgMTVoM3YxaC0zek0yNCAxNWgxdjFoLTF6TTggMTZoM3YxaC0zek0yMCAxNmgzdjFoLTN6TTI0IDE2aDF2MWgtMXpNOCAxN2gzdjFoLTN6TTIwIDE3aDN2MWgtM3pNMTQgMjBoM3YxaC0zek0xNCAyMWgzdjFoLTN6TTE0IDIyaDN2MWgtM3pNMTQgMjNoM3YxaC0zek0xNCAyNGgzdjFoLTN6Ii8+PHBhdGggZmlsbD0iI2YwNTAzYyIgZD0iTTIwIDhoM3YxaC0zek0yNCA4aDF2MWgtMXpNMjAgOWgzdjFoLTN6TTI0IDloMXYxaC0xek0yMCAxMGgzdjFoLTN6TTI0IDEwaDF2MWgtMXpNMjAgMTFoM3YxaC0zek0yMCAyMGgzdjFoLTN6TTIwIDIxaDN2MWgtM3pNMjAgMjJoM3YxaC0zek0yMCAyM2gxdjFoLTF6Ii8+PHBhdGggZmlsbD0iI2EwNzBmMCIgZD0iTTEzIDEzaDR2MWgtNHpNMTMgMTRoMXYxaC0xek0xMyAxNWgxdjFoLTF6TTEzIDE2aDF2MWgtMXpNMTMgMTdoMXYxaC0xeiIvPjxwYXRoIGZpbGw9IiMzNDIwNmMiIGQ9Ik0xNyAxM2gxdjFoLTF6TTE3IDE0aDF2MWgtMXpNMTcgMTVoMXYxaC0xek0xNyAxNmgxdjFoLTF6TTE3IDE3aDF2MWgtMXoiLz48cGF0aCBmaWxsPSIjNWMzNGE4IiBkPSJNMTQgMTRoM3YxaC0zek0xNCAxNWgzdjFoLTN6TTE0IDE2aDN2MWgtM3pNMTQgMTdoM3YxaC0zeiIvPjxwYXRoIGZpbGw9IiNjNDYwMWMiIGQ9Ik0yOCAyMmgydjFoLTJ6TTI3IDIzaDN2MWgtM3pNMjYgMjRoM3YxaC0zek0yNiAyNWgzdjFoLTN6TTI0IDI2aDR2MWgtNHpNMjMgMjdoNHYxaC00ek0yMSAyOGg1djFoLTV6TTExIDI5aDE0djFoLTE0ek0xMCAzMGgxM3YxaC0xM3pNMTMgMzFoNnYxaC02eiIvPjwvc3ZnPg==">
 <meta name="claude:search" content="Grid Guild: a Thai-language pixel-art tactics game set in a medieval European town. Players buy soldiers at a tavern, arrange 3x3 lineups with three saved presets in a barracks tent, merge identical soldiers into two- and three-star versions with new outfits at a training ground, and fight campaign stages and bosses for gold, with daily quests and same-class team bonuses.">
@@ -731,6 +738,21 @@ body:has(#battleView.hide) #btnSpeed{display:none}
 @media(max-width:560px) and (max-height:660px){.pin[data-k=train] .upg{padding-block:2px 5px}.pin[data-k=train] .col{gap:4px}}
 @media(max-width:375px){.inTown .topbar .shd{display:none}}
 @media(max-width:560px){.inTown #btnLogin,.inTown #btnLogout{display:none}.inTown .topbar:has(#btnUpd:not(.hide)) .shd{display:none}}
+/* เต็มจอบนมือถือ (V3.1): เผื่อรอยบาก เมืองชิดขอบ หน้าสู้ใช้ที่ว่างให้หมด · ข้อความเด้งซ่อนสนิทเมื่อหมดเวลา ไม่ว่าจะกี่บรรทัด */
+:root{--sT:env(safe-area-inset-top,0px);--sR:env(safe-area-inset-right,0px);--sB:env(safe-area-inset-bottom,0px);--sL:env(safe-area-inset-left,0px)}
+#toast{visibility:hidden;transition:transform .25s,visibility 0s .25s}#toast.show{visibility:visible;transition:transform .25s}
+@media(max-width:560px),(max-height:480px) and (orientation:landscape){
+ html,body{overscroll-behavior:none}#story{padding-bottom:max(16px,var(--sB))}
+ #toast{left:0;right:0;bottom:auto;top:calc(62px + var(--sT));width:max-content;max-width:min(94vw,520px);margin:0 auto;text-align:center;line-height:1.35;transform:translateY(-16px)}#toast.show{transform:none}
+}
+@media(max-width:560px){
+ .wrap{padding:calc(8px + var(--sT)) 8px max(8px,var(--sB))}.inTown .wrap{padding:calc(8px + var(--sT)) 0 max(0px,calc(var(--sB) - 14px))}.inTown header,.inTown #lgTip{margin-inline:8px}
+ #panelBox{padding-top:calc(8px + var(--sT))}.mnu #dockR{padding-top:calc(70px + var(--sT))}
+}
+@media(max-height:480px) and (orientation:landscape){
+ .wrap{padding:calc(4px + var(--sT)) max(6px,var(--sR)) max(4px,var(--sB)) max(6px,var(--sL))}#panelBox{padding:calc(4px + var(--sT)) max(8px,var(--sR)) max(4px,var(--sB)) max(8px,var(--sL))}#btnIns{display:none}
+}
+@media(max-width:560px) and (min-height:740px){#deployBtns{gap:10px}.toolbar .btn{min-height:56px}.toolbar .btn.main{min-height:62px;font-size:17px}#battleView{row-gap:9px}}
 </style>
 </head>
 <body>
@@ -777,6 +799,7 @@ body:has(#battleView.hide) #btnSpeed{display:none}
       <button class="btn" id="btnSum">📋 <span>สรุปวันนี้</span></button><button class="btn" data-go="duel">⚔️ <span>ลานดวล</span></button>
       <button class="btn" id="btnRank">🏆 <span>อันดับ</span></button><button class="btn" id="btnFb">💬 <span>ส่งข้อเสนอแนะ</span></button>
       <button class="btn" id="btnAch" data-go="ach">🏅 <span>ความสำเร็จ</span></button><button class="btn" data-go="deco">🎀 <span>ตกแต่งเมือง</span></button>
+      <button class="btn hide" id="btnFs"></button><button class="btn hide" id="btnIns"></button>
       <button class="btn" data-go="mail">✉️ <span>จดหมาย</span></button>
       <button class="btn gold hide" id="btnFbAll">🔍 <span>ดูข้อเสนอแนะ</span></button><button class="btn gold hide" id="btnMailAll">🎁 <span>ส่งของ</span></button>
       <div id="authBar"></div><div class="dkEnd"><button id="btnVer" title="ประวัติอัปเดต" aria-label="ประวัติอัปเดต">V1.3</button></div>
@@ -964,7 +987,7 @@ const $ = id=>document.getElementById(id);
 /* ตั้งค่าของเครื่องนี้ แยกจากเซฟ: ความเร็ว เสียง เพลง */
 const CFG_KEY='arena3x3_settings';
 const CFG={speed:1, sound:true, music:true, tod:true, volSfx:50, volMusic:50};
-try{ const c=JSON.parse(localStorage.getItem(CFG_KEY))||{}; if([1,2,3].includes(c.speed)) CFG.speed=c.speed; if(typeof c.sound==='boolean') CFG.sound=c.sound; if(typeof c.music==='boolean') CFG.music=c.music; if(typeof c.tod==='boolean') CFG.tod=c.tod; for(const k of ['volSfx','volMusic']) if(c[k]>=0&&c[k]<=100) CFG[k]=+c[k]; }catch(e){}
+try{ const c=JSON.parse(localStorage.getItem(CFG_KEY))||{}; if([1,2,3].includes(c.speed)) CFG.speed=c.speed; if(typeof c.sound==='boolean') CFG.sound=c.sound; if(typeof c.music==='boolean') CFG.music=c.music; if(typeof c.tod==='boolean') CFG.tod=c.tod; if(c.fs===false) CFG.fs=false; if(c.fsTip) CFG.fsTip=1; for(const k of ['volSfx','volMusic']) if(c[k]>=0&&c[k]<=100) CFG[k]=+c[k]; }catch(e){}
 function saveCfg(){ try{ localStorage.setItem(CFG_KEY,JSON.stringify(CFG)); }catch(e){} }
 S.sound=CFG.sound;
 const foeOf = s=> s==='L'?'R':'L';
@@ -3050,7 +3073,9 @@ function fitBattle(){
   const v=$('battleView'); if(v.classList.contains('hide')) return; emoWalk($('hud')); emoWalk($('deployBtns')); emoWalk($('autoBtns')); const side=getComputedStyle(v).gridTemplateColumns.split(' ').length>1, H=v.clientHeight-$('hud').offsetHeight-$('deployBtns').offsetHeight-12, W=v.clientWidth;
   setNarrow(!side&&W<=560); const w=side?Math.min(W-Math.max(FRAMED?300:290,W*(FRAMED?.2:.23)),H/.54):Math.min(W,NARROW?H*.62*NVW/VB_H:H*.62/.54); v.style.setProperty('--bw',Math.floor(w)+'px'); fitIntel();
 }
-function fitIntel(){ const o=$('intel'), i=o.firstElementChild; if(!i||o.classList.contains('hide')) return; emoWalk(i); for(const [z,k] of [...(o.clientWidth>400?[[o.clientWidth/330,''],[o.clientWidth/370,'']]:[]),...(innerWidth>900?[[1,''],[.92,''],[.88,'c1'],[.84,'c1 c2'],[.76,'c1 c2'],[.66,'c1 c2 c3']]:[[1,''],[1,'c1'],[1,'c1 c2'],[1,'c1 c2 c4'],[.92,'c1 c2 c4'],[.84,'c1 c2 c4'],[.76,'c1 c2 c4'],[1,'c1 c2 c3'],[.92,'c1 c2 c3'],[.84,'c1 c2 c3'],[.76,'c1 c2 c3'],[.66,'c1 c2 c3']])]){ i.style.zoom=z; i.style.setProperty('--tz',(1/Math.min(1,z)).toFixed(3)); i.className='iIn '+k; if(i.getBoundingClientRect().height<=o.getBoundingClientRect().height+1) break; } }
+const LAND=matchMedia('(max-height:480px) and (orientation:landscape)');
+function fitIntel(){ const o=$('intel'), i=o.firstElementChild; if(!i||o.classList.contains('hide')) return; emoWalk(i); i.style.minHeight=''; for(const [z,k] of [...(PHONE.matches?[[1.24,''],[1.16,''],[1.08,'']]:[]),...(o.clientWidth>400?[[o.clientWidth/330,''],[o.clientWidth/370,'']]:[]),...(innerWidth>900?[[1,''],[.92,''],[.88,'c1'],[.84,'c1 c2'],[.76,'c1 c2'],[.66,'c1 c2 c3']]:[[1,''],[1,'c1'],[1,'c1 c2'],[1,'c1 c2 c4'],[.92,'c1 c2 c4'],[.84,'c1 c2 c4'],[.76,'c1 c2 c4'],[1,'c1 c2 c3'],[.92,'c1 c2 c3'],[.84,'c1 c2 c3'],[.76,'c1 c2 c3'],[.66,'c1 c2 c3']])]){ i.style.zoom=z; i.style.setProperty('--tz',(1/Math.min(1,z)).toFixed(3)); i.className='iIn '+k; if(i.getBoundingClientRect().height<=o.getBoundingClientRect().height+1) break; }
+  if(PHONE.matches||LAND.matches){ i.style.minHeight=Math.floor(o.clientHeight/(+i.style.zoom||1))+'px'; i.style.justifyContent='space-evenly'; } }
 new ResizeObserver(()=>fitIntel()).observe($('side'));   // ป้ายข้อความขึ้นสองบรรทัดแล้วที่ของแผงหดลง: จัดขนาดใหม่
 let fitT=0; addEventListener('resize',()=>{ cancelAnimationFrame(fitT); fitT=requestAnimationFrame(()=>{ fitTown(); fitBattle(); fitPanel(); }); });
 document.fonts?.ready?.then?.(()=>{ fitTown(); fitBattle(); fitPanel(); });
@@ -3438,6 +3463,31 @@ function townMenu(on){ $('townView').classList.toggle('mnu',on); $('btnMenu').se
 $('btnMenu').onclick=()=>{ sfx('pick'); townMenu(!$('townView').classList.contains('mnu')); };
 $('dockR').addEventListener('click',e=>{ if(e.target===$('dockR')||e.target.closest('.btn,#btnVer')) townMenu(false); });
 addEventListener('keydown',e=>{ if(e.key==='Escape') townMenu(false); });
+/* ── เต็มจอบนมือถือ (V3.1): เบราว์เซอร์ให้ขอเต็มจอได้ตอนแตะเท่านั้น จึงขอทุกครั้งที่แตะแล้วยังไม่เต็มจอ · iPhone ขอไม่ได้ ใช้ไอคอนหน้าจอโฮมแทน ── */
+const IS_PHONE=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<=600, IPHONE=/iPhone|iPod/.test(navigator.userAgent);
+const APP_MODE=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches||matchMedia('(display-mode:fullscreen)').matches;   // เปิดจากไอคอนที่ติดตั้งไว้
+const FS_ROOT=document.documentElement, FS_REQ=FS_ROOT.requestFullscreen||FS_ROOT.webkitRequestFullscreen, FS_OK=IS_PHONE&&!APP_MODE&&!!FS_REQ&&(document.fullscreenEnabled??document.webkitFullscreenEnabled)!==false;
+const fsOn=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
+let FS_BAD=0, INSTALL=null;
+function fsEnter(){ try{ const p=FS_REQ.call(FS_ROOT,{navigationUI:'hide'}); p?.then?.(()=>{ FS_BAD=0; },()=>{ FS_BAD++; }); }catch(e){ FS_BAD++; } }
+document.addEventListener('click',e=>{ if(!FS_OK||CFG.fs===false||FS_BAD>2||!e.isTrusted||fsOn()) return;
+  if(e.target.closest?.('#btnFs,#btnIns,#btnLogin,#btnLogout,#lgTip,#authBar,a,label,input,select,textarea')||/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName)) return; fsEnter(); },true);
+const FS_ICON=d=>`<span class="ic" aria-hidden="true"><svg viewBox="0 0 12 12" shape-rendering="crispEdges"><path fill="#241a30" d="${d}"/></svg></span>`;
+function drawFs(){
+  const b=$('btnFs'), show=IS_PHONE&&!APP_MODE&&(FS_OK||IPHONE); b.classList.toggle('hide',!show); $('btnIns').classList.toggle('hide',!(IS_PHONE&&!APP_MODE&&INSTALL)); if(!show) return;
+  b.innerHTML=FS_ICON('M0 0h5v2H2v3H0zM7 0h5v5h-2V2H7zM0 7h2v3h3v2H0zM10 7h2v5H7v-2h3z')+`<span>${FS_OK?'เต็มจอ: '+(CFG.fs===false?'ปิด':'เปิด'):'เล่นเต็มจอ'}</span>`;
+}
+function fsHow(){ askBox('เล่นเต็มจอบน iPhone','เปิดหน้านี้ใน Safari กดปุ่มแชร์ แล้วเลือก "เพิ่มไปยังหน้าจอโฮม" จากนั้นเข้าเกมจากไอคอนใหม่ จะไม่มีแถบเว็บ<br><br>ล็อกอิน Google ไว้ก่อน แล้วล็อกอินอีกครั้งในไอคอน เซฟจะตามไปด้วย','เข้าใจแล้ว',()=>{},false); }
+$('btnFs').onclick=()=>{ sfx('pick'); if(!FS_OK) return fsHow(); const on=!(CFG.fs!==false&&fsOn()); CFG.fs=on; saveCfg(); FS_BAD=0; if(on) fsEnter(); else (document.exitFullscreen||document.webkitExitFullscreen).call(document); drawFs(); };
+$('btnIns').innerHTML=FS_ICON('M5 0h2v5h3L6 9 2 5h3zM0 8h2v2h8V8h2v4H0z')+'<span>ติดตั้งเกม</span>';
+$('btnIns').onclick=()=>{ sfx('pick'); const p=INSTALL; INSTALL=null; p?.prompt(); drawFs(); };
+addEventListener('beforeinstallprompt',e=>{ if(!IS_PHONE) return; e.preventDefault(); INSTALL=e; drawFs(); });
+addEventListener('appinstalled',()=>{ INSTALL=null; drawFs(); });
+['fullscreenchange','webkitfullscreenchange'].forEach(k=>document.addEventListener(k,drawFs));
+drawFs();
+/* iPhone: บอกวิธีครั้งเดียว ตอนว่างอยู่ในเมืองและเล่นผ่านไปแล้วสามด่าน */
+if(IS_PHONE&&IPHONE&&!APP_MODE&&!CFG.fsTip){ const t=setInterval(()=>{ if(document.hidden||!inTown()||Object.keys(G.cleared).length<3||STORY_UI||$('title')||$('askBox')||$('nameBox')||$('promo')||$('townView').classList.contains('mnu')||!$('guide').classList.contains('hide')) return;
+  clearInterval(t); CFG.fsTip=1; saveCfg(); fsHow(); },4000); }
 function showScreen(k){
   document.documentElement.classList.toggle('inTown',k==='town'); townMenu(false);
   $('townView').classList.toggle('hide',k!=='town');
@@ -4675,6 +4725,12 @@ function libHTML(){
 }
 /* ── ประวัติอัปเดต: อัปเดตทุกครั้งให้เพิ่มรายการใหม่ไว้บนสุด ── */
 const CHANGELOG=[
+  {v:'3.1', t:'เต็มจอบนมือถือ', L:[
+    ['🗺️ เล่นเต็มจอเอง','บนมือถือ Android แตะจอครั้งแรกแล้วแถบเว็บจะหายไป ปิดหรือเปิดได้ที่ปุ่มเต็มจอในเมนู'],
+    ['🎒 ติดตั้งเป็นไอคอน','เพิ่มเกมไว้บนหน้าจอมือถือได้ เปิดจากไอคอนแล้วไม่มีแถบเว็บ ใช้ได้ทั้ง Android และ iPhone'],
+    ['⚔️ หน้าสู้พอดีจอ','จอสูงไม่เหลือที่ว่างด้านล่าง ปุ่มและข้อมูลใหญ่ขึ้น เมืองกว้างชิดขอบจอ'],
+    ['💬 แก้ข้อความค้าง','ข้อความจัดทัพให้เหมาะกับด่านนี้ไม่ค้างทับโอกาสชนะแล้ว'],
+  ]},
   {v:'3.0', t:'เมืองเต็มจอบนมือถือ', L:[
     ['🏰 เห็นเมืองทั้งเมือง','มือถือแนวตั้งเห็นเมืองครบในจอเดียว ไม่มีแถบปุ่มแล้ว แตะที่อาคารหรือป้ายชื่อเพื่อเข้าได้เลย'],
     ['📋 ปุ่มเมนูมุมซ้ายบน','สรุปวันนี้ ลานดวล อันดับ ความสำเร็จ ตกแต่งเมือง และเซฟ อยู่ในปุ่มเดียว'],
