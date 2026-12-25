@@ -710,6 +710,27 @@ body:has(#battleView.hide) #btnSpeed{display:none}
  .towerCard{padding:9px;gap:6px}.pin .towerCard,.pin .towerCard .btn{font-size:var(--g)}.towerCard big{font-size:30px}.pin .fl b,.pin .fl span{font-size:var(--g)}.pin .armyRow .btn,.pin .armyRow b{font-size:var(--g)}
 }
 @media(max-width:560px) and (max-height:760px){.hOne~.hint{display:none}}
+/* มือถือแนวตั้ง (V3.0): เมืองเต็มจอ ปุ่มเมนูเดียว แถบโหมดแถวเดียว หน้าถ้ำเห็นบอสเต็ม */
+#btnMenu,.cvSkB,.tnB{display:none}
+@media(max-width:560px){
+ .inTown #btnMenu{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;position:relative;margin-right:auto;font-size:13px;line-height:1;min-width:52px;min-height:44px;background:#ffc94a}.mnI{width:20px;height:14px;background:linear-gradient(var(--ink) 0 3px,transparent 3px 5.5px,var(--ink) 5.5px 8.5px,transparent 8.5px 11px,var(--ink) 11px)}#mnDot[hidden]{display:none}#mnDot{position:absolute;right:-6px;top:-4px}
+ #townView{grid-template-rows:auto minmax(0,1fr)}#dockL{display:none}#townWrap{grid-row:2;overflow:hidden;display:grid;place-content:center;padding:0}#lgTip{grid-row:1;position:static;justify-content:center;min-height:44px;padding:2px 10px 5px}#lgTip small{display:inline;margin-left:6px;font-size:13px}
+ #dockR{display:none}.mnu #dockR{position:fixed;inset:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;align-content:start;gap:8px;padding:70px 14px 14px;background:rgba(28,18,40,.86);overflow:auto}.mnu #dockR .btn{min-height:62px;font-size:15px}.mnu #dockR .btn .ic{width:26px;height:26px}.mnu #dockR [data-go=mail]{display:none}.mnu #dockR #authBar{padding:8px}.mnu #btnVer{min-height:44px;font-size:14px;padding:4px 16px}header{position:relative}.inTown header:has(+#townView.mnu){z-index:41}
+ #townNote{width:auto;max-width:96vw;gap:6px;padding:1px 4px 3px 10px;white-space:nowrap}#townNote .btn{min-height:40px;padding-inline:12px}
+ .pin .mTabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px}.pin .mTabs button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:0;min-width:0;padding:3px 0 6px;white-space:nowrap;letter-spacing:-.4px;line-height:1.15}.mTabs .mL{display:none}
+}
+@media(max-width:560px) and (max-height:760px){
+ .pin .cvInfo h3{display:flex;align-items:center;gap:6px;margin:0}.pin .cvSkB{display:block;margin-left:auto;font-size:var(--g)}.cvInfo:not(.sk)>.lore,.cvInfo:not(.sk)>ul{display:none}.cvInfo.sk>.cvNd,.cvInfo.sk>.cvLv,.cvInfo.sk>.btn.main{display:none}
+ .pin .tnB{display:block}.pin .tentTwo:not(.ren) .tinfo,.pin .keep.idle{display:none}.pin .prz{display:none}
+ .pin .two>.col:has(>.mergeRow),.pin .bstTwo>.col:first-child{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-content:start;align-items:center}.two>.col:has(>.mergeRow)>.mergeRow,.bstTwo>.col:first-child>*{grid-column:1/-1}.bstTwo>.col:first-child>.bstU,.bstTwo>.col:first-child>.bstCmp:not(.two2){grid-column:auto;min-width:0}.bstTwo .bstCmp:not(.two2){grid-template-columns:minmax(0,1fr)}.bstTwo .bstU .ucard{min-width:0;width:100%;padding:4px 4px 7px}.pin .bstTwo .bstU .ucard svg:first-child{width:44px;height:42px;flex-basis:44px}.pin .bstU .ucard .st{white-space:nowrap;letter-spacing:-.3px}.pin .bstU .ucard .nm>.ic{display:none}.pin .bstU .ucard .nm{white-space:normal}.two>.col:has(>.mergeRow)>.row{margin:0;gap:4px;flex-wrap:wrap}.two>.col:has(>.mergeRow)>.row .btn{padding-inline:7px;font-size:var(--g)}
+ .bstCmp .bs{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:baseline;column-gap:8px;padding:2px 8px 6px}.bstCmp:not(.two2) .bs>small{grid-column:1/-1}.bstCmp .bs>span{grid-column:1/-1}.bstCmp.two2 .bs>small{grid-column:1/-1}
+ .cvInfo{min-width:0;padding-inline:9px}.cvLv .btn.sm{min-width:36px;padding-inline:6px}.cvWin>span{padding-inline:3px}.pin .cvLv b{font-size:var(--g)}
+ .pin .cvLv{flex-wrap:nowrap;gap:5px;white-space:nowrap}.cvWin{flex-wrap:nowrap}.cvWin>b{display:none}.pin.tight .cvD svg{display:block;width:40px;height:34px}
+}
+@media(max-width:375px){.pin .mTabs button{letter-spacing:-.8px}.pin .bstTwo .bstU .ucard svg:first-child{width:36px;height:34px;flex-basis:36px}.pin .bstU .ucard .st{letter-spacing:-.6px}}
+@media(max-width:560px) and (max-height:660px){.pin[data-k=train] .upg{padding-block:2px 5px}.pin[data-k=train] .col{gap:4px}}
+@media(max-width:375px){.inTown .topbar .shd{display:none}}
+@media(max-width:560px){.inTown #btnLogin,.inTown #btnLogout{display:none}.inTown .topbar:has(#btnUpd:not(.hide)) .shd{display:none}}
 </style>
 </head>
 <body>
@@ -724,6 +745,7 @@ body:has(#battleView.hide) #btnSpeed{display:none}
     <div class="logo"><svg id="hdrLogo" role="img" aria-label="Grid Guild"></svg>
       <small>เมืองแห่งทหารรับจ้าง</small></div>
     <div class="topbar">
+      <button class="chip" id="btnMenu" aria-expanded="false" aria-controls="dockR"><i class="mnI" aria-hidden="true"></i><span>เมนู</span><i class="dot" id="mnDot" hidden></i></button>
       <span class="stat gold">💰 <span id="gold">0</span></span>
       <span class="stat cry" title="คริสตัล">💎 <span id="cry">0</span></span>
       <span class="stat shd" title="เศษฮีโร่เงา ใช้แลกเรเวนที่ตู้เงา">🌑 <span id="shd">0</span></span>
@@ -1338,7 +1360,7 @@ function sceneTick(dt){
   if(TITLE) return titleTick(SCENE_T+=dt);
   const town=!$('townView').classList.contains('hide'); SCENE_T+=dt; const t=SCENE_T;
   for(const a of ANIM[town?'town':'battle']) showFrame(a,a.q[Math.floor(t/a.ms)%a.q.length]);
-  if(town){ TOWN_CLOUDS.forEach((c,i)=>drift(c.g,c.x,t/(1300+i*350),TOWN_ART.W)); PEOPLE.forEach(p=>p&&stepPerson(p,t));
+  if(town){ TOWN_CLOUDS.forEach((c,i)=>drift(c.g,c.x,t/(1300+i*350),TA().W)); PEOPLE.forEach(p=>p&&stepPerson(p,t));
     if(t>nextSwap){ if(nextSwap) swapPerson(); nextSwap=t+SWAP_MS; } return; }
   (SCENE.clouds||[]).forEach((g,i)=>drift(g,+g.dataset.x,t/(1100+i*400)));
   for(const p of SCENE.parts){
@@ -2716,40 +2738,94 @@ let TOWN_CLOUDS=[], TOWN_ROOT=null, TOWN_LAYERS=[], TOWN_MID=false;
 const townTime=(h=new Date().getHours())=>CFG.tod===false?'day':h>=6&&h<17?'day':h>=17&&h<19?'dusk':'night';
 const isSnow=(d=new Date())=>d.getMonth()===11&&d.getDate()>=15||d.getMonth()===0&&d.getDate()<=5;
 let TOWN_NOW={t:'day',snow:false}, TOWN_L=[], LIGHT_KEY='';
-const townKey=()=>townTime()+(isSnow()?'x':'');
+const townKey=()=>townTime()+(isSnow()?'x':'')+(PHONE.matches?'p'+portH():'');
 function pxCells([x0,y0,pal,body],cb){ const C=pal.split(' '); body.split('/').forEach((row,j)=>{ let x=x0; for(const m of row.matchAll(/([^\d])(\d*)/g)){ const w=+m[2]||1; if(m[1]!=='.') for(let i=0;i<w;i++) cb(x+i,y0+j,C[PXI[m[1]]]); x+=w; } }); }
 /* แผ่นแสงทับทั้งเมืองแผ่นเดียว: เย็นอมส้ม กลางคืนอมน้ำเงิน เว้นท้องฟ้าและรอบดวงไฟ (ขอบเป็นจุดแบบพิกเซล) */
 function paintLight(){
-  const im=$('townLight'), {t,snow}=TOWN_NOW; if(!im) return; const on=k=>G.deco[k]===1, key=t+snow+DECO.map(d=>on(d[0])?1:0).join('')+Object.keys(TOWN_LV).map(lvOf).join('')+(mailNew()?'m':''); if(key===LIGHT_KEY) return; LIGHT_KEY=key;
+  const im=$('townLight'), {t,snow}=TOWN_NOW; if(!im) return; const on=k=>G.deco[k]===1, key=t+snow+DECO.map(d=>on(d[0])?1:0).join('')+Object.keys(TOWN_LV).map(lvOf).join('')+(mailNew()?'m':'')+(PORT?.H||''); if(key===LIGHT_KEY) return; LIGHT_KEY=key;
   if(t==='day'){ im.setAttribute('display','none'); return; }
-  const W=TOWN_ART.W, H=TOWN_ART.H, N=W*H, cov=new Uint8Array(N), em=new Set(TOWN_ART.E.split(' ')), put=(x,y,c)=>{ if(x>=0&&x<W&&y>=0&&y<H) cov[y*W+x]=em.has(c)?2:1; };
-  for(const l of TOWN_L){ const id=l.id; if(/^(sky|cloud)/.test(id)||id.startsWith('d-')&&!on(id.slice(2))||id.startsWith('p-')&&on(id.slice(2))||id.startsWith('pet-')&&!on(id.slice(4))||id==='set-camp'&&!decoSet('camp')||id==='mail-up'&&!mailNew()||id==='b-merch'&&!merchOpen()||id==='mail-down'&&mailNew()) continue; pxCells(l.f[0],put); (TOWN_UP[id.slice(2)]||[]).forEach((f,n)=>{ if(id.startsWith('b-')&&lvOf(id.slice(2))>=n+2) pxCells(f,put); }); }
+  const W=TA().W, H=TA().H, N=W*H, cov=new Uint8Array(N), em=new Set(TOWN_ART.E.split(' ')), put=(x,y,c)=>{ if(x>=0&&x<W&&y>=0&&y<H) cov[y*W+x]=em.has(c)?2:1; };
+  for(const l of TOWN_L){ const id=l.id; if(/^(sky|cloud)/.test(id)||id.startsWith('d-')&&!on(id.slice(2))||id.startsWith('p-')&&on(id.slice(2))||id.startsWith('pet-')&&!on(id.slice(4))||id==='set-camp'&&!decoSet('camp')||id==='mail-up'&&!mailNew()||id==='b-merch'&&!merchOpen()||id==='mail-down'&&mailNew()) continue; pxCells(l.f[0],put); (townUp()[id.slice(2)]||[]).forEach((f,n)=>{ if(id.startsWith('b-')&&lvOf(id.slice(2))>=n+2) pxCells(f,put); }); }
   const Q=new Float32Array(N), C=[0,1,2].map(()=>new Float32Array(N)), LC={w:[255,200,110],fire:[255,150,60],c:[90,200,255],v:[190,110,255],r:[255,60,60]};
-  for(const [x,y,r,k] of [...TOWN_ART.G,...Object.keys(TOWN_ART.DG).filter(on).flatMap(k=>TOWN_ART.DG[k]),...(snow?[[352,178,36,'w']]:[])]) for(let b=Math.max(0,y-r|0);b<Math.min(H,y+r);b++) for(let a=Math.max(0,x-r|0);a<Math.min(W,x+r);a++){ const v=1-Math.hypot(a-x,(b-y)*1.15)/r; if(v<=0) continue; const w=v**.8, i=b*W+a; Q[i]+=w; LC[k].forEach((q,j)=>C[j][i]+=q*w); }
+  for(const [x,y,r,k] of [...TA().G,...Object.keys(TA().DG).filter(on).flatMap(k=>TA().DG[k]),...(snow&&!PORT?[[352,178,36,'w']]:[])]) for(let b=Math.max(0,y-r|0);b<Math.min(H,y+r);b++) for(let a=Math.max(0,x-r|0);a<Math.min(W,x+r);a++){ const v=1-Math.hypot(a-x,(b-y)*1.15)/r; if(v<=0) continue; const w=v**.8, i=b*W+a; Q[i]+=w; LC[k].forEach((q,j)=>C[j][i]+=q*w); }
   const c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), D=g.createImageData(W,H), B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5], [A,T,pw]=t==='night'?[.56,[0,14,90],1]:[.22,[172,20,40],.55];
   for(let i=0;i<N;i++){ if(cov[i]!==1) continue; const q=Math.min(1,Math.floor(Math.min(1,Q[i])*pw*6+B[(i/W&3)*4+(i%W&3)]/16)/6), u=A*(1-q), v=Q[i]?.15*q:0, a=u+v; for(let j=0;j<3;j++) D.data[i*4+j]=(T[j]*u+(v?C[j][i]/Q[i]*v:0))/a; D.data[i*4+3]=a*255; }
   g.putImageData(D,0,0); im.setAttribute('href',c.toDataURL()); im.removeAttribute('display');
 }
 /* ของปลิวทั้งเมือง: แผ่นภาพซ้ำเลื่อนด้วย CSS ไม่ต้องวาดเมืองใหม่ทุกเฟรม */
 const FX_TILE={};
-function fxTile(k){ if(FX_TILE[k]) return FX_TILE[k]; const W=TOWN_ART.W, H=TOWN_ART.H, c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), r=mulberry(k.length*77+k.charCodeAt(k.length-1)), dot=(x,y,q,w=1,h=1)=>{ g.fillStyle=q; g.fillRect(x,y,w,h); }, [n,f]={
+function fxTile(k){ const id=k+(PORT?.H||''); if(FX_TILE[id]) return FX_TILE[id]; const W=TA().W, H=TA().H, c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d'), r=mulberry(k.length*77+k.charCodeAt(k.length-1)), dot=(x,y,q,w=1,h=1)=>{ g.fillStyle=q; g.fillRect(x,y,w,h); }, [n,f]={
   petal:[44,(x,y,i)=>{ dot(x,y,'#ffc4dc'); dot(x+1,y,i%2?'#ee7cab':'#ffeaf2'); if(i%3===0) dot(x,y+1,'#ee7cab'); }], snow1:[90,(x,y)=>dot(x,y,'#ffffff')], snow2:[46,(x,y,i)=>dot(x,y,'#ffffff',2,1+i%2)],
-  fly1:[24,(x,y)=>{ y=118+y*(H-124)/H|0; dot(x-1,y,'rgba(184,232,96,.45)',3,1); dot(x,y-1,'rgba(184,232,96,.45)',1,3); dot(x,y,'#f4ffa0'); }] }[k==='fly2'?'fly1':k]; for(let i=0;i<n;i++) f(2+r()*(W-6)|0,2+r()*(H-6)|0,i); return FX_TILE[k]=c.toDataURL(); }
+  fly1:[24,(x,y)=>{ y=118+y*(H-124)/H|0; dot(x-1,y,'rgba(184,232,96,.45)',3,1); dot(x,y-1,'rgba(184,232,96,.45)',1,3); dot(x,y,'#f4ffa0'); }] }[k==='fly2'?'fly1':k]; for(let i=0;i<n;i++) f(2+r()*(W-6)|0,2+r()*(H-6)|0,i); return FX_TILE[id]=c.toDataURL(); }
 function syncFx(){
-  const {t,snow}=TOWN_NOW, L=CALM?[]:snow?['snow1','snow2']:[...(t!=='night'&&decoSet('garden')?['petal']:[]),...(t==='night'?['fly1','fly2']:[])], k=L.join(), b=$('townFx'); if(b.dataset.k===k) return; b.dataset.k=k; b.innerHTML=L.map(x=>`<i class="fx ${x}" style="background-image:url(${fxTile(x)})"></i>`).join('');
+  const {t,snow}=TOWN_NOW, L=CALM?[]:snow?['snow1','snow2']:[...(t!=='night'&&decoSet('garden')?['petal']:[]),...(t==='night'?['fly1','fly2']:[])], k=L.join()+(PORT?.H||''), b=$('townFx'); if(b.dataset.k===k) return; b.dataset.k=k; b.innerHTML=L.map(x=>`<i class="fx ${x}" style="background-image:url(${fxTile(x)})"></i>`).join('');
 }
 setInterval(()=>{ if(!document.hidden&&!PANEL&&$('questDot')&&!$('townView').classList.contains('hide')&&townKey()!==TOWN_KEY) renderTown(); },30000);
 let TOWN_KEY='';
+/* ── เมืองแนวตั้งบนมือถือ (V3.0): ใช้ภาพชุดเดียวกับเมืองใหญ่ จัดตำแหน่งใหม่ให้เห็นครบทั้งเมืองในจอเดียว ไม่มีแถบปุ่ม กดที่อาคารหรือป้าย ──
+   PT = [รหัสชั้น, เลื่อน x, เลื่อน y, สัดส่วนที่ขยับตามความสูงจอ] · ชั้นที่ไม่อยู่ในรายการ = ไม่วาดบนมือถือ · รหัสว่าง = ของประกอบฉาก ระบุด้วยตำแหน่งเดิม x,y */
+const PHONE=matchMedia('(max-width:560px)'), PW=264, PH0=404, PH1=620;
+const PT=Object.fromEntries([['sky-day',-120,0],['sky-dusk',-120,0],['sky-night',-120,0],['sky-snow',-120,0],['cloud1',-60,0],['cloud2',-60,0],['cloud3',-60,0],['cloud4',-60,0],['cloud5',-60,0],['cloud6',-60,0],
+  ['0,17',-216,0],['0,67',-216,0],['333,62',-216,0],['b-cave',-216,0],['cave-glow',-216,0],['set-camp',-60,0],['b-tower',-268,0],['gate-flags',-132,0],['b-battle',-132,0],['torches',-132,0],
+  ['d-dragon',-214,0],['d-balloon',76,0],['d-ship',-202,-4],['smoke',0,78,.22],['b-tavern',0,78,.22],['b-tent',-206,24,.22],['tent-flag',-206,24,.22],
+  ['d-statue',-179,8,.08],['p-statue',-179,8,.08],['d-clock',-184,34,.12],['d-flower',-63,-114,.06],['p-flower',-34,-121,.06],['d-banner',-96,88,.4],['p-banner',-96,88,.4],
+  ['212,150',-96,50,.4],['water',-96,50,.4],['b-gacha',-96,50,.4],['d-swan',68,97,.42],['p-swan',68,97,.42],['pet-swan',68,97,.42],['d-sakura',-246,-3,.4],['p-sakura',-246,-3,.4],['pet-sakura',-246,-3,.4],
+  ['b-lib',-66,118,.62],['d-mill',-71,182,.66],['p-mill',-71,182,.66],['b-quest',11,82,.66],['d-lamp',-97,90,.66],['b-train',-140,44,.62],['d-camp',-203,108,.86],['p-camp',-203,108,.86],['pet-camp',-203,108,.86],['d-onsen',-46,66,.82],
+  ['b-chest',2,138,1],['sparkles',2,138,1],['b-mail',-48,142,1],['mail-down',-48,142,1],['mail-up',-48,142,1],['b-merch',-8,120,1],['d-orb',-83,180,.95],['pet-dragon',-222,22,.2],
+  ['snow-man',-60,54,.4],['snow-tree',-166,141,.86],['cat',-6,150,1],['0,85',0,124,.42],['0,259',0,134,1],['385,197',-306,180,1],['324,177',-92,92,.4],['110,134',54,-20,.08],['78,197',88,190,1],['340,143',-160,190,.8]].map(([k,x,y,f=0])=>[k,[x,y,f]]));
+/* ป้าย [ตรงกลาง x, y, สัดส่วนตามความสูง] */
+const PT_SIGN={tavern:[44,191,.22],battle:[96,93,0],tower:[32,93,0],tent:[216,203,.22],gacha:[132,233,.4],chest:[42,376,1],quest:[132,307,.66],train:[219,286,.62],cave:[232,102,0],lib:[36,280,.62],mail:[132,373,1],merch:[221,376,1]};
+/* ทางเดินของคนในเมืองแนวตั้ง */
+const PT_WAY={gate:[97,97,0],n:[97,120,.03],t2:[97,142,.08,1],nw:[97,166,.15],t3:[97,186,.22,1],w:[99,212,.36],sw:[104,238,.42,1],s:[132,250,.45,1],se:[158,238,.42,1],e:[166,214,.38],ne:[172,206,.3,1],l2:[80,240,.46],k1:[170,266,.55,1],e1:[170,298,.68,1],e5:[170,336,.85,1],c1:[164,382,1],c2:[158,394,1,1],s3:[92,394,1,1]};
+const PT_LINK='gate-n n-t2 t2-nw nw-t3 t3-w w-sw sw-s s-se se-e e-ne sw-l2 se-k1 k1-e1 e1-e5 e5-c1 c1-c2 c2-s3';
+const PT_SPOTS=[{act:'walk',at:'s'},{act:'walk',at:'t2'},{act:'shoot',x:170,y:284,f:.62,want:['archer','gunner','bomber','cleric']},{act:'chop',x:209,y:282,f:.62,want:['knight','lancer','berserker']},{act:'walk',at:'e1'},{act:'walk',at:'sw'},
+  {act:'stand',x:76,y:115,flip:true,want:['knight','lancer','berserker']},{act:'stand',x:117,y:115,want:['knight','lancer','berserker']},{act:'walk',at:'c2'},{act:'walk',at:'e5'},{act:'walk',at:'s3'}];
+let PORT=null;                                       // เมืองแนวตั้งที่ใช้อยู่ (null = เมืองใหญ่)
+function portH(){ const w=$('townWrap'), W=w.clientWidth, H=w.clientHeight; return W&&H?Math.max(PH0,Math.min(PH1,Math.floor(H/W*PW/4)*4)):PORT?.H||PH0; }
+/* พื้นเมืองแนวตั้ง: ลายหญ้าและหินตัดจากพื้นเมืองใหญ่ ถนนวาดตามทางเดินจริง */
+const PT_GR={};
+function portGround(l,H,snow,way,links){
+  const ck=H+(snow?'x':''); if(PT_GR[ck]) return PT_GR[ck];
+  const W=PW, e=H-PH0, src=new Map(); pxCells(l.f[0],(x,y,c)=>src.set(y*480+x,c)); const at=(x,y)=>src.get(y*480+x), edge=snow?'a09db0':'a68674', key=Object.keys(PXI).filter(k=>k!=="."&&!/\d/.test(k)), pal=[], id=c=>{ let i=pal.indexOf(c); if(i<0) i=pal.push(c)-1; return key[i]; };
+  const seg=links.map(([a,b])=>[way[a],way[b],/^(gate|n|t2|nw|t3)$/.test(a)?11:8]), Y=(y,f)=>y+e*f; seg.push([[42,Y(207,.24)],way.t3,7],[[36,Y(297,.62)],[84,Y(262,.55)],6],[[84,Y(262,.55)],way.l2,6],[[219,Y(302,.64)],way.e1,6],[[44,Y(393,1)],way.s3,7],[[221,Y(393,1)],way.c2,7]);
+  const cx=132, cy=Y(224,.4), dist=(x,y)=>{ let d=(Math.hypot((x-cx)/46,(y-cy)/30)-1)*30; for(const [a,b,r] of seg){ const vx=b[0]-a[0], vy=b[1]-a[1], t=Math.max(0,Math.min(1,((x-a[0])*vx+(y-a[1])*vy)/(vx*vx+vy*vy||1))); d=Math.min(d,Math.hypot(x-a[0]-vx*t,(y-a[1]-vy*t)*1.25)-r); } return d+((x*7+y*13)%5-2)*.35; };
+  const rows=[]; for(let y=88;y<H;y++){ let r='', k0='', n=0; for(let x=0;x<=W;x++){ let k='';
+      if(x<W){ if(y<156&&!at(x+216,y)) k='.'; else { const d=dist(x,y); k=id(d<0?at(202+(x+((y>>4)%2)*17)%52,184+y%16)||edge:d<1.2?edge:at(132+x%32,109+(y+((x>>5)%2)*11)%32)||edge); } }
+      if(k===k0) n++; else { if(n) r+=k0+(n>1?n:''); k0=k; n=1; } } rows.push(r); }
+  return PT_GR[ck]=[0,88,pal.join(' '),rows.join('/')];
+}
+function makePort(H){
+  const e=H-PH0, snow=isSnow(), Y=(y,f=0)=>Math.round(y+e*f), mv=l=>PT[l.id||l.f[0][0]+','+l.f[0][1]], sf=(f,x,y)=>[f[0]+x,f[1]+y,f[2],f[3]];
+  const way=Object.fromEntries(Object.entries(PT_WAY).map(([k,[x,y,f,ok]])=>[k,[x,Y(y,f),ok]])), links=PT_LINK.split(' ').map(k=>k.split('-')), at={};
+  const L=[]; for(const l of TOWN_ART.L){
+    if(l.id==='ground'||l.id==='ground-snow'){ if((l.id==='ground-snow')===snow) L.push({...l,f:[portGround(l,H,snow,way,links)]}); continue; }
+    const m=mv(l); if(!m) continue; const x=m[0], y=Y(m[1],m[2]), n=l.id==='d-lamp'&&l.y>220?[x,Y(108,1)]:[x,y];   // เสาไฟคู่ล่างอยู่ข้างตู้จดหมาย
+    if(!at[l.id]) at[l.id]=n; const q={...l,f:l.f.map(f=>sf(f,...n))}; if(l.s) q.s=sf(l.s,...n); if(l.sh) q.sh=l.sh.map(([a,b,c,d])=>[a+n[0],b+n[1],c,d]); if(l.y) q.y=l.y+n[1]; if(/^b-/.test(l.id)){ let a=1e3,c=0,d=1e3,e=0; pxCells(q.f[0],(x,y)=>{ a=Math.min(a,x); c=Math.max(c,x); d=Math.min(d,y); e=Math.max(e,y); }); q.hit=[a,d,c-a+1,e-d+1]; } L.push(q); }
+  const g=L.findIndex(l=>/^ground/.test(l.id))+1, back=L.slice(0,g), front=L.slice(g).sort((a,b)=>(a.y||0)-(b.y||0)), by=(k,p)=>{ const [x,y]=at[k]||[0,0]; return p.map(([a,b,r,c])=>[a+x,b+y,r,c]); };
+  const G=[[78,75,16,'fire'],[114,75,16,'fire'],...by('b-tavern',[[30,96,30,'w'],[68,98,24,'w']]),[32,56,20,'v'],...by('b-tent',[[422,160,20,'w']]),...by('b-gacha',[[228,140,36,'c']]),[215,92,24,'r'],...by('b-quest',[[102,196,12,'w'],[143,196,12,'w']]),...by('b-lib',[[90,143,15,'w'],[112,143,15,'w']]),...(snow?by('snow-tree',[[352,178,36,'w']]):[])];
+  const DG={}; for(const k in TOWN_ART.DG){ if(k!=='lamp'){ DG[k]=by('d-'+k,TOWN_ART.DG[k]); continue; } const u=TOWN_ART.DG.lamp, [x,y]=at['d-lamp']; DG.lamp=[...u.slice(0,4).map(([a,b,r,c])=>[a+x,b+y,r,c]),...u.slice(4).map(([a,b,r,c])=>[a+x,b+Y(108,1),r,c])]; }
+  const UP={}; for(const k in TOWN_UP) UP[k]=TOWN_UP[k].map(f=>sf(f,...(at['b-'+k]||[0,0])));
+  const link={}; links.forEach(([a,b])=>{ (link[a]=link[a]||[]).push(b); (link[b]=link[b]||[]).push(a); });
+  return {W:PW,H,L:[...back,...front],G,DG,UP,P:Object.fromEntries(Object.entries(PT_SIGN).map(([k,[x,y,f]])=>[k,[x,Y(y,f)]])),way,link,spots:PT_SPOTS.map(s=>s.at?s:{...s,y:Y(s.y,s.f)}),
+    tax:[97,Y(182,.2)],bub:{mail:[132,Y(328,1)],deco:[158,Y(196,.32)],quest:[132,Y(262,.66)],old:[216,Y(150,.22)],cave:[216,70],tavern:[56,Y(122,.22)],train:[219,Y(246,.62)],chest:[42,Y(336,1)]}};
+}
+const TA=()=>PORT||TOWN_ART, townWay=()=>PORT?PORT.way:WAY, townLink=()=>PORT?PORT.link:LINK, townSpots=()=>PORT?PORT.spots:TOWN_SPOTS, townUp=()=>PORT?PORT.UP:TOWN_UP;
+/* ป้ายอาคารบนมือถือ: ตัวหนังสือไม่เล็กกว่า 13 px และมีเลขแจ้งเตือนหรือแม่กุญแจ */
+function portSigns(){
+  const w=$('town').clientWidth||360, fs=Math.min(46,13.4/(w/(PW*4))), bh=Math.round(fs/4+5), N=townDots(), nm={battle:'สนามรบ',tent:'จัดทัพ',quest:'เควส',mail:'จดหมาย',merch:'พ่อค้าเร่'};
+  return Object.entries(PORT.P).filter(([k])=>k!=='merch'||merchOpen()).map(([k,[x,y]])=>{ const t=nm[k]||SIGN[k]||TOWN_ART.P.find(p=>p.k===k).n, lock=k==='tower'&&!towerOpen()||k==='cave'&&!caveOpen(), w=Math.round([...t].filter(c=>!/[\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]/.test(c)).length*fs*.148+9), n=lock?'':N[k]||'', gem=k==='gacha', X=Math.round(Math.min(PW-w/2-(n||lock?8:2),Math.max(w/2+2,x))), l=X-(w>>1);
+    return `<g class="bld sgn" data-b="${k}" role="button" aria-label="${t}${lock?' ยังไม่เปิด':n?` มี ${n} รายการ`:''}"><rect x="${l*4-10}" y="${y*4-64}" width="${w*4+20}" height="${bh*4+76}" fill="transparent"/><g transform="scale(4)" shape-rendering="crispEdges"><path fill="#140c1c" d="M${l+1} ${y}h${w-2}v${bh}h-${w-2}zM${l} ${y+1}h${w}v${bh-2}h-${w}z"/><path fill="#${lock?'b8a8b0':k==='battle'?'ffd84c':'fffaec'}" d="M${l+1} ${y+1}h${w-2}v${bh-2}h-${w-2}z"/><path fill="#${lock?'94848c':k==='battle'?'e0a02c':'dccbb0'}" d="M${l+1} ${y+bh-3}h${w-2}v2h-${w-2}z"/></g><text x="${X*4}" y="${y*4+bh*2+fs*.33-3}" text-anchor="middle" font-family="Kanit,Tahoma,sans-serif" font-weight="800" font-size="${fs}" fill="#2a1f33">${t}</text>${lock?`<g transform="translate(${(l+w)*4+4},${y*4-8})"><path fill="#2a1f33" d="M-20 -8h40v32h-40zM-14 -22h28v16h-8v-8h-12v8h-8z"/><path fill="#ffd84c" d="M-16 -4h32v24h-32z"/><path fill="#2a1f33" d="M-3 2h6v12h-6z"/></g>`:n?`<g transform="translate(${(l+w)*4+4},${y*4-8})"><rect x="${-fs*.7}" y="${-fs*.66}" width="${fs*1.4}" height="${fs*1.32}" fill="#2a1f33"/><rect x="${-fs*.7+4}" y="${-fs*.66+4}" width="${fs*1.4-8}" height="${fs*1.32-8}" fill="${gem?'#8c50e8':'#e0503e'}"/><text y="${fs*.34}" text-anchor="middle" font-family="Kanit" font-weight="800" font-size="${fs*(n>9?.88:.96)}" fill="#fff">${n}</text></g>`:''}</g>`; }).join('');
+}
 const SIGN={chest:'คลังทหาร',tent:'เต็นท์ทหาร'};   // ชื่อบนป้ายให้ตรงกับชื่อเมนู
 const signArt=p=>{ if(p.k!=='chest') return p.f; const w=TOWN_ART.P.find(q=>q.k==='quest'); return [w.f[0]+p.x-w.x,w.f[1]+p.y-w.y,w.f[2],w.f[3]]; };   // ป้ายเดิมของหีบสั้นไป ใช้แผ่นป้ายของกระดานเควส
 function buildTown(){
-  const snow=isSnow(), t=townTime(); TOWN_NOW={t,snow}; TOWN_KEY=townKey(); LIGHT_KEY=''; const sky=snow&&t==='day'?'snow':t;
-  TOWN_L=TOWN_ART.L.filter(({id})=>id.startsWith('sky-')?id==='sky-'+sky:id==='ground'?!snow:id==='ground-snow'||id.startsWith('snow-')?snow:true);
+  const snow=isSnow(), t=townTime(); TOWN_NOW={t,snow}; TOWN_KEY=townKey(); PORT=PHONE.matches?makePort(portH()):null; $('town').setAttribute('viewBox',`0 0 ${TA().W*4} ${TA().H*4}`); LIGHT_KEY=''; const sky=snow&&t==='day'?'snow':t;
+  TOWN_L=TA().L.filter(({id})=>id.startsWith('sky-')?id==='sky-'+sky:id==='ground'?!snow:id==='ground-snow'||id.startsWith('snow-')?snow:true);
   const attr=id=>id.startsWith('mail-')?` class="bld" data-b="mail" data-mail="${id.slice(5)}"`:id.startsWith('b-')?` class="bld" data-b="${id.slice(2)}"`:id.startsWith('d-')?` data-deco="${id.slice(2)}"`:id.startsWith('p-')?` class="plot" data-plot="${id.slice(2)}"`:id.startsWith('pet-')?` data-pet="${id.slice(4)}"`:id==='set-camp'?' data-set="camp"':id.startsWith('cloud')&&t!=='day'?` opacity="${t==='night'?.28:.7}"`:'';
   const shade=l=>l.sh?`<g data-x="1"><path fill="#3a2060" opacity=".38" d="${l.sh.map(([x,y,a,b])=>[-2,-1,0,1,2].map(j=>{ const w=Math.round(a*Math.sqrt(Math.max(0,1-(j*b/3/b)**2))-(Math.abs(j)===2?a*.18:0)); return `M${x-w} ${y+Math.round(j*b/3)}h${w*2+1}v1h-${w*2+1}z`; }).filter((d,i,A)=>A.findIndex(e=>e.split(' ')[1].split('h')[0]===d.split(' ')[1].split('h')[0])===i).join('')).join('')}"/></g>`:'';
-  let s='<g id="townRoot" transform="scale(4)">'+TOWN_L.map((l,i)=>`<g data-l="${i}"${attr(l.id)}>${shade(l)}${framesSVG(l)}${snow&&l.s?`<g data-x="1">${pxPaths(l.s)}</g>`:''}${l.id.startsWith('b-')?(TOWN_UP[l.id.slice(2)]||[]).map((f,n)=>`<g data-up="${l.id.slice(2)}" data-n="${n+2}">${pxPaths(f)}</g>`).join(''):''}${l.id==='b-gacha'?'<rect x="206" y="118" width="44" height="62" fill="transparent"/>':''}</g>`).join('')+'</g>';
-  s+=`<image id="townLight" width="${TOWN_ART.W*4}" height="${TOWN_ART.H*4}" style="image-rendering:pixelated;pointer-events:none" display="none"/>`;
-  s+=TOWN_ART.P.map(p=>`<g class="bld" data-b="${p.k}"><g transform="scale(4)">${pxPaths(signArt(p))}</g><text x="${p.x*4}" y="${p.y*4+25}" text-anchor="middle" font-family="Kanit,Tahoma,sans-serif" font-weight="800" font-size="20" fill="#2a1f33">${SIGN[p.k]||p.n}</text></g>`).join('');
+  let s='<g id="townRoot" transform="scale(4)">'+TOWN_L.map((l,i)=>`<g data-l="${i}"${attr(l.id)}>${l.hit?`<rect data-x="1" x="${l.hit[0]}" y="${l.hit[1]}" width="${l.hit[2]}" height="${l.hit[3]}" fill="transparent"/>`:''}${shade(l)}${framesSVG(l)}${snow&&l.s?`<g data-x="1">${pxPaths(l.s)}</g>`:''}${l.id.startsWith('b-')?(townUp()[l.id.slice(2)]||[]).map((f,n)=>`<g data-up="${l.id.slice(2)}" data-n="${n+2}">${pxPaths(f)}</g>`).join(''):''}${l.id==='b-gacha'?`<rect x="${l.f[0][0]-15}" y="${l.f[0][1]-7}" width="44" height="62" fill="transparent"/>`:''}</g>`).join('')+'</g>';
+  s+=`<image id="townLight" width="${TA().W*4}" height="${TA().H*4}" style="image-rendering:pixelated;pointer-events:none" display="none"/>`;
+  if(!PORT) s+=TOWN_ART.P.map(p=>`<g class="bld" data-b="${p.k}"><g transform="scale(4)">${pxPaths(signArt(p))}</g><text x="${p.x*4}" y="${p.y*4+25}" text-anchor="middle" font-family="Kanit,Tahoma,sans-serif" font-weight="800" font-size="20" fill="#2a1f33">${SIGN[p.k]||p.n}</text></g>`).join('');
   $('town').innerHTML=s+'<g id="questDot"></g>';
   ANIM.town=[]; TOWN_CLOUDS=[]; PEOPLE=[]; TOWN_LAYERS=[]; TOWN_ROOT=$('townRoot'); const gs=[...TOWN_ROOT.children];
   TOWN_L.forEach((l,i)=>{ const g=gs[i]; addAnim('town',{children:[...g.children].filter(x=>x.tagName==='g'&&!x.dataset.up&&!x.dataset.x)},l); if(l.y) TOWN_LAYERS.push({y:l.y,g}); if(l.id.startsWith('cloud')) TOWN_CLOUDS.push({g,x:l.f[0][0]}); });
@@ -2760,7 +2836,7 @@ const WAY={ gate:[228,96], n:[228,114], nw:[198,156], ne:[256,158], w:[172,176,1
   t1:[120,174], t2:[72,170,1], t3:[24,173,1], v1:[66,142], v2:[58,122,1], c1:[112,216], c2:[68,246,1], c3:[24,254,1],
   e1:[324,185,1], e2:[360,192], e4:[424,193,1], e5:[466,196,1], k1:[378,142,1], k2:[391,114,1], l2:[288,124,1], l3:[299,100,1] };
 const LINK='gate-n n-nw n-ne nw-w ne-e w-sw e-se sw-s se-s s-s2 s2-s3 w-t1 t1-t2 t2-t3 t2-v1 v1-v2 sw-c1 c1-c2 c2-c3 e-e1 e1-e2 e2-e4 e4-e5 e2-k1 k1-k2 ne-l2 l2-l3'.split(' ').reduce((m,k)=>{ const [a,b]=k.split('-'); (m[a]=m[a]||[]).push(b); (m[b]=m[b]||[]).push(a); return m; },{});
-function wayTo(a,b){ const from={[a]:null}, q=[a]; for(const n of q){ if(n===b) break; for(const m of LINK[n]) if(!(m in from)){ from[m]=n; q.push(m); } } let n=b; while(from[n]&&from[n]!==a) n=from[n]; return n; }   // ก้าวแรกของทางสั้นสุด
+function wayTo(a,b){ const from={[a]:null}, q=[a]; for(const n of q){ if(n===b) break; for(const m of townLink()[n]) if(!(m in from)){ from[m]=n; q.push(m); } } let n=b; while(from[n]&&from[n]!==a) n=from[n]; return n; }   // ก้าวแรกของทางสั้นสุด
 /* ── ทหารในเมือง = ทหารจริงในคลังของผู้เล่น (ชนิดและดาวตรงกัน) ถ้ามีเยอะจะผลัดกันออกมาจากประตูเมือง ── */
 const TOWN_SPOTS=[                                  // act: walk เดินตามถนน · stand ยืนเฝ้าประตู · chop ซ้อมกับหุ่นฟาง · shoot ยิงเป้า
   {act:'walk',at:'s'}, {act:'walk',at:'t2'},
@@ -2779,10 +2855,10 @@ function pickSoldier(spot, pool){          // เลือกอาชีพท�
   const fit=pool.filter(u=>spot.want?spot.want.includes(u.type)&&!u.hero:u.hero); return rand(fit.length?fit:pool);
 }
 function seatPerson(i,u,at){
-  const s=TOWN_SPOTS[i], old=PEOPLE[i]; old?.g.remove(); if(!u){ PEOPLE[i]=null; return; }
+  const s=townSpots()[i], old=PEOPLE[i]; old?.g.remove(); if(!u){ PEOPLE[i]=null; return; }
   const g=el('g',{'data-unit':u.id||'','data-kind':artName(u)}), n=at||s.at, lx=s.at?Math.round(Math.random()*10-5):0, ly=s.at?Math.random()*5-2.5:0;
   g.innerHTML='<path fill="#3a2060" opacity=".38" d="M-6 -1h12v2h-12zM-7 0h14v1h-14z"/><g></g><g></g><rect x="-10" y="-29" width="20" height="31" fill="transparent"/>';
-  const p=PEOPLE[i]={u,s,g,star:u.star,art:g.children[1],fx:g.children[2],frame:'',ph:Math.floor(Math.random()*9),dir:s.flip?-1:1,rest:at?0:10+Math.random()*40,node:n,lx,ly,x:s.at?WAY[n][0]+lx:s.x,y:s.at?WAY[n][1]+ly:s.y};
+  const p=PEOPLE[i]={u,s,g,star:u.star,art:g.children[1],fx:g.children[2],frame:'',ph:Math.floor(Math.random()*9),dir:s.flip?-1:1,rest:at?0:10+Math.random()*40,node:n,lx,ly,x:s.at?townWay()[n][0]+lx:s.x,y:s.at?townWay()[n][1]+ly:s.y};
   g._p=p; layerPerson(p); stepPerson(p,SCENE_T);
 }
 /* ลำดับหน้าหลัง: ใครอยู่ต่ำกว่าในภาพ = อยู่ด้านหน้า ทั้งคนและของ */
@@ -2794,20 +2870,20 @@ function layerPerson(p){
 /* ให้คนในเมืองตรงกับคลังเสมอ: แลก/ผสม/โหลดเซฟแล้วเปลี่ยนตามทันที */
 function syncPeople(){
   const real=G.roster.length>0, src=real?G.roster:TOWN_DEFAULT, used=new Set();
-  TOWN_SPOTS.forEach((s,i)=>{ const p=PEOPLE[i], u=p&&src.find(x=>real? x.id===p.u.id&&x.type===p.u.type : x===p.u);
+  townSpots().forEach((s,i)=>{ const p=PEOPLE[i], u=p&&src.find(x=>real? x.id===p.u.id&&x.type===p.u.type : x===p.u);
     if(u&&!used.has(u)&&p.star===u.star) used.add(u); else if(p) seatPerson(i,null); });
-  TOWN_SPOTS.forEach((s,i)=>{ if(PEOPLE[i]) return; const pool=src.filter(u=>!used.has(u)); if(!pool.length) return;
+  townSpots().forEach((s,i)=>{ if(PEOPLE[i]) return; const pool=src.filter(u=>!used.has(u)); if(!pool.length) return;
     const u=pickSoldier(s,pool); used.add(u); seatPerson(i,u); });
 }
 const offDuty=()=>{ const out=PEOPLE.filter(Boolean).map(p=>p.u.id); return G.roster.filter(u=>!out.includes(u.id)); };
 function swapPerson(){                     // ผลัดเปลี่ยนคนที่ยังไม่ได้ออกมา: คนเดินกลับเข้าประตูแล้วคนใหม่เดินออก
   const pool=offDuty(); if(!pool.length) return;
-  const i=Math.floor(Math.random()*TOWN_SPOTS.length), p=PEOPLE[i]; if(p&&p.s.at){ p.leave=true; p.rest=0; } else seatPerson(i,pickSoldier(TOWN_SPOTS[i],pool));
+  const i=Math.floor(Math.random()*townSpots().length), p=PEOPLE[i]; if(p&&p.s.at){ p.leave=true; p.rest=0; } else seatPerson(i,pickSoldier(townSpots()[i],pool));
 }
 function walkPerson(p){                    // คืน true ถ้ากำลังเดิน
   if(p.rest>0){ p.rest--; return false; }
-  if(!p.to){ const opt=LINK[p.node].filter(n=>n!=='gate'), fresh=opt.filter(n=>n!==p.prev); p.to=p.leave? wayTo(p.node,'gate') : rand(fresh.length&&Math.random()<.9?fresh:opt); }
-  const [X,Y,ok]=WAY[p.to], tx=X+p.lx, ty=Y+p.ly, dx=tx-p.x, dy=ty-p.y, d=Math.hypot(dx,dy);
+  if(!p.to){ const opt=townLink()[p.node].filter(n=>n!=='gate'), fresh=opt.filter(n=>n!==p.prev); p.to=p.leave? wayTo(p.node,'gate') : rand(fresh.length&&Math.random()<.9?fresh:opt); }
+  const [X,Y,ok]=townWay()[p.to], tx=X+p.lx, ty=Y+p.ly, dx=tx-p.x, dy=ty-p.y, d=Math.hypot(dx,dy);
   if(Math.abs(dx)>1) p.dir=dx<0?-1:1;
   if(d>WALK){ p.x+=dx/d*WALK; p.y+=dy/d*WALK; layerPerson(p); return true; }
   p.prev=p.node; p.node=p.to; p.to=null;
@@ -2851,23 +2927,25 @@ function giveHero(type,star){ const h=heroOf(type);
   takePull({hero:type}); }
 /* จุดแดงบนปุ่มเมนู = มีของให้รับหรือให้ทำ */
 const nearFull=()=>soldiers().length>=rosterMax()*.9;
+const townDots=()=>({quest:questReady()+warReady(),cave:caveOpen()?caveLeft():0,duel:DU.home?.claim?1:0,ach:achReady(),deco:giftReady(),mail:mailNew(),gacha:PORT?Math.min(99,Math.floor(G.cry/PULL)):0});
 function renderDots(){
   [['tower',towerOpen(),TOWER_OPEN],['cave',caveOpen(),CAVE_OPEN]].forEach(([k,ok,ch])=>{ const b=document.querySelector(`.dock [data-go=${k}]`); if(!b) return; b.classList.toggle('locked',!ok); if(ok) b.removeAttribute('title'); else b.title=`เปิดเมื่อผ่านบทที่ ${ch}`; let i=b.querySelector('.lk'); if(ok) i?.remove(); else if(!i){ i=document.createElement('i'); i.className='lk'; i.textContent='🔒'; b.append(i); } });
-  const N={quest:questReady()+warReady(),cave:caveOpen()?caveLeft():0,duel:DU.home?.claim?1:0,ach:achReady(),deco:giftReady(),mail:mailNew()};
-  for(const k in N){ const b=document.querySelector(`.dock [data-go=${k}]`); if(!b) continue; let i=b.querySelector('.dot'); if(!N[k]){ i?.remove(); continue; } if(!i){ i=document.createElement('i'); i.className='dot'; b.append(i); } i.textContent=N[k]; } }
+  const N=townDots();
+  for(const k in N){ const b=document.querySelector(`.dock [data-go=${k}]`); if(!b) continue; let i=b.querySelector('.dot'); if(!N[k]){ i?.remove(); continue; } if(!i){ i=document.createElement('i'); i.className='dot'; b.append(i); } i.textContent=N[k]; }
+  const m=N.duel+N.ach+(N.deco||0), d=$('mnDot'); d.textContent=m||(G.ver!==VERSION?'!':''); d.hidden=!d.textContent; }
 /* ป้ายบอกเรื่องส่งทหารเข้าสงครามและค่ายใกล้เต็ม: อย่างละครั้งต่อการเปิดเกม */
 const NOTED=new Set(), inTown=()=>!$('title')&&!$('promo')&&!PANEL&&!$('townView').classList.contains('hide')&&!$('story').classList.contains('show');
 function townNote(){
   $('townNote')?.remove(); if(!inTown()) return; const w=warReady(), full=nearFull(), k=full&&!NOTED.has('full')?'full':w&&!NOTED.has('war')?'war':''; if(!k) return;
   const n=document.createElement('div'), r=$('townWrap').getBoundingClientRect(); n.id='townNote'; n.className=k; n.setAttribute('role','status'); n.style.left=r.left+r.width/2+'px'; n.style.top=r.top+8+'px';
-  n.innerHTML=`<span>${full?`⚠️ ค่ายทหารใกล้เต็ม ${soldiers().length}/${rosterMax()} `:''}${w?`⚔️ ส่งทหารเข้าสงครามแลกรางวัลได้ ${w} งาน`:'ปลดทหารที่ไม่ใช้แลกคริสตัลได้'}</span><button class="btn main sm">${w?'ไปส่ง':'ไปดู'}</button><button class="btn sm" aria-label="ปิด">✖</button>`;
+  n.innerHTML=PORT?`<span>${full?`⚠️ ค่ายใกล้เต็ม ${soldiers().length}/${rosterMax()}`:`⚔️ ส่งทหารแลกรางวัลได้ ${w} งาน`}</span><button class="btn main sm">${w?'ไปส่ง':'ไปดู'}</button><button class="btn sm" aria-label="ปิด">✖</button>`:`<span>${full?`⚠️ ค่ายทหารใกล้เต็ม ${soldiers().length}/${rosterMax()} `:''}${w?`⚔️ ส่งทหารเข้าสงครามแลกรางวัลได้ ${w} งาน`:'ปลดทหารที่ไม่ใช้แลกคริสตัลได้'}</span><button class="btn main sm">${w?'ไปส่ง':'ไปดู'}</button><button class="btn sm" aria-label="ปิด">✖</button>`;
   const [go,x]=n.querySelectorAll('button'), done=()=>{ NOTED.add(k); if(w) NOTED.add('war'); n.remove(); }; go.onclick=()=>{ done(); openPanel('quest'); ACT.goto(w?'war':'old'); renderPanel(); }; x.onclick=()=>{ done(); sfx('pick'); }; $('townView').append(n); placeNote();
 }
 function renderQuestDot(){
   renderDots();
   const d=document.getElementById('questDot'); if(!d) return;
-  const n=questReady()+warReady(), dot=(x,y,c,t)=>`<circle cx="${x}" cy="${y}" r="14" fill="${c}" stroke="#2a1f33" stroke-width="3"/><text x="${x}" y="${y+6}" text-anchor="middle" font-family="Kanit" font-weight="800" font-size="15" fill="#fff">${t}</text>`;
-  d.innerHTML=(n?dot(560,904,'#e0503e',n):'')+(G.cry>=PULL?dot(980,736,'#8c50e8',Math.min(99,Math.floor(G.cry/PULL))):'')+(taxReady()?`<g class="tBub tax" data-go2="tax" role="button" aria-label="เก็บภาษีเมือง ${taxGold()} ทอง" transform="translate(${TAX_AT[0]*4},${TAX_AT[1]*4})"><title>เก็บภาษีเมือง</title><g class="tBob"><g transform="scale(4)">${pxPaths(TOWN_ART.I.coin)}</g><rect x="-70" y="-92" width="140" height="132" fill="transparent"/><rect x="-66" y="4" width="132" height="32" fill="#2a1f33"/><text y="28" text-anchor="middle" font-family="Kanit" font-weight="700" font-size="26" fill="#ffe27a">${taxHours()>=TAX_H?'เต็ม ':'+'}${taxGold().toLocaleString()}</text></g></g>`:'')+townBubbles().map(([k,x,y,go,t])=>`<g class="tBub" data-go2="${go}" role="button" aria-label="${t}" transform="translate(${x*4},${y*4})"><title>${t}</title><g class="tBob"><g transform="scale(4)">${pxPaths(TOWN_ART.I[k])}</g><rect x="-48" y="-92" width="100" height="96" fill="transparent"/></g></g>`).join('');
+  const taxAt=PORT?PORT.tax:TAX_AT, n=questReady()+warReady(), dot=(x,y,c,t)=>`<circle cx="${x}" cy="${y}" r="14" fill="${c}" stroke="#2a1f33" stroke-width="3"/><text x="${x}" y="${y+6}" text-anchor="middle" font-family="Kanit" font-weight="800" font-size="15" fill="#fff">${t}</text>`;
+  d.innerHTML=(PORT?portSigns():(n?dot(560,904,'#e0503e',n):'')+(G.cry>=PULL?dot(980,736,'#8c50e8',Math.min(99,Math.floor(G.cry/PULL))):''))+(taxReady()?`<g class="tBub tax" data-go2="tax" role="button" aria-label="เก็บภาษีเมือง ${taxGold()} ทอง" transform="translate(${taxAt[0]*4},${taxAt[1]*4})"><title>เก็บภาษีเมือง</title><g class="tBob"><g transform="scale(4)">${pxPaths(TOWN_ART.I.coin)}</g><rect x="-70" y="-92" width="140" height="132" fill="transparent"/><rect x="${PORT?-84:-66}" y="4" width="${PORT?168:132}" height="${PORT?42:32}" fill="#2a1f33"/><text y="${PORT?37:28}" text-anchor="middle" font-family="Kanit" font-weight="700" font-size="${PORT?36:26}" fill="#ffe27a">${taxHours()>=TAX_H?'เต็ม ':'+'}${taxGold().toLocaleString()}</text></g></g>`:'')+townBubbles().map(([k,x,y,go,t])=>`<g class="tBub" data-go2="${go}" role="button" aria-label="${t}" transform="translate(${x*4},${y*4})"><title>${t}</title><g class="tBob"><g transform="scale(4)">${pxPaths(TOWN_ART.I[k])}</g><rect x="-48" y="-92" width="100" height="96" fill="transparent"/></g></g>`).join('');
 }
 TOWN_ART.I.coin=[-8, -21, "fffaec 140c1c ffd84c ff4a3c ffffff dccbb0 e08a1c a85a10 ffc0b0", ".16e/.14e2de2/.2b11ed5e/.ba11edid3e/ba11ed7e/ba4b5a3ed5e/ba3bc4gba2ed5e/ba2bc2h2c2gba2e2de2/ba2bc2hc3gba4e/ba2bc2h2c2gba4b/ba2bc4hcgba4b/ba2bc2h2c2gba4b/ba3bc3g2ba5b/ba4b5a6b/ba15b/ba15b/.bf13b/.2b3a7b3/.5ba5b/.6ba3b/.7bab/.8b"];
 /* ไอคอนลอยเหนืออาคารที่มีของให้รับหรือให้ทำ: เรียงตามความสำคัญ ไม่เกิน 3 อัน */
@@ -2875,15 +2953,15 @@ const TAX_AT=[258,112];                               // ลานหน้า�
 setInterval(()=>{ if(taxReady()&&inTown()) renderQuestDot(); },6e4);
 function townBubbles(){
   const up=['tavern','train','chest','quest'].find(k=>TOWN_LV[k].cost[lvOf(k)-1]<=G.gold), at={tavern:[44,44],train:[359,204],chest:[38,196],quest:[120,178]};
-  return [mailNew()&&['mail',180,188,'mail',`มีจดหมายใหม่ ${mailNew()} ฉบับ`],giftReady()&&['gift',228,124,'deco','รับของขวัญเมืองวันนี้'],questReady()&&['scroll',120,178,'quest','รับรางวัลเควส'],nearFull()&&['cry',398,152,'old','ค่ายใกล้เต็ม ปลดทหารแลกคริสตัล'],caveOpen()&&caveLeft()&&['skull',390,88,'cave',`ลงถ้ำปีศาจได้อีก ${caveLeft()} ครั้ง`],up&&!(up==='quest'&&questReady())&&['up',...at[up],up,'เงินพออัปเกรด']].filter(Boolean).slice(0,3);
+  return [mailNew()&&['mail',180,188,'mail',`มีจดหมายใหม่ ${mailNew()} ฉบับ`],giftReady()&&['gift',228,124,'deco','รับของขวัญเมืองวันนี้'],questReady()&&['scroll',120,178,'quest','รับรางวัลเควส'],nearFull()&&['cry',398,152,'old','ค่ายใกล้เต็ม ปลดทหารแลกคริสตัล'],caveOpen()&&caveLeft()&&['skull',390,88,'cave',`ลงถ้ำปีศาจได้อีก ${caveLeft()} ครั้ง`],up&&!(up==='quest'&&questReady())&&['up',...at[up],up,'เงินพออัปเกรด']].filter(Boolean).slice(0,3).map(b=>PORT?[b[0],...(PORT.bub[b[3]]||[132,200]),b[3],b[4]]:b);
 }
 function sayAt(x,y,t){
-  $('say')?.remove(); const w=[...t].filter(c=>!/[\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]/.test(c)).length*10.5+28; x=Math.max(w/2+8,Math.min(TOWN_ART.W*4-8-w/2,x)); y=Math.max(44,y);
-  const b=el('g',{id:'say',transform:`translate(${x},${y})`},$('town')); b.innerHTML=`<path fill="#2a1f33" d="M${-w/2} -40h${w}v34h-${w/2-10}l-10 12v-12h-${w/2}z"/><path fill="#fffaec" d="M${-w/2+4} -36h${w-8}v26h-${w-8}z"/><text y="-17" text-anchor="middle" font-family="Kanit,Tahoma,sans-serif" font-weight="600" font-size="18" fill="#2a1f33">${t}</text>`;
+  $('say')?.remove(); const w=[...t].filter(c=>!/[\u0e31\u0e34-\u0e3a\u0e47-\u0e4e]/.test(c)).length*10.5*(PORT?1.9:1)+28, k=PORT?1.9:1; x=Math.max(w/2+8,Math.min(TA().W*4-8-w/2,x)); y=Math.max(44,y);
+  const b=el('g',{id:'say',transform:`translate(${x},${y})`},$('town')); b.innerHTML=`<path fill="#2a1f33" d="M${-w/2} ${-6-34*k}h${w}v${34*k}h-${w/2-10}l-10 12v-12h-${w/2}z"/><path fill="#fffaec" d="M${-w/2+4} ${-2-34*k}h${w-8}v${34*k-8}h-${w-8}z"/><text y="${-6-11*k}" text-anchor="middle" font-family="Kanit,Tahoma,sans-serif" font-weight="600" font-size="${18*k}" fill="#2a1f33">${t}</text>`;
   clearTimeout(sayAt.t); sayAt.t=setTimeout(()=>b.remove(),2200);
 }
 /* ตัวนำโชค: แตะแล้วทักทาย ไม่ให้ของ */
-function pokePet(g){ const k=g.dataset.pet, l=TOWN_ART.L.find(l=>l.id==='pet-'+k); sfx('pick'); sayAt((l.f[0][0]+8)*4,(l.f[0][1]-3)*4,rand(PETS[k])); }
+function pokePet(g){ const k=g.dataset.pet, l=TA().L.find(l=>l.id==='pet-'+k); sfx('pick'); sayAt((l.f[0][0]+8)*4,(l.f[0][1]-3)*4,rand(PETS[k])); }
 $('town').addEventListener('click',e=>{ const go=e.target.closest('[data-go2]'); if(go?.dataset.go2==='tax'){ takeTax(); save(); return renderQuestDot(); } if(go){ openPanel(go.dataset.go2==='old'?'chest':go.dataset.go2); if(go.dataset.go2==='old'){ ACT.goto('old'); renderPanel(); } if(go.dataset.go2==='quest'){ QTAB='day'; renderPanel(); } return; } const who=e.target.closest('[data-unit]'); if(who) return poke(who); const pet=e.target.closest('[data-pet]'); if(pet) return pokePet(pet); if(e.target.closest('[data-plot]')) return openPanel('deco'); const b=e.target.closest('.bld'); if(b) openPanel(b.dataset.b); });
 const townHover=k=>$('town').querySelectorAll('.bld').forEach(n=>n.classList.toggle('hov',n.dataset.b===k));
 $('town').addEventListener('mouseover',e=>townHover(e.target.closest('.bld')?.dataset.b));
@@ -2936,19 +3014,20 @@ let AUTH_OK=false;                               // รู้แล้วว่�
 function loginTip(){
   const b=$('lgTip'), on=AUTH_OK&&!!SB&&!USER; b.classList.toggle('hide',!on); if(!on) return placeNote(); if(!b.firstChild){ b.innerHTML=`${G_ICON}<span>ล็อกอิน Google<small>รับ 💎 2,000 คริสตัล</small></span>`; b.onclick=login; }
   const v=$('townView').getBoundingClientRect(), w=$('townWrap').getBoundingClientRect(), t=$('town').getBoundingClientRect(); if(!w.width) return;
-  if(w.height<90){ b.classList.add('hide'); return placeNote(); }   // จอเล็กมากจนเหลือเมืองนิดเดียว: ใช้ปุ่มล็อกอินด้านล่างแทน ไม่ให้ป้ายทับเมนู
+  if(w.height<90&&!PORT){ b.classList.add('hide'); return placeNote(); }   // จอเล็กมากจนเหลือเมืองนิดเดียว: ใช้ปุ่มล็อกอินด้านล่างแทน ไม่ให้ป้ายทับเมนู
+  if(PORT){ b.style.top=b.style.right=''; return placeNote(); }
   b.style.top=Math.max(w.top,t.top)-v.top+10+'px'; b.style.right=v.right-Math.min(w.right,t.right)+10+'px'; placeNote();
 }
 /* มือถือแนวตั้ง: เมืองกว้างกว่าจอ ลูกศรบอกว่ายังมีต่อทางซ้ายหรือขวา */
 function townArrows(){
-  const w=$('townWrap'), max=w.scrollWidth-w.clientWidth, on=max>8&&w.clientHeight>=90, v=$('townView').getBoundingClientRect(), b=w.getBoundingClientRect();
+  const w=$('townWrap'), max=w.scrollWidth-w.clientWidth, on=!PORT&&max>8&&w.clientHeight>=90, v=$('townView').getBoundingClientRect(), b=w.getBoundingClientRect();
   [['twL',on&&w.scrollLeft>6,-1],['twR',on&&w.scrollLeft<max-6,1]].forEach(([id,show,d])=>{ const n=$(id); n.classList.toggle('hide',!show); if(!show) return;
     if(!n.firstChild){ n.innerHTML=ARW(d); n.onclick=()=>{ sfx('pick'); w.scrollBy({left:d*w.clientWidth*.7,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }; }
     n.style.top=b.top-v.top+b.height/2-26+'px'; n.style.left=(d<0?b.left-v.left+4:b.right-v.left-48)+'px'; });
 }
 $('townWrap').addEventListener('scroll',townArrows,{passive:true});
-new ResizeObserver(()=>{ loginTip(); townArrows(); }).observe($('townWrap'));
-function placeNote(){ const n=$('townNote'), b=$('lgTip'); if(!n) return; const top=$('townWrap').getBoundingClientRect().top+8; n.style.top=top+'px'; if(b.classList.contains('hide')) return;
+new ResizeObserver(()=>{ if(PORT||PHONE.matches) fitTown(); loginTip(); townArrows(); }).observe($('townWrap'));
+function placeNote(){ const n=$('townNote'), b=$('lgTip'); if(!n) return; const top=$('townWrap').getBoundingClientRect().top+8; n.style.top=top-(PORT?6:0)+'px'; if(PORT||b.classList.contains('hide')) return;
   const a=n.getBoundingClientRect(), c=b.getBoundingClientRect(); if(a.right>c.left-6&&a.bottom>c.top-6) n.style.top=c.bottom+6+'px'; }
 const PC_BTNS=matchMedia('(min-width:901px) and (min-height:481px)');
 /* PC: กรอบเดียวใช้ทุกโหมด = ช่องของภาพเมือง คำนวณเองเพราะตอนสู้หน้าเมืองถูกซ่อน (ความกว้างแถบข้างจำไว้จากตอนที่เห็น) */
@@ -2960,7 +3039,10 @@ function fitFrame(){
   FRAMED=fw>=900; root.classList.toggle('framed',FRAMED); if(!FRAMED) return;   // หน้าต่างแคบ (แท็บเล็ต): กรอบเมืองเล็กเกินจะอ่าน ใช้เต็มจอเหมือนเดิม
   for(const [k,v] of Object.entries({fx:x,fy:y,fw,fh:h,bx:x-pl,by:y-pt})) root.style.setProperty('--'+k,v+'px');
 }
-function fitTown(){ fitFrame(); const w=$('townWrap'), W=w.clientWidth, H=w.clientHeight; if(!W||!H) return; const A=1920/1080, side=getComputedStyle($('townView')).gridTemplateColumns.split(' ').length>1, h=side?Math.min(H,W/A):Math.max(Math.min(H,W/A*2.9),W/A), t=$('town'); t.style.height=h+'px'; t.style.width=h*A+'px'; const f=$('townFx').style; f.left=t.offsetLeft+'px'; f.top=t.offsetTop+'px'; f.width=t.offsetWidth+'px'; f.height=t.offsetHeight+'px'; loginTip(); }
+function fitTown(){ fitFrame(); const w=$('townWrap'), W=w.clientWidth, H=w.clientHeight; if(!W||!H) return;
+  if(!!PORT!==PHONE.matches||PORT&&portH()!==PORT.H){ if($('questDot')) return renderTown(); }
+  if(PORT){ const k=Math.min(W/PW,H/PORT.H), t=$('town'), f=$('townFx').style; t.style.width=PW*k+'px'; t.style.height=PORT.H*k+'px'; f.left=(W-PW*k)/2+'px'; f.top=(H-PORT.H*k)/2+'px'; f.width=PW*k+'px'; f.height=PORT.H*k+'px'; if(PORT.k!==k){ PORT.k=k; renderQuestDot(); } return loginTip(); }
+  const A=1920/1080, side=getComputedStyle($('townView')).gridTemplateColumns.split(' ').length>1, h=side?Math.min(H,W/A):Math.max(Math.min(H,W/A*2.9),W/A), t=$('town'); t.style.height=h+'px'; t.style.width=h*A+'px'; const f=$('townFx').style; f.left=t.offsetLeft+'px'; f.top=t.offsetTop+'px'; f.width=t.offsetWidth+'px'; f.height=t.offsetHeight+'px'; loginTip(); }
 /* PC: ปุ่มออโต้กับไปต่อเองอยู่ล่างแผงขวา · มือถือ: อยู่แถบใต้กระดานเหมือนเดิม */
 function placeAuto(){ const a=$('btnAuto'), n=$('btnAutoNext'), box=$('autoBtns'); if(PC_BTNS.matches===(a.parentNode===box)) return; if(PC_BTNS.matches) box.append(a,n); else $('btnTown').after(a,n); }
 function fitBattle(){
@@ -3169,17 +3251,18 @@ function tentHTML(){
     grid+=`<button class="cell ${c===2?'front':''} ${u&&u.hero?'hero'+hbg(u):''} ${TENT.pick===r+','+c?'sel':''} ${TENT.unit?'can':''}" data-a="tc" data-v="${r},${c}"${u?` data-id="${u.id}"`:''}>${u?uIcon(u)+`<span class="cs s${u.star}">${stars(u.star)}</span>`:'<span class="emp">+</span>'}</button>`;
   }
   const types=Object.values(P.slots).map(id=>unitById(id)?.type).filter(Boolean);
-  return `<div class="two tentTwo"><div class="col"><div class="seg">${tabs}</div>
+  return `<div class="two tentTwo ${TENT.ren?'ren':''}"><div class="col"><div class="seg">${tabs}<button class="tnB ${TENT.ren?'on':''}" data-a="tnm" aria-label="เปลี่ยนชื่อทัพ">✏️ ชื่อ</button></div>
    <div class="gwrap"><div class="tgrid">${grid}</div></div>
    <div class="row"><button class="btn sm gold" data-a="auto" ${G.roster.length?'':'disabled'}>🤖 จัดอัตโนมัติ</button><button class="btn sm" data-a="undo" ${undoStack(TENT.p).length?'':'disabled'}>↩️ ย้อน</button><button class="btn sm" data-a="pclr">🧹 ล้าง</button><button class="btn sm ${G.active===TENT.p?'':'main'}" data-a="pact" ${G.active===TENT.p?'disabled':''}>${G.active===TENT.p?'✔ ทัพนี้ออกรบอยู่':'⚔️ ใช้ทัพนี้ออกรบ'}</button></div>
    <div class="bonus" id="bonusBox">${bonusHTML(P.slots)}</div></div>
    <div class="col tentTop"><div class="row tinfo" style="justify-content:flex-start;flex-wrap:nowrap"><input id="pname" value="${esc(P.name)}" maxlength="12" aria-label="ชื่อทัพ"><button class="btn sm" data-a="pren">เปลี่ยนชื่อ</button><p class="hint">ทหาร ${types.length}/${MAX_UNITS}</p></div>
-   ${fltBar(true)}<p class="hint keep">${TENT.unit?'แตะช่องที่อยากวาง · แตะทหารตัวเดิมเพื่อยกเลิก':TENT.pick?'เลือกช่องแล้ว แตะทหารเพื่อใส่ หรือแตะช่องอื่นเพื่อย้าย':'แตะทหารแล้วแตะช่อง หรือลากลงตาราง · ขวาสุดคือแนวหน้า · แตะ 2 ครั้งเพื่อถอด'}</p><div class="pg" id="fltGrid" data-min="2">${GRID.tent()}</div></div></div>`;
+   ${fltBar(true)}<p class="hint keep ${TENT.unit||TENT.pick?'':'idle'}">${TENT.unit?'แตะช่องที่อยากวาง · แตะทหารตัวเดิมเพื่อยกเลิก':TENT.pick?'เลือกช่องแล้ว แตะทหารเพื่อใส่ หรือแตะช่องอื่นเพื่อย้าย':'แตะทหารแล้วแตะช่อง หรือลากลงตาราง · ขวาสุดคือแนวหน้า · แตะ 2 ครั้งเพื่อถอด'}</p><div class="pg" id="fltGrid" data-min="2">${GRID.tent()}</div></div></div>`;
 }
 ACT.tp=v=>{ TENT.p=+v; TENT.pick=TENT.unit=null; };
 ACT.pact=()=>{ G.active=TENT.p; toast('ตั้ง '+G.presets[TENT.p].name+' เป็นทัพออกรบ'); };
 ACT.pclr=()=>{ setSlots(TENT.p,{}); TENT.pick=TENT.unit=null; };
-ACT.pren=()=>{ const v=$('pname').value.trim(); if(v) G.presets[TENT.p].name=v.slice(0,12); };
+ACT.tnm=()=>{ TENT.ren=!TENT.ren; };
+ACT.pren=()=>{ TENT.ren=false; const v=$('pname').value.trim(); if(v) G.presets[TENT.p].name=v.slice(0,12); };
 ACT.tc=v=>{
   if(TENT.unit){ const sl=G.presets[TENT.p].slots, id=TENT.unit, next=moveSlots(sl,{id},v); TENT.unit=null; if(next){ setSlots(TENT.p,next); sfx('pick'); } else toast(whyNot(sl,id)); return; }
   const sl=G.presets[TENT.p].slots, k=TENT.pick;
@@ -3351,7 +3434,12 @@ $('panelBox').addEventListener('change',e=>{ if(e.target.id==='farmChk'){ G.farm
 /* ════════════════════════════════════════════════════════════
    12) BATTLE (เชื่อมกับระบบต่อสู้)
    ════════════════════════════════════════════════════════════ */
+function townMenu(on){ $('townView').classList.toggle('mnu',on); $('btnMenu').setAttribute('aria-expanded',on); }
+$('btnMenu').onclick=()=>{ sfx('pick'); townMenu(!$('townView').classList.contains('mnu')); };
+$('dockR').addEventListener('click',e=>{ if(e.target===$('dockR')||e.target.closest('.btn,#btnVer')) townMenu(false); });
+addEventListener('keydown',e=>{ if(e.key==='Escape') townMenu(false); });
 function showScreen(k){
+  document.documentElement.classList.toggle('inTown',k==='town'); townMenu(false);
   $('townView').classList.toggle('hide',k!=='town');
   $('battleView').classList.toggle('hide',k!=='battle');
   if(k==='town'){ renderTown(); setMusic('town'); if(G.promo!=='raven') setTimeout(maybePromo,600); }
@@ -3515,11 +3603,11 @@ MODES.bounty={
     const gold=q&&!q.done?q.gold:0; if(q) q.done=true; modeWin(gold,false); const left=q?G.bounty.list.filter(x=>!x.done).length:0;
     return {sub:left?`งานสำเร็จ · วันนี้เหลืออีก ${left} งาน`:'งานล่าค่าหัววันนี้ครบแล้ว พรุ่งนี้มาใหม่', btns:left?'<button class="btn main" data-e="next">🎯 งานถัดไป</button>':'', reward:rewardRow({gold},'')}; }
 };
-function modeTabs(k,hard){ return `<div class="seg">${[['battle','🗺️ เนื้อเรื่อง'],['tower','🗼 หอคอย'],['cave','😈 ถ้ำปีศาจ'],['endless','🏃 หนีตาย'],['duel','⚔️ ดวล']].map(([v,n])=>`<button class="${k===v&&!(hard&&HARD_ON&&hardOpen())?'on':''}" data-a="${v==='battle'?'hard':'mode'}" data-v="${v==='battle'?0:v}">${n}</button>`).join('')}<button class="${k==='battle'&&HARD_ON&&hardOpen()?'on':''}" data-a="hard" data-v="1" ${hardOpen()?'':'disabled'}>${hardOpen()?'🔥 โหมดยาก':`🔒 โหมดยาก (จบบท ${HARD_CH})`}</button></div>`; }
+function modeTabs(k,hard){ return `<div class="seg mTabs">${[['battle','🗺️ เนื้อเรื่อง'],['tower','🗼 หอคอย'],['cave','😈 ถ้ำปีศาจ'],['endless','🏃 หนีตาย'],['duel','⚔️ ดวล']].map(([v,n])=>`<button class="${k===v&&!(hard&&HARD_ON&&hardOpen())?'on':''}" data-a="${v==='battle'?'hard':'mode'}" data-v="${v==='battle'?0:v}">${n}</button>`).join('')}<button class="${k==='battle'&&HARD_ON&&hardOpen()?'on':''}" data-a="hard" data-v="1" ${hardOpen()?'':'disabled'}>${hardOpen()?'🔥 โหมดยาก':`🔒 โหมดยาก<span class="mL"> (จบบท ${HARD_CH})</span>`}</button></div>`; }
 ACT.mode=v=>{ PANEL=v; if(v==='duel'&&!DU.busy) loadDuel(); };
 const armyPick=()=>{ const n=Object.keys(G.presets[G.active].slots).length;
   return `<div class="armyRow"><b>ทัพออกรบ</b><div class="seg">${G.presets.map((p,i)=>`<button class="${G.active===i?'on':''}" data-a="bact" data-v="${i}">${esc(p.name)} (${Object.keys(p.slots).length})</button>`).join('')}</div><button class="btn sm" data-a="goto" data-v="tent">จัดทัพ</button></div>${n?'':'<p class="warn">⚠️ ทัพนี้ยังไม่มีทหาร ไปจัดที่เต็นท์ก่อน</p>'}`; };
-const PHONE=matchMedia('(max-width:560px)'); let FL_AT=0, FL_GO=-1;      // มือถือ: รายการชั้นแบ่งหน้าแทนการย่อ เปิดมาที่หน้าของชั้นถัดไป
+let FL_AT=0, FL_GO=-1;      // มือถือ: รายการชั้นแบ่งหน้าแทนการย่อ เปิดมาที่หน้าของชั้นถัดไป
 function towerHTML(){
   if(!towerOpen()) return modeTabs('tower')+`<p class="warn">🔒 หอคอยเปิดเมื่อผ่านบทที่ ${TOWER_OPEN} (${CHAPTERS[TOWER_OPEN-1].name})</p><p class="hint">ชั้นละ 1 ด่าน ทุก 10 ชั้นเจอบอส ปีนได้ไม่จำกัด</p>`;
   const T=G.tower, f=T.cur, base=towerCamp(f), ch=towerCh(f); let fl='';
@@ -3629,11 +3717,12 @@ async function bossEnter(){
 function caveHTML(){
   const k=caveKey(), B=CAVE[k], L=caveLv(), best=G.cave.best[k]||0, P=cavePrize(k,L), left=caveLeft(), open=caveOpen();
   const week=['mon','tue','wed','thu','fri','sat','sun'].map((x,i)=>`<div class="cvD ${x===k?'on':''}" title="${CAVE[x].name}">${caveMini('cv_'+x,i)}<b>${x===k?'วันนี้':CAVE[x].day}</b><small>${CAVE[x].name}</small></div>`).join('');
-  return modeTabs('cave')+(open?'':`<p class="warn">🔒 ถ้ำปีศาจเปิดเมื่อผ่านบทที่ ${CAVE_OPEN} (${CHAPTERS[CAVE_OPEN-1].name})</p>`)+`<div class="cvTop"><div class="cvPic">${caveBig('cv_'+k,[...toneOf({cv:k,tone:B.tone,race:'demon'}).slice(1,3),B.aura,'#2a1c38'],B.aura)}<b class="cvTag">บอสวัน${B.day}</b></div><div class="cvInfo"><h3>😈 ${B.name}</h3><p class="lore">${CAVE_LORE[k]}</p><ul>${B.ds.map(t=>`<li>${t}</li>`).join('')}</ul><p><b>แนะนำ:</b> ${B.need.map(t=>`<span class="tag on">${ICON[t]} ${UNIT_TYPES[t].name}</span>`).join(' ')}<br>${B.tip}</p>
+  return modeTabs('cave')+(open?'':`<p class="warn">🔒 ถ้ำปีศาจเปิดเมื่อผ่านบทที่ ${CAVE_OPEN} (${CHAPTERS[CAVE_OPEN-1].name})</p>`)+`<div class="cvTop"><div class="cvPic">${caveBig('cv_'+k,[...toneOf({cv:k,tone:B.tone,race:'demon'}).slice(1,3),B.aura,'#2a1c38'],B.aura)}<b class="cvTag">บอสวัน${B.day}</b></div><div class="cvInfo ${CAVE_SK?'sk':''}"><h3>😈 ${B.name}<button class="btn sm cvSkB" data-a="cvsk">${CAVE_SK?'↩️ ปิด':'📖 สกิลบอส'}</button></h3><p class="lore">${CAVE_LORE[k]}</p><ul>${B.ds.map(t=>`<li>${t}</li>`).join('')}</ul><p class="cvNd"><b>แนะนำ:</b> ${B.need.map(t=>`<span class="tag on">${ICON[t]} ${UNIT_TYPES[t].name}</span>`).join(' ')}<br><span class="cvTp">${B.tip}</span></p>
     <div class="cvLv"><button class="btn sm" data-a="cvlv" data-v="-1" ${L>1?'':'disabled'} aria-label="ลดระดับ">${ARW(-1)}</button><b>ระดับ ${L}</b><button class="btn sm" data-a="cvlv" data-v="1" ${L<Math.min(CAVE_MAX,best+1)?'':'disabled'} aria-label="เพิ่มระดับ">${ARW(1)}</button><div class="cvWin"><b>ชนะได้</b><span>💰${P.gold}</span><span>💎${P.cry}</span><span>🌑${P.shard}</span></div></div>
     <button class="btn main" data-a="cvgo" ${open&&left?'':'disabled'}>⚔️ ลงถ้ำ (วันนี้เหลือ ${left}/${CAVE_DAY})</button></div></div>
    <div class="cvWeek" aria-label="บอสประจำวัน">${week}</div><p class="hint">🌑 เศษฮีโร่เงา ${G.item.shard}/${SHADOW_COST} แลกเรเวนที่ตู้เงา<span class="cvMore"> · แพ้ก็ได้รางวัลตามเลือดที่ตีได้</span> · เปลี่ยนบอสเที่ยงคืน</p>${armyPick()}`;
 }
+let CAVE_SK=false; ACT.cvsk=()=>{ CAVE_SK=!CAVE_SK; };
 ACT.cvlv=v=>{ CAVE_LV=caveLv()+ +v; sfx('pick'); };
 ACT.cvgo=()=>{ if(!caveOpen()||!caveLeft()||!needTeam()) return; PANEL=null; $('panel').classList.remove('show'); S.farm={n:0,gold:0,lose:0}; MODES.cave.enter(); };
 /* บอสถ้ำออกสกิลในฉากจริง */
@@ -3773,7 +3862,7 @@ function duelHTML(){
   if(!duelReady()) return head+(SB?`<p>ล็อกอินด้วย Google เพื่อส่งทัพป้องกันและท้าดวลผู้เล่นอื่น</p><div class="row"><button class="gbtn" data-a="login">${G_ICON} เข้าสู่ระบบด้วย Google</button></div>`:'<p class="warn">ดวลได้เมื่อเล่นบน arena-3x3-playtest.vercel.app เท่านั้น</p>');
   const H=DU.home, err=DU.err?`<p class="warn">⚠️ ${esc(DU.err)}</p>`:'';
   if(!H) return head+err+(DU.busy?'<p class="hint">กำลังเปิดลานดวล...</p>':'<div class="row"><button class="btn" data-a="duelLoad">🔄 โหลดใหม่</button></div>');
-  const tabs=`<div class="seg">${[['go','⚔️ ท้าดวล'],['find','🔍 ค้นชื่อ'],['def','🛡️ ทัพป้องกัน'],['log','📜 ใครมาท้า'],['board','🏆 อันดับ']].map(([k,n])=>`<button class="${DU.tab===k?'on':''}" data-a="duelTab" data-v="${k}">${n}</button>`).join('')}</div>`;
+  const tabs=`<div class="seg mTabs">${[['go','⚔️ ท้าดวล'],['find','🔍 ค้นชื่อ'],['def','🛡️ ทัพป้องกัน'],['log','📜 ใครมาท้า'],['board','🏆 อันดับ']].map(([k,n])=>`<button class="${DU.tab===k?'on':''}" data-a="duelTab" data-v="${k}">${n}</button>`).join('')}</div>`;
   const claim=H.claim?`<div class="quest hot"><div>🎁 สัปดาห์ก่อนได้อันดับ ${H.claim.rank} (${H.claim.pts} คะแนน)</div><button class="btn sm gold" data-a="duelClaim" ${DU.busy?'disabled':''}>รับ 💎${H.claim.cry}</button></div>`:'';
   return head+tabs+err+claim+(DU.tab==='def'?duelDef(H):DU.tab==='board'?duelBoard(H):DU.tab==='log'?duelLog(H):duelGoHTML(H,DU.tab==='find'));
 }
@@ -4345,7 +4434,7 @@ function guideAim(){                                  // → [กรอบบน
     return n===3&&PANEL==='gacha'&&GACHA.res&&!GACHA.anim||n!==3&&PANEL!=='gacha'?at(P.querySelector('.phead .back'),n===3?'ได้ทหารใหม่แล้ว กลับไปจัดทัพ':'กลับเมืองก่อน'):null;
   }
   if($('overlay').classList.contains('show')) return n===2?at('#endCard [data-e=guide]',''):null;
-  if(!$('townView').classList.contains('hide')) return at(`.dock [data-go=${[,'battle','gacha','tent'][n]}]`,[,'เริ่มที่สนามรบ','ไปเรียกทหารใหม่','ใส่ทหารใหม่เข้าทัพ'][n]);
+  if(!$('townView').classList.contains('hide')) return at(PORT?`#town .sgn[data-b=${[,'battle','gacha','tent'][n]}]`:`.dock [data-go=${[,'battle','gacha','tent'][n]}]`,[,'เริ่มที่สนามรบ','ไปเรียกทหารใหม่','ใส่ทหารใหม่เข้าทัพ'][n]);
   if(n!==1||S.adv?.mode) return null;
   if(S.phase==='deploy') return at('#btnStart','พร้อมแล้วกดเริ่ม');
   if(S.phase!=='battle'||S.busy||S.auto||!isHuman(S.turn)||S.turnNo>3) return null;
@@ -4354,7 +4443,7 @@ function guideAim(){                                  // → [กรอบบน
 }
 function drawGuide(){
   const n=$('guide'), a=document.hidden?null:guideAim(); n.classList.toggle('hide',!a); if(!a) return; n.classList.toggle('bare',!a[1]);
-  const [r,t]=a, side=innerWidth>innerHeight&&r.right<innerWidth*.3&&!!$('townView').querySelector('.dock')&&!PANEL&&!$('townView').classList.contains('hide'), up=r.top>innerHeight*.45||r.top>150, b=$('guBox'), txt=`${guideStep()}/3 ${t}`; if($('guTxt').textContent!==txt) $('guTxt').textContent=txt;
+  const [r,t]=a, side=!PORT&&innerWidth>innerHeight&&r.right<innerWidth*.3&&!!$('townView').querySelector('.dock')&&!PANEL&&!$('townView').classList.contains('hide'), up=r.top>innerHeight*.45||r.top>150, b=$('guBox'), txt=`${guideStep()}/3 ${t}`; if($('guTxt').textContent!==txt) $('guTxt').textContent=txt;
   Object.assign($('guRing').style,{left:r.left-5+'px',top:r.top-5+'px',width:r.width+10+'px',height:r.height+10+'px'});
   n.classList.toggle('side',side);
   if(side){ const m=r.top+r.height/2; Object.assign($('guArr').style,{left:r.right+10+'px',top:m-18+'px'}); b.style.left=r.right+52+'px'; b.style.top=m-b.offsetHeight/2+'px'; return n.classList.remove('dn'); }
@@ -4366,13 +4455,13 @@ setInterval(drawGuide,160); addEventListener('resize',drawGuide);
 function drawTip(){
   const n=$('tipBox'), w=$('townWrap').getBoundingClientRect();
   if(!inTown()||!w.width||w.height<90||$('townNote')||guideStep()) return n.classList.add('hide');
-  const back=n.classList.contains('hide'), low=w.height<200, min=low?!TIP_OPEN:!!CFG.tipMin, v=$('townView').getBoundingClientRect(), t=$('town').getBoundingClientRect(), g=$('lgTip'), x=Math.max(w.left,t.left)+10, end=g.classList.contains('hide')?Math.min(w.right,t.right)-4:g.getBoundingClientRect().left, was=n.classList.contains('min');
+  const back=n.classList.contains('hide'), low=w.height<200||!!PORT, min=low?!TIP_OPEN:!!CFG.tipMin, v=$('townView').getBoundingClientRect(), t=$('town').getBoundingClientRect(), g=$('lgTip'), x=Math.max(w.left,t.left)+10, end=g.classList.contains('hide')?Math.min(w.right,t.right)-4:g.getBoundingClientRect().left, was=n.classList.contains('min');
   if(TIP_I<0||back||was!==min||Date.now()-TIP_AT>=TIP_MS){
     if(!(was&&!min)||TIP_I<0) do TIP_I=(TIP_I+1)%TIPS.length; while(!tipOk(TIPS[TIP_I]));
     TIP_AT=Date.now(); const [i,h,d]=TIPS[TIP_I], b=$('tipGo'); b.innerHTML=`<i>${min?'💡':i}</i><span><b>${h}</b>${d()}</span><u></u>`; if(min) b.setAttribute('aria-label','เปิดเกร็ดสอนเล่น'); else b.removeAttribute('aria-label'); }
-  n.classList.remove('hide'); n.classList.toggle('min',min); n.style.width=Math.min(300,end-x-6)+'px'; n.style.left=x-v.left+'px'; n.style.top=Math.max(w.top,t.top)-v.top+10+'px';
+  n.classList.remove('hide'); n.classList.toggle('min',min); n.style.width=Math.min(300,end-x-6)+'px'; if(PORT){ n.style.left=(min?t.right-v.left-54:t.left-v.left+8)+'px'; n.style.width=t.width-16+'px'; n.style.top=t.top-v.top+6+'px'; return; } n.style.left=x-v.left+'px'; n.style.top=Math.max(w.top,t.top)-v.top+10+'px';
 }
-const tipFold=on=>{ TIP_OPEN=!on; if($('townWrap').clientHeight>=200){ CFG.tipMin=on; saveCfg(); } sfx('pick'); drawTip(); };
+const tipFold=on=>{ TIP_OPEN=!on; if($('townWrap').clientHeight>=200&&!PORT){ CFG.tipMin=on; saveCfg(); } sfx('pick'); drawTip(); };
 $('tipGo').onclick=()=>{ if($('tipBox').classList.contains('min')) tipFold(false); else goPage(TIPS[TIP_I][3]); };
 $('tipX').onclick=()=>tipFold(true);
 setInterval(()=>{ if(!document.hidden) drawTip(); },500);
@@ -4586,6 +4675,12 @@ function libHTML(){
 }
 /* ── ประวัติอัปเดต: อัปเดตทุกครั้งให้เพิ่มรายการใหม่ไว้บนสุด ── */
 const CHANGELOG=[
+  {v:'3.0', t:'เมืองเต็มจอบนมือถือ', L:[
+    ['🏰 เห็นเมืองทั้งเมือง','มือถือแนวตั้งเห็นเมืองครบในจอเดียว ไม่มีแถบปุ่มแล้ว แตะที่อาคารหรือป้ายชื่อเพื่อเข้าได้เลย'],
+    ['📋 ปุ่มเมนูมุมซ้ายบน','สรุปวันนี้ ลานดวล อันดับ ความสำเร็จ ตกแต่งเมือง และเซฟ อยู่ในปุ่มเดียว'],
+    ['😈 หน้าถ้ำบอส','บอสตัวใหญ่ขึ้นบนมือถือ เห็นบอสครบ 7 วัน ดูสกิลได้ที่ปุ่มสกิลบอส'],
+    ['⚔️ จอโล่งขึ้น','แถบเลือกโหมดเหลือแถวเดียว จัดทัพและลานฝึกบนมือถือเห็นทหารมากขึ้นในหน้าเดียว'],
+  ]},
   {v:'2.9', t:'อ่านง่ายขึ้นบนมือถือ', L:[
     ['🔒 ปุ่มล็อกไม่กระโดด','กดล็อกแล้วการ์ดอยู่ที่เดิม กดซ้ำเพื่อปลดได้เลย ตัวที่ล็อกจะเรียงไปหน้าสุดเมื่อเปิดหน้านั้นใหม่'],
     ['🔎 ตัวหนังสือใหญ่ขึ้น','ทุกหน้าในมือถือแนวตั้งอ่านง่ายขึ้น รายการชั้นหอคอยแบ่งเป็นหน้าแทนการย่อ'],
