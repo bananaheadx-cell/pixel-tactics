@@ -213,7 +213,7 @@ table.rank th{font-size:12px;color:var(--muted)}
 table.rank tr.me{background:#fff2c2}
 #nick{font-family:inherit;font-size:14px;border:3px solid var(--ink);border-radius:10px;padding:4px 8px;width:180px}
 
-.chip.login{background:#4285f4;color:#fff;border-color:#1a3d8f;font-weight:700}
+.chip.login{color:var(--ink);font-weight:700}
 #authBar{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin:8px auto 0;padding:8px 12px;max-width:760px;border:3px solid var(--ink);border-radius:12px;background:#fff8e1;font-size:14px}
 #authBar.on{background:#e8f6e8}
 #authBar:empty{display:none}
@@ -261,6 +261,7 @@ body.dragging,body.dragging *{cursor:grabbing!important;user-select:none!importa
 #title.tall #titleStart{margin-top:auto}#title.tall{padding-bottom:max(2.6vh,env(safe-area-inset-bottom))}#title:not(.tall) #titleStart{margin-top:8px}
 @media(max-width:700px) and (max-height:720px){#title{gap:8px}#titleStart{font-size:18px;padding:8px 34px}#title #titleGo{font-size:15px;padding:6px 20px}#title.tall{padding-bottom:12px}}
 @media(max-height:480px){#title{gap:6px}#titleStart{font-size:18px;padding:7px 34px}#title #titleGo{font-size:15px;padding:5px 20px}#title:not(.tall) #titleStart{margin-top:2px}}
+#titleStart:disabled{animation:none;opacity:1}
 @keyframes titleIn{from{transform:translateY(-40px);opacity:0}}
 @keyframes titleBtn{50%{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){#title,#titleLogo,#titleStart{animation:none;transition:none}}
@@ -511,6 +512,9 @@ header{flex:none;flex-wrap:nowrap;margin:0;position:relative;z-index:12}
 .endCard .row{margin:0}#cutin{border-block-width:4px}
 #storyBox{box-shadow:none}#sndPop{box-shadow:0 5px 0 rgba(36,26,48,.5)}#toast{background:#241a30;border:3px solid #ffc94a;z-index:65}
 #titleStart,#titleGo{clip-path:var(--nc)}
+/* PC: ทุกโหมดอยู่ในกรอบเดียวกับภาพเมือง ตำแหน่งและขนาดมาจาก fitFrame */
+.framed #panel.show{inset:auto;left:var(--fx);top:var(--fy);width:var(--fw);height:var(--fh);border:4px solid var(--ink)}
+.framed #battleView{flex:none;width:var(--fw);height:var(--fh);margin-left:var(--bx);margin-top:var(--by)}.framed #autoBtns{gap:6px}.framed #autoBtns .btn{white-space:nowrap;font-size:clamp(12px,.72vw,16px);flex:1 1 auto;min-width:0}.framed .wvs i{flex:0 1 32px;min-width:0}.framed .wvs i.bs{flex:none}.framed .wvs i:not(.bs) svg{width:100%}
 /* จอเล็ก */
 @media(max-width:1180px){.topbar .lbl,#hdrLogo{display:none}.topbar .chip{padding:3px 7px 5px}.topbar{flex:1}}
 @media(max-width:900px){#townView{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto auto}.dock{width:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(74px,1fr));gap:5px}.dock .btn{flex-direction:column;gap:1px;font-size:11.5px;text-align:center;justify-content:center;padding:3px 2px 6px;min-height:50px}.dock #authBar{grid-column:1/-1;flex-direction:row;padding:3px 8px;order:9}.dock #btnReset{grid-column:1/-1;order:10}
@@ -539,7 +543,7 @@ header{flex:none;flex-wrap:nowrap;margin:0;position:relative;z-index:12}
 .topbar .stat.shd{background:#e6d6ff}.topbar .stat.ro.full{background:#ffb4a4}
 .rw{display:flex;flex-wrap:nowrap;gap:6px;justify-content:center;align-items:center;margin:4px 0 8px}.rw b{display:inline-flex;align-items:center;gap:4px;border:3px solid var(--ink);background:#ffe9a6;color:var(--ink);font-size:20px;line-height:1.15;padding:2px 10px 4px;white-space:nowrap}.rw .c{background:#dfe4ff}.rw .s{background:#e6d6ff}.rw .t{background:#ffd9c2}.rw .ic{width:22px;height:22px}
 .fav{position:absolute;top:0;right:0;width:30px;height:28px;border:0;background:none;padding:0;font:800 19px/26px Kanit,Tahoma,sans-serif;color:rgba(90,64,48,.32);cursor:pointer;z-index:2}.fav.on{color:#f0a000;text-shadow:0 0 0 #000,1px 1px 0 var(--ink),-1px -1px 0 var(--ink),1px -1px 0 var(--ink),-1px 1px 0 var(--ink)}.fav:hover{color:#ffb820}.ucard:has(.fav) .nm{padding-right:20px}
-#townView{position:relative}#lgTip{position:absolute;z-index:11;display:flex;align-items:center;gap:8px;min-height:46px;padding:5px 12px 7px 10px;border:3px solid var(--ink);clip-path:var(--nc);background:#ffe9a6;color:var(--ink);font:inherit;font-weight:800;font-size:14px;line-height:1.3;text-align:left;cursor:pointer}#lgTip.hide{display:none}#lgTip:hover{background:#fff1c8}#lgTip:focus-visible{outline:3px solid #fff;outline-offset:-6px}#lgTip small{display:block;font-size:12px;font-weight:700}#lgTip svg{flex:none}
+#townView{position:relative}.btn.twArr{position:absolute;z-index:10;width:44px;height:52px;min-height:0;padding:0 0 4px;display:grid;place-items:center}.btn.twArr.hide{display:none}.twArr .arw{width:20px;height:23px}#lgTip{position:absolute;z-index:11;display:flex;align-items:center;gap:8px;min-height:46px;padding:5px 12px 7px 10px;border:3px solid var(--ink);clip-path:var(--nc);background:#ffe9a6;color:var(--ink);font:inherit;font-weight:800;font-size:14px;line-height:1.3;text-align:left;cursor:pointer}#lgTip.hide{display:none}#lgTip:hover{background:#fff1c8}#lgTip:focus-visible{outline:3px solid #fff;outline-offset:-6px}#lgTip small{display:block;font-size:12px;font-weight:700}#lgTip svg{flex:none}
 #townNote{position:fixed;z-index:12;transform:translateX(-50%);display:flex;align-items:center;gap:8px;background:#fff1c8;border:3px solid var(--ink);clip-path:var(--nc);padding:4px 6px 6px 12px;font-weight:800;font-size:14px;max-width:min(94vw,600px);line-height:1.2}#townNote.full{background:#ffd0c0}#townNote .btn{flex:none}
 .wvPop{transform-box:fill-box;transform-origin:center;animation:wvPop .55s cubic-bezier(.3,1.7,.5,1)}@keyframes wvPop{0%{transform:scale(.4)}55%{transform:scale(1.18)}100%{transform:scale(1)}}
 #promo{position:fixed;inset:0;z-index:62;background:#0c0824;color:#fff;overflow:hidden;animation:prIn .4s}#promo>svg{position:absolute;inset:0;width:100%;height:100%}@keyframes prIn{from{opacity:0}}
@@ -595,7 +599,8 @@ body:has(#battleView.hide) #btnSpeed{display:none}
  .toolbar .btn{font-size:14px}.iTop{display:grid;grid-template-columns:1fr auto;gap:6px}.iTop .seg{grid-column:1/-1}.iTop .gold:last-child{grid-column:1/-1}.iTop .btn{font-size:14px;padding-inline:8px}}
 @media(max-width:560px){.seg button{font-size:13.5px;padding:3px 4px 6px}.hPick button{font-size:11px;padding:2px 0 5px}.hPick svg{width:36px;height:33px}.chapRow .btn.sm .lbl{display:inline;font-size:12px}.chapRow .btn.sm{flex-direction:column;padding:2px 6px 6px;line-height:1.1}}
 @media(max-height:480px) and (orientation:landscape){.dock{width:112px}.dock .btn{min-height:0;font-size:12.5px}.toolbar .btn,.toolbar .btn.main{min-height:42px;font-size:13px}.btn.sm,.seg button{min-height:38px}.phead .back{min-height:40px;flex-direction:row}.tight .cvTop{grid-template-columns:minmax(0,.4fr) minmax(0,1fr);grid-template-rows:none}}
-@media(prefers-reduced-motion:reduce){.unit.picked{animation:none}}
+#aims{animation:aimB .9s step-end infinite}@keyframes aimB{50%{opacity:.45}}
+@media(prefers-reduced-motion:reduce){.unit.picked,#aims{animation:none}}
 
 /* V1.5 เมืองใหม่ */
 #town [data-pet],#town [data-pet] *,#town .plot,#town .plot *,#town .tBub,#town .tBub *{pointer-events:auto;cursor:pointer}
@@ -656,13 +661,31 @@ body:has(#battleView.hide) #btnSpeed{display:none}
 @media(max-width:900px) and (orientation:landscape){.lb{grid-template-columns:104px minmax(0,1fr) 270px;gap:6px}.lbB{font-size:12px;padding:0 4px;gap:3px}.lbB svg{width:26px;height:26px}.lbM svg{display:none}.lbM{font-size:11px;padding:3px}.lb .lbR{padding:6px 9px;gap:4px}.lbR p,.lbH{font-size:12px;line-height:1.3}.lbR p b{display:inline}.lbR h3{font-size:15px}}
 .pin.tight .lbM svg{display:none}
 .pin.tight .lbX{display:none}
+/* รอบปรับหน้าจอ V2.4 */
+.iWv{margin:0;font-size:12.5px;font-weight:600;color:var(--muted);text-align:right}
+@media(max-width:560px){body:has(#battleView:not(.hide)) :is(#btnLogin,.topbar .shd){display:none}}
+@media(max-width:560px),(max-height:480px) and (orientation:landscape){.stgMap .stg button{flex-direction:row;flex-wrap:wrap;gap:0 4px;align-content:center}.stgMap .stg button small{flex:1 0 100%}}
+#guide{position:fixed;inset:0;z-index:61;pointer-events:none}#guide.hide{display:none}
+#guRing{position:absolute;border:4px solid #ffc94a;outline:3px solid var(--ink);box-shadow:inset 0 0 0 3px var(--ink);animation:guB .8s step-end infinite}
+#guArr{position:absolute;width:36px;height:36px;shape-rendering:crispEdges;animation:guA .6s steps(2) infinite alternate}#guide.dn #guArr{animation-name:guA2}#guide.side #guArr{animation-name:guA3}#guide.bare #guBox,#guide.bare #guArr{display:none}@keyframes guA3{from{transform:rotate(90deg)}to{transform:rotate(90deg) translateY(-8px)}}
+@keyframes guB{50%{opacity:.35}}@keyframes guA{to{transform:translateY(-8px)}}@keyframes guA2{from{transform:rotate(180deg)}to{transform:rotate(180deg) translateY(-8px)}}
+#guBox{position:absolute;display:flex;align-items:center;gap:8px;background:#fffaec;border:3px solid var(--ink);color:var(--ink);padding:3px 4px 5px 12px;font-size:15px;white-space:nowrap}
+#guSkip{pointer-events:auto;font:inherit;font-size:13px;font-weight:600;min-width:44px;min-height:36px;border:0;background:#efe0bd;color:var(--ink);cursor:pointer}
+.cheer{position:relative;display:flex;justify-content:center;margin:2px 0 4px;padding-top:12px;overflow:hidden}.cheer span{animation:chJ .56s steps(4) infinite alternate}.cheer span svg{display:block;width:clamp(44px,13vw,66px);height:auto}
+.cfBits i{position:absolute;top:-8px;width:6px;height:6px;animation:cfF 2.4s steps(14) infinite}@keyframes chJ{to{transform:translateY(-9px)}}@keyframes cfF{to{transform:translateY(96px)}}
+@media(max-height:480px){.cheer{padding-top:8px}.cheer span svg{width:40px}}
+@media(prefers-reduced-motion:reduce){#guRing,#guArr,.cheer span{animation:none}#guide.dn #guArr{transform:rotate(180deg)}#guide.side #guArr{transform:rotate(90deg)}.cfBits{display:none}}
+.dock .btn .lk{position:absolute;top:1px;right:2px;font-style:normal;line-height:1}.dock .btn .lk .ic{width:15px;height:15px}.dock .btn.locked{position:relative;color:#7a6a80}
+.iIn.c4 .weak,.iIn.c4 .trs,.iIn.c3 .iWv{display:none}
+#boardInner.narrow{aspect-ratio:816/540}#boardInner.narrow>#scene,#boardInner.narrow>#sceneFx,#boardInner.narrow>#fxBack,#boardInner.narrow>#fxFront,#boardInner.narrow>#board,#boardInner.narrow>#boardTop{position:absolute;inset:0 auto auto -11.2745%;width:122.549%;height:100%}
+@media(min-width:901px){.pin .pg:has(>.ucard){--w:calc(186px*var(--tz,1))}.pg>.ucard .nm{white-space:normal;overflow:visible;font-size:calc(14px*var(--tz,1));line-height:1.2}.pg>.ucard .st{font-size:calc(12.5px*var(--tz,1));color:#5c4a3c}.pg>.ucard .tag,.pg>.ucard .ui small{font-size:calc(12px*var(--tz,1))}.pg>.ucard .stars{font-size:calc(12.5px*var(--tz,1))}.pg>.ucard .st+.st{display:inline-block;margin-right:6px}}
 </style>
 </head>
 <body>
 <div id="title">
   <canvas id="titleBg" aria-hidden="true"></canvas>
   <svg id="titleLogo" role="img" aria-label="Grid Guild"></svg>
-  <button class="btn main" id="titleStart">⚔️ เริ่มเกม</button>
+  <button class="btn main" id="titleStart" disabled>กำลังโหลด...</button>
   <button class="btn gold hide" id="titleGo"></button>
 </div>
 <div class="wrap">
@@ -696,7 +719,7 @@ body:has(#battleView.hide) #btnSpeed{display:none}
       <button class="btn" data-go="chest">🎒 <span>คลังทหาร</span></button><button class="btn" data-go="quest">📜 <span>เควส</span></button><button class="btn" data-go="lib">📖 <span>ห้องสมุด</span></button>
     </nav>
     <div id="townWrap"><svg id="town" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg><div id="townFx" aria-hidden="true"></div></div>
-    <button id="lgTip" class="hide"></button><div id="tipBox" class="hide" role="note" aria-label="เกร็ดสอนเล่น"><button id="tipGo"></button><button id="tipX" aria-label="ย่อเกร็ด">✖</button></div>
+    <button class="btn gold twArr hide" id="twL" aria-label="เลื่อนเมืองไปทางซ้าย"></button><button class="btn gold twArr hide" id="twR" aria-label="เลื่อนเมืองไปทางขวา"></button><button id="lgTip" class="hide"></button><div id="tipBox" class="hide" role="note" aria-label="เกร็ดสอนเล่น"><button id="tipGo"></button><button id="tipX" aria-label="ย่อเกร็ด">✖</button></div>
     <nav class="dock" id="dockR" aria-label="เมนู">
       <button class="btn" id="btnSum">📋 <span>สรุปวันนี้</span></button><button class="btn" data-go="duel">⚔️ <span>ลานดวล</span></button>
       <button class="btn" id="btnRank">🏆 <span>อันดับ</span></button><button class="btn" id="btnFb">💬 <span>ส่งข้อเสนอแนะ</span></button>
@@ -734,6 +757,7 @@ body:has(#battleView.hide) #btnSpeed{display:none}
   </div>
 </div>
 <div id="panel" role="dialog" aria-modal="true"><div id="panelBg" aria-hidden="true"></div><div id="panelBox"></div></div>
+<div id="guide" class="hide" role="status"><div id="guRing"></div><svg id="guArr" viewBox="0 0 9 9" aria-hidden="true"><path fill="#241a30" d="M2 0h5v3h2v2h-1v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-2h2z"/><path fill="#ffc94a" d="M3 1h3v3h2v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h2z"/></svg><div id="guBox"><b id="guTxt"></b><button id="guSkip">ข้าม</button></div></div>
 <div id="toast"></div>
 <div id="story" role="dialog" aria-modal="true" aria-label="เนื้อเรื่อง"><div id="storyBox"><div id="storyFace"></div><div id="storyName"></div><p id="storyText" aria-live="polite"></p>
   <div id="storyBar"><span id="storyNo"></span><button class="btn sm" id="storySkip">ข้าม</button><button class="btn sm main" id="storyNext">ต่อไป ▶</button></div></div></div>
@@ -771,7 +795,10 @@ const N = 3, MAX_UNITS = 6;
 const CELL = 112, GAP = 8, STEP = CELL + GAP;
 const VB_W = 1000, VB_H = 540, TOP = 104;
 const GRID_W = N*CELL + (N-1)*GAP;           // 352
-const LX = 40, RX = VB_W - 40 - GRID_W;      // 40 / 608
+let LX = 40, RX = VB_W - 40 - GRID_W;        // 40 / 608 · มือถือแนวตั้งขยับเข้ากลาง (ดู setNarrow)
+const NAR = 68, NVX = 92, NVW = VB_W-NVX*2;  // กระดานแคบ: เลื่อนตารางเข้าฝั่งละ 68 แล้วตัดขอบซ้ายขวาออกฝั่งละ 92
+let NARROW = false;
+const inView = (x,half)=>{ const a=(NARROW?NVX:0)+half+6; return Math.max(a,Math.min(VB_W-a,x)); };   // ไม่ให้ป้ายหลุดขอบกระดาน
 const SIDES = ['L','R'];
 const TEAM = {
   L:{name:'ทัพของเรา', main:'#2fb3c6', dark:'#1c7f8f', light:'#9ee8f2', tile:'#bfe9a0', tile2:'#a5dc84'},
@@ -1235,7 +1262,10 @@ function orbSVG([kind,x,y]){
 const SCENE={fx:null, parts:[]};
 /* ถ้ำปีศาจ: ย้ายป้ายฝั่งขวาลงใต้เท้าบอส ไม่ให้หัวบอสบัง */
 const caveHud=()=>S.adv?.mode==='cave';
-function hudSVG(){ const h=pxPaths(HUD_ART); return caveHud()?`<svg width="196" height="135" viewBox="0 0 196 135">${h}</svg><svg x="196" y="119" width="54" height="12" viewBox="196 10 54 12">${h}</svg>`:h; }
+const scCut=(h,x,w,to)=>`<svg x="${to}" width="${w}" height="135" viewBox="${x} 0 ${w} 135">${h}</svg>`;
+function hudSVG(){ const h=pxPaths(HUD_ART), d=NAR/4;
+  if(NARROW) return scCut(h,0,75,d)+scCut(h,75,100,75)+(caveHud()?`<svg x="${196-d}" y="119" width="54" height="12" viewBox="196 10 54 12">${h}</svg>`:scCut(h,175,75,175-d));
+  return caveHud()?`<svg width="196" height="135" viewBox="0 0 196 135">${h}</svg><svg x="196" y="119" width="54" height="12" viewBox="196 10 54 12">${h}</svg>`:h; }
 function drawScene(ch,st){
   const X=SCENES[(ch-1)%SCENES.length], k=lookOf(st), T=X.tint[k], half=T&&T.map(v=>1+(v-1)*.5), box=$('scene');
   const dark=parseInt(X.sky[k][0].slice(1,3),16)+parseInt(X.sky[k][0].slice(3,5),16)<110;
@@ -1244,7 +1274,7 @@ function drawScene(ch,st){
   if(X.orb[k]) s+=orbSVG(X.orb[k]);
   if(X.clouds[k]) s+=[0,2].map((n,i)=>`<g class="scCloud" data-x="${[4,118][i]}">${pxPaths(TOWN_ART.L.find(l=>l.id==='cloud'+(n+1)).f[0],T)}</g>`).join('');
   const Ls=X.L.filter(l=>l.v.includes(k));
-  s+=Ls.map(l=>`<g data-l="${l.id}">${framesSVG(l,l.g===1?null:l.g===2?half:T)}</g>`).join('')+hudSVG();
+  s+=Ls.map(l=>{ const a=framesSVG(l,l.g===1?null:l.g===2?half:T); return `<g data-l="${l.id}">${NARROW&&l.id==='tiles'?scCut(a,0,125,NAR/4)+scCut(a,125,125,125-NAR/4):a}</g>`; }).join('')+hudSVG();
   box.innerHTML=s; box.dataset.scene=X.name+k;
   ANIM.battle=[]; Ls.forEach(l=>addAnim('battle',box.querySelector(`[data-l="${l.id}"]`),l));
   SCENE.clouds=[...box.querySelectorAll('.scCloud')];
@@ -1299,6 +1329,7 @@ function logoSVG(node,L){ node.setAttribute('viewBox',`0 0 ${L.w} ${L.h}`); node
 /* ภาพเปิดตัวฮีโร่เงา: เต็มจอครั้งเดียวต่อเซฟ */
 let PROMO_SEEN=false;
 function maybePromo(){
+  if(!caveOpen()) return false;   // ผู้เล่นใหม่ยังแลกเรเวนไม่ได้ ไม่ต้องขึ้นโฆษณา
   if(G.promo==='raven') return !!$('promo'); if(PROMO_SEEN){ G.promo='raven'; save(); return !!$('promo'); } if(!inTown()) return false;
   PROMO_SEEN=true; G.promo='raven'; save(); $('townNote')?.remove(); const p=document.createElement('div'), H=HEROES.raven, L=PORTRAIT.raven.map(l=>pxPaths(l)), w=document.querySelector('.wrap'); p.id='promo'; p.setAttribute('role','dialog'); p.setAttribute('aria-modal','true'); p.setAttribute('aria-label','ฮีโร่ใหม่ '+H.name);
   p.innerHTML=`<svg viewBox="0 0 240 176" preserveAspectRatio="xMidYMin slice" shape-rendering="crispEdges">${L[0]}<g class="hpB">${L[1]}</g>${L[2]}<g class="hpE">${L[3]}</g></svg><div class="pt"><em>ฮีโร่ใหม่</em><h2>${H.name}</h2><p>${H.skill}: วาปไปฟันข้างหลัง ศัตรูที่ล้มจะลุกขึ้นมาเป็นเงาช่วยสู้<br>แลกได้ที่ตู้เงา ด้วยเศษฮีโร่เงา 🌑 ${SHADOW_COST} ชิ้น</p><div class="row"><button class="btn main">🌑 ไปที่ตู้เงา</button><button class="btn">ปิด</button></div></div>`;
@@ -1309,7 +1340,7 @@ function openTitle(){
   const box=$('title'), wrap=document.querySelector('.wrap');
   // กลับมาจากหน้าล็อกอิน Google: เข้าเมืองเลย ไม่ต้องกดเริ่มซ้ำ
   if(/[#&?](access_token|code|error)=/.test(location.hash+location.search)){ box.remove(); setTimeout(()=>maybePromo()||townNote(),700); return; }
-  logoSVG($('titleLogo'),LOGO_ART.full);
+  logoSVG($('titleLogo'),LOGO_ART.full); $('titleStart').textContent='⚔️ เริ่มเกม'; $('titleStart').disabled=false;
   const img=src=>{ const i=new Image(); i.src=src; i.onload=()=>TITLE&&titleTick(SCENE_T); return i; }, rr=(a,b)=>a+Math.random()*(b-a);
   TITLE={ctx:$('titleBg').getContext('2d'),sets:{},sparks:Array.from({length:60},(_,i)=>({x:Math.random(),y:rr(0,300),v:rr(5,15),d:rr(-3,3),s:i%3?1:2,c:['#fff0b0','#ffb848','#ff6c48'][i%3],front:i%4===0}))};
   const fit=()=>{ const w=innerWidth, h=innerHeight, r=w/h, d=devicePixelRatio||1, tall=r<1.15, key=tall?'tall':'wide', L=LOGO_ART.full, c=$('titleBg');
@@ -1338,11 +1369,19 @@ function titleTick(t){
 function drift(g,x,off,w=250){ const X=((x+34+Math.floor(off))%(w+40))-34; g.setAttribute('transform',`translate(${X-x},0)`); }
 if(!CALM) setInterval(()=>{ if(!document.hidden) sceneTick(90); },90);
 
+let BG_AT=[1,1];
 function drawBackground(ch=1,st=1){
-  drawScene(ch,st);
-  L_BG.innerHTML=SIDES.map(s=>`<text x="${s==='L'?124:876}" y="${s==='R'&&caveHud()?505:69}" text-anchor="middle" font-family="Kanit" font-weight="800" font-size="19" fill="#fff" stroke="${TEAM[s].dark}" stroke-width="4" paint-order="stroke">${TEAM[s].name.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</text>`).join('');
+  BG_AT=[ch,st]; drawScene(ch,st);
+  L_BG.innerHTML=SIDES.map(s=>`<text x="${s==='L'?84+LX:268+RX}" y="${s==='R'&&caveHud()?505:69}" text-anchor="middle" font-family="Kanit" font-weight="800" font-size="19" fill="#fff" stroke="${TEAM[s].dark}" stroke-width="4" paint-order="stroke">${TEAM[s].name.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</text>`).join('');
 }
 
+/* มือถือแนวตั้ง: ทางเดินกลางและขอบข้างแคบลง ช่องจึงใหญ่ขึ้น · สลับตอนไม่มีใครกำลังตี */
+function setNarrow(on){
+  if(on===NARROW) return; if(S.busy&&views.size){ clearTimeout(setNarrow.t); setNarrow.t=setTimeout(fitBattle,300); return; }
+  NARROW=on; const d=on?NAR:-NAR; LX+=d; RX-=d; $('boardInner').classList.toggle('narrow',on);
+  drawBackground(...BG_AT); shiftTiles(); views.forEach((v,u)=>{ v.x+=u.side==='L'?d:-d; applyT(v); }); hideBadge(); drawAims();
+}
+const shiftTiles=()=>SIDES.forEach(s=>{ const t=`translate(${s==='L'?LX-40:RX-608},0)`; for(let r=0;r<N;r++) for(let c=0;c<N;c++){ tiles[s][r][c].g.setAttribute('transform',t); tileLbl[s][r][c].setAttribute('transform',t); } });
 function buildBoard(){
   board.innerHTML=''; $('boardTop').innerHTML='';
   L_BG=el('g',{},board); L_TILES=el('g',{},board); L_UNITS=el('g',{},board); L_FX=el('g',{class:'fx'},board); L_TOP=el('g',{class:'lbl'},board); L_WAVE=el('g',{class:'lbl','pointer-events':'none'},board);
@@ -1350,7 +1389,7 @@ function buildBoard(){
   SIDES.forEach(side=>{
     const P=TEAM[side];
     for(let r=0;r<N;r++) for(let c=0;c<N;c++){
-      const x=(side==='L'?LX:RX)+c*STEP, y=TOP+r*STEP;
+      const x=(side==='L'?40:608)+c*STEP, y=TOP+r*STEP;
       const g=el('g',{class:'tile'},L_TILES);
       const front = frontCols(side)[0]===c;
       const base=el('rect',{class:'hit',x, y, width:CELL, height:CELL, rx:8, fill:'transparent'},g);
@@ -1481,8 +1520,8 @@ async function popText(x,y,txt,color,big){
   const g=el('g',{class:'lbl'},$('boardTop'));
   const t=el('text',{'text-anchor':'middle','font-family':'Kanit','font-weight':800,'font-size':big?34:26,
      fill:color,stroke:INK,'stroke-width':5,'paint-order':'stroke'},g);
-  t.textContent=txt;
-  const o=fxObj(g,x+(Math.random()*20-10),y,.4);
+  t.textContent=txt; let w=0; try{ w=t.getComputedTextLength()*(big?1.25:1)/2; }catch(e){}
+  const o=fxObj(g,inView(x+(Math.random()*20-10),Math.min(w,300)),y,.4);
   await tween(o,{s:big?1.25:1,y:y-24},160,easeOut);
   await tween(o,{y:y-60,op:0},650,easeIn);
   g.remove();
@@ -1571,6 +1610,7 @@ function hitSpark0(x,y,crit,cols){
 /* โทนสีเอฟเฟคตามเผ่า [ขอบสว่าง, กลาง, เข้ม] · ผู้เล่น ★3 = ทอง */
 const TONE={ shadow:['#f0dcff','#c088ff','#ff7cf4','#6438b0'], eye:['#ffe8e0','#ff7c88','#ff2c4c','#8c1838'], orc:['#fbffe0','#b8e468','#5a9a34'], fungus:['#fdeaff','#d08af0','#7a3cb0'], bone:['#ffffff','#ffe6b0','#c08a4a'],
   ice:['#ffffff','#a8ecff','#3a9ae8'], demon:['#fff6c4','#ff9a3a','#d8303a'], moon:['#ffffff','#ffa8d8','#b040d0'], gold:[FXC.white,FXC.holy,FXC.gold], crystal:['#ffffff','#a4f0ff','#3a9ae8'], royal:['#fff6c4','#ffb428','#e0343c'],
+  time:['#fffbe0','#f0d088','#3a9c98'], forge:['#ffffff','#ffb060','#8a94b0'], fear:['#ffe0f0','#c050a0','#701838'],   // บท 12 13 15: เคยขาด ทำให้ตัวที่ล้มค้างบนกระดาน
   spider:['#ffffff','#d8c0ff','#8a50c8'], steel:['#ffffff','#c4d0f0','#5c6a98'], lava:['#fff6b0','#ff9830','#d83a28'],
   sea:['#ffffff','#a8f4e0','#2888a0'], sky:['#ffffff','#a8ecff','#7c94e0'], drake:['#fff8c0','#ffb040','#e04050'],
   h_knight:['#fffbe0','#ffd45c','#d88a1c'], h_lancer:['#ffffff','#fff27a','#38b4f0'], h_archer:['#ffffff','#a0ecff','#2c9cf0'], h_gunner:['#ffffff','#e0c8ff','#8c58e8'], h_bomber:['#fffbe0','#ffa030','#e83838'], h_berserker:['#ffd8dc','#ff4a5c','#980c30'], h_cleric:['#ffffff','#fff2a0','#f8c038'], h_raven:['#f6eaff','#b070ff','#ff5c8c','#4c1ea4'] };
@@ -1947,8 +1987,17 @@ function renderTiles(){
   });
   views.forEach(v=>{ const on=S.attacker===v.u; v.sel.style.display=on?'':'none'; v.g.classList.toggle('picked',on); });
   if(S.phase==='battle'&&S.attacker) SIDES.forEach(sd=>S.g[sd].forEach((row,r)=>row.forEach((u,c)=>{ if(u&&u===S.attacker) mark(sd,r,c,'#ffe14a'); })));
+  drawAims();
 }
 
+/* กรอบรอบศัตรูแต่ละตัวที่ทหารที่เลือกอยู่ตีโดนได้ · บอสหลายช่องได้กรอบเดียว */
+function drawAims(){
+  $('aims')?.remove(); const a=S.attacker; if(S.phase!=='battle'||!a||S.busy||S.auto||!isHuman(S.turn)) return;
+  const foe=foeOf(a.side), hit=new Set(); for(let r=0;r<N;r++) for(let c=0;c<N;c++) resolveHits(foe,targetCells(a,foe,r,c)).forEach(h=>hit.add(h.u));
+  const g=el('g',{id:'aims','pointer-events':'none','shape-rendering':'crispEdges'},L_TILES), X0=foe==='L'?LX:RX;
+  hit.forEach(u=>{ const q=cellsOf(u), rs=q.map(x=>x[0]), cs=q.map(x=>x[1]), x=X0+Math.min(...cs)*STEP, y=TOP+Math.min(...rs)*STEP, w=(Math.max(...cs)-Math.min(...cs))*STEP+CELL, h=(Math.max(...rs)-Math.min(...rs))*STEP+CELL;
+    for(const [k,col] of [[12,INK],[6,'#ff4d4d']]) el('rect',{x:x+3,y:y+3,width:w-6,height:h-6,fill:'none',stroke:col,'stroke-width':k},g); });
+}
 function onRightCell(side,r,c){
   return;
   const u=S.g[side][r][c]; if(!u||u.boss) return;
@@ -1998,7 +2047,7 @@ function deployClick(side,r,c){
     setBanner(`📍 เลือก ${nameOf(g[r][c])} (${coord(r,c)}) — แตะช่องอื่นเพื่อย้าย/สลับ`, side);
     return renderAll();
   }
-  setBanner('💡 คลิกทหารบนกระดานเพื่อย้ายตำแหน่ง · เพิ่ม/ถอดทหารได้ที่เต๊นท์ทหาร', side);
+  setBanner('💡 คลิกทหารบนกระดานเพื่อย้ายตำแหน่ง · เพิ่ม/ถอดทหารได้ที่เต็นท์ทหาร', side);
 }
 
 /* ════════════════════════════════════════════════════════════
@@ -2214,7 +2263,7 @@ async function heroCast(u,ok){
       else if(u.type==='berserker'){ setPose(v,'a1'); sfx('slash'); columnSweepFX(x-30*dir,cy(0)-CELL*.2,cy(2)+CELL*.1,dir,tone); await sleep(120); for(let r=0;r<N;r++) burst(x,cy(r)+10,tone,10,70); boardShake(11); }
       else if(u.type==='lancer'){ setPose(v,'a1'); sfx('shot'); const yy=cy(cellsOf(s.hits[0].u)[0][0])+8; for(let i=0;i<3;i++){ const m=new Map(); let q=0; for(let k=0;k<GRID_W/FXP+8;k++){ q=Math.max(-5,Math.min(5,q+Math.floor(Math.random()*3)-1)); for(let j=-1;j<2;j++) m.set(k+','+(q+j),j?tone[1]:tone[0]); } playFrames(dir>0?RX-24:LX-8,yy,[m],60); await sleep(65); } boardShake(9); }
       else if(u.type==='raven'){ const w=views.get(s.hits[0].u), b=s.hits[0].u.boss; burst(v.x,v.y-40,TONE.shadow,14,56,-.2); await tween(v,{op:0},120,easeIn); if(!ok()) return fin();
-        v.x=Math.max(46,Math.min(954,x+dir*(b?120:64))); v.y=w?w.y+2:y+40; v.art.setAttribute('transform','scale(-1,1)'); setPose(v,'a0'); applyT(v); burst(v.x,v.y-40,TONE.shadow,14,56,-.2); await tween(v,{op:1},110,easeOut); if(big) await HERO_FX.raven(u,v,s,X0); else { setPose(v,'a1'); sfx('slash'); await slashFX(x,y,-dir,tone); boardShake(9); } }
+        v.x=inView(x+dir*(b?120:64),40); v.y=w?w.y+2:y+40; v.art.setAttribute('transform','scale(-1,1)'); setPose(v,'a0'); applyT(v); burst(v.x,v.y-40,TONE.shadow,14,56,-.2); await tween(v,{op:1},110,easeOut); if(big) await HERO_FX.raven(u,v,s,X0); else { setPose(v,'a1'); sfx('slash'); await slashFX(x,y,-dir,tone); boardShake(9); } }
       else { setPose(v,'a1'); sfx('slash'); await slashFX(x,y,dir,tone); boardShake(8); }
       if(!ok()) return fin(); await applyHits(foe,s.hits,u); await sleep(u.type==='archer'?20:120);
     }
@@ -2453,7 +2502,7 @@ function stageGold(ch,st,first){
 function newSave(){
   const G={v:3, gold:300, nextId:1, roster:[], presets:[0,1,2].map(i=>({name:'ทัพ '+(i+1), slots:{}})), active:0,
     cleared:{}, shop:null, quests:null, stats:{wins:0,boss:0,buy:0,merge:0}, story:{}, book:{},
-    tower:{best:0,clean:0,cur:1}, bookPaid:{}, hard:{}, duel:{pend:null},
+    tower:{best:0,clean:0,cur:1}, bookPaid:{}, hard:{}, duel:{pend:null}, guide:1,
     cry:0, cday:{day:'',got:0}, gacha:{pity:0,target:null,n:0,heroes:0},
     item:{tic:0,shard:0}, gsk:{}, deco:{}, decoDay:'', ach:{}, hskin:{}, hown:{}, won:{}, mail:{}, lgift:0, war:null, skip:{day:'',n:0}, cave:{day:'',n:0,best:{}}, endless:{day:'',n:0,best:0}, noWarn:false, ver:'',
     town:Object.fromEntries(Object.keys(TOWN_LV).map(k=>[k,1])), skills:Object.fromEntries(ORDER.map(t=>[t,0]))};
@@ -2481,6 +2530,7 @@ function migrate(g){
   n.presets=d.presets.map((p,i)=>{ const q=Array.isArray(g.presets)&&isObj(g.presets[i])?g.presets[i]:{}; return {name:q.name||p.name, slots:isObj(q.slots)?{...q.slots}:{}}; });
   n.presets.forEach(p=>{ let h=0; for(const k in p.slots){ const u=n.roster.find(u=>u.id===p.slots[k]); if(!u||(u.hero&&++h>MAX_HEROES)) delete p.slots[k]; } });
   if(!n.presets[n.active]) n.active=0;
+  n.guide=g.guide===0||g.guide===1?g.guide:+!Object.keys(n.cleared).length;   // เซฟเก่าที่เคยผ่านด่านแล้วไม่ต้องนำทาง
   n.stats={...d.stats,...(isObj(g.stats)?g.stats:{})};
   for(const k of ['story','book','bookPaid','hard']) if(!isObj(n[k])) n[k]={};
   const W=isObj(g.tower)?g.tower:{}, wb=clampInt(W.best,0,9999); n.tower={best:wb, clean:clampInt(W.clean,0,wb), cur:clampInt(W.cur,1,wb+1)};
@@ -2582,7 +2632,7 @@ const BUILDINGS=[
   {k:'tower',  name:'หอคอย', desc:'ปีนไปเรื่อยๆ ไม่มีชั้นสุดท้าย'},
   {k:'cave',   name:'ถ้ำปีศาจ', desc:'บอสยักษ์ประจำวัน วันละ 5 ครั้ง'},
   {k:'tent',   name:'จัดทัพ', desc:'เต็นท์ทหาร · เก็บได้ 3 ทัพ'},
-  {k:'chest',  name:'คลังทหาร', desc:'หีบ · แลกคริสตัล · สมุดสะสม'},
+  {k:'chest',  name:'คลังทหาร', desc:'เก็บทหาร · แลกคริสตัล · สมุดสะสม'},
   {k:'train',  name:'ลานฝึก', desc:'ผสมดาว · เสริมแกร่ง · ทักษะ'},
   {k:'quest',  name:'เควส', desc:'ภารกิจรายวัน'},
   {k:'mail',   name:'ตู้จดหมาย', desc:'ของขวัญและข่าวสาร'},
@@ -2617,6 +2667,8 @@ function syncFx(){
 }
 setInterval(()=>{ if(!document.hidden&&!PANEL&&$('questDot')&&!$('townView').classList.contains('hide')&&townKey()!==TOWN_KEY) renderTown(); },30000);
 let TOWN_KEY='';
+const SIGN={chest:'คลังทหาร',tent:'เต็นท์ทหาร'};   // ชื่อบนป้ายให้ตรงกับชื่อเมนู
+const signArt=p=>{ if(p.k!=='chest') return p.f; const w=TOWN_ART.P.find(q=>q.k==='quest'); return [w.f[0]+p.x-w.x,w.f[1]+p.y-w.y,w.f[2],w.f[3]]; };   // ป้ายเดิมของหีบสั้นไป ใช้แผ่นป้ายของกระดานเควส
 function buildTown(){
   const snow=isSnow(), t=townTime(); TOWN_NOW={t,snow}; TOWN_KEY=townKey(); LIGHT_KEY=''; const sky=snow&&t==='day'?'snow':t;
   TOWN_L=TOWN_ART.L.filter(({id})=>id.startsWith('sky-')?id==='sky-'+sky:id==='ground'?!snow:id==='ground-snow'||id.startsWith('snow-')?snow:true);
@@ -2624,7 +2676,7 @@ function buildTown(){
   const shade=l=>l.sh?`<g data-x="1"><path fill="#3a2060" opacity=".38" d="${l.sh.map(([x,y,a,b])=>[-2,-1,0,1,2].map(j=>{ const w=Math.round(a*Math.sqrt(Math.max(0,1-(j*b/3/b)**2))-(Math.abs(j)===2?a*.18:0)); return `M${x-w} ${y+Math.round(j*b/3)}h${w*2+1}v1h-${w*2+1}z`; }).filter((d,i,A)=>A.findIndex(e=>e.split(' ')[1].split('h')[0]===d.split(' ')[1].split('h')[0])===i).join('')).join('')}"/></g>`:'';
   let s='<g id="townRoot" transform="scale(4)">'+TOWN_L.map((l,i)=>`<g data-l="${i}"${attr(l.id)}>${shade(l)}${framesSVG(l)}${snow&&l.s?`<g data-x="1">${pxPaths(l.s)}</g>`:''}${l.id.startsWith('b-')?(TOWN_UP[l.id.slice(2)]||[]).map((f,n)=>`<g data-up="${l.id.slice(2)}" data-n="${n+2}">${pxPaths(f)}</g>`).join(''):''}${l.id==='b-gacha'?'<rect x="206" y="118" width="44" height="62" fill="transparent"/>':''}</g>`).join('')+'</g>';
   s+=`<image id="townLight" width="${TOWN_ART.W*4}" height="${TOWN_ART.H*4}" style="image-rendering:pixelated;pointer-events:none" display="none"/>`;
-  s+=TOWN_ART.P.map(p=>`<g class="bld" data-b="${p.k}"><g transform="scale(4)">${pxPaths(p.f)}</g><text x="${p.x*4}" y="${p.y*4+25}" text-anchor="middle" font-family="Kanit,Tahoma,sans-serif" font-weight="800" font-size="20" fill="#2a1f33">${p.n}</text></g>`).join('');
+  s+=TOWN_ART.P.map(p=>`<g class="bld" data-b="${p.k}"><g transform="scale(4)">${pxPaths(signArt(p))}</g><text x="${p.x*4}" y="${p.y*4+25}" text-anchor="middle" font-family="Kanit,Tahoma,sans-serif" font-weight="800" font-size="20" fill="#2a1f33">${SIGN[p.k]||p.n}</text></g>`).join('');
   $('town').innerHTML=s+'<g id="questDot"></g>';
   ANIM.town=[]; TOWN_CLOUDS=[]; PEOPLE=[]; TOWN_LAYERS=[]; TOWN_ROOT=$('townRoot'); const gs=[...TOWN_ROOT.children];
   TOWN_L.forEach((l,i)=>{ const g=gs[i]; addAnim('town',{children:[...g.children].filter(x=>x.tagName==='g'&&!x.dataset.up&&!x.dataset.x)},l); if(l.y) TOWN_LAYERS.push({y:l.y,g}); if(l.id.startsWith('cloud')) TOWN_CLOUDS.push({g,x:l.f[0][0]}); });
@@ -2711,7 +2763,7 @@ function stepPerson(p,t){
 function syncTown(){ $('town').querySelectorAll('[data-up]').forEach(g=>g.style.display=lvOf(g.dataset.up)>=+g.dataset.n?'':'none'); const show=(a,f)=>$('town').querySelectorAll(`[data-${a}]`).forEach(g=>g.style.display=f(g.dataset[a])?'':'none'); show('deco',k=>G.deco[k]===1); show('plot',k=>G.deco[k]!==1); show('pet',k=>G.deco[k]===1); show('set',decoSet); syncMail(); paintLight(); syncFx(); }
 function renderTown(){
   if(!$('questDot')||townKey()!==TOWN_KEY) buildTown();
-  fitTown(); syncTown(); const w=$('townWrap'); if(!TOWN_MID&&w.clientWidth){ TOWN_MID=true; w.scrollLeft=(w.scrollWidth-w.clientWidth)/2; }   // มือถือ: เริ่มที่กลางเมือง
+  fitTown(); syncTown(); const w=$('townWrap'); if(!TOWN_MID&&w.clientWidth){ TOWN_MID=true; w.scrollLeft=(w.scrollWidth-w.clientWidth)/2; } townArrows();   // มือถือ: เริ่มที่กลางเมือง
   syncPeople(); renderQuestDot(); drawVer(); setTimeout(()=>{ maybePromo()||townNote(); drawTip(); },60);
 }
 /* ── ตู้จดหมาย: จดหมายอ่านจากเซิร์ฟเวอร์ ส่วนเลขฉบับที่รับแล้วเก็บในเซฟ (G.mail) เซฟเก่ากลับมาทับ จดหมายจึงกลับมาให้รับใหม่ ไม่หายและไม่ซ้ำ ── */
@@ -2726,7 +2778,9 @@ function giveHero(type,star){ const h=heroOf(type);
   takePull({hero:type}); }
 /* จุดแดงบนปุ่มเมนู = มีของให้รับหรือให้ทำ */
 const nearFull=()=>soldiers().length>=rosterMax()*.9;
-function renderDots(){ const N={quest:questReady()+warReady(),cave:caveOpen()?caveLeft():0,duel:DU.home?.claim?1:0,ach:achReady(),deco:giftReady(),mail:mailNew()};
+function renderDots(){
+  [['tower',towerOpen(),TOWER_OPEN],['cave',caveOpen(),CAVE_OPEN]].forEach(([k,ok,ch])=>{ const b=document.querySelector(`.dock [data-go=${k}]`); if(!b) return; b.classList.toggle('locked',!ok); if(ok) b.removeAttribute('title'); else b.title=`เปิดเมื่อผ่านบทที่ ${ch}`; let i=b.querySelector('.lk'); if(ok) i?.remove(); else if(!i){ i=document.createElement('i'); i.className='lk'; i.textContent='🔒'; b.append(i); } });
+  const N={quest:questReady()+warReady(),cave:caveOpen()?caveLeft():0,duel:DU.home?.claim?1:0,ach:achReady(),deco:giftReady(),mail:mailNew()};
   for(const k in N){ const b=document.querySelector(`.dock [data-go=${k}]`); if(!b) continue; let i=b.querySelector('.dot'); if(!N[k]){ i?.remove(); continue; } if(!i){ i=document.createElement('i'); i.className='dot'; b.append(i); } i.textContent=N[k]; } }
 /* ป้ายบอกเรื่องส่งทหารเข้าสงครามและค่ายใกล้เต็ม: อย่างละครั้งต่อการเปิดเกม */
 const NOTED=new Set(), inTown=()=>!$('title')&&!$('promo')&&!PANEL&&!$('townView').classList.contains('hide')&&!$('story').classList.contains('show');
@@ -2778,16 +2832,18 @@ function paginate(el){
   const gap=R[cols]?Math.max(0,R[cols].top-Math.max(...R.slice(0,cols).map(r=>r.bottom))):0, H=()=>el.getBoundingClientRect().height, last=Math.max(...R.map(r=>r.bottom))-Math.min(...R.map(r=>r.top));
   if(last<=H()+1) return true;
   const p=document.createElement('div'); p.className='pgr'; p.innerHTML=`<button class="btn sm" data-pgd="-1" aria-label="หน้าก่อน">${ARW(-1)}</button><b></b><button class="btn sm" data-pgd="1" aria-label="หน้าถัดไป">${ARW(1)}</button>`; el.after(p);
-  const rows=Math.max(1,Math.floor((H()+gap+1)/(rowH+gap))), per=rows*cols, n=Math.ceil(it.length/per), k=pgKey(el), at=PAGES[k]=Math.max(0,Math.min(n-1,PAGES[k]||0));
-  it.forEach((x,i)=>{ if(i<at*per||i>=(at+1)*per) x.style.display='none'; }); p.children[1].textContent=`${at+1} / ${n}`; p.children[0].disabled=!at; p.children[2].disabled=at>=n-1; el._pg={k,n};
+  const rows=Math.max(1,Math.floor((H()+gap+1)/(rowH+gap))), pg=[]; { let y=1e9; for(let i=0;i<it.length;i+=cols){ const h=Math.max(...R.slice(i,i+cols).map(r=>r.height)); if(y+h>H()+1){ pg.push(i); y=0; } y+=h+gap; } pg.push(it.length); }   // แบ่งหน้าตามความสูงจริงของแต่ละแถว
+  const n=pg.length-1, k=pgKey(el), at=PAGES[k]=Math.max(0,Math.min(n-1,PAGES[k]||0));
+  it.forEach((x,i)=>{ if(i<pg[at]||i>=pg[at+1]) x.style.display='none'; }); p.children[1].textContent=`${at+1} / ${n}`; p.children[0].disabled=!at; p.children[2].disabled=at>=n-1; el._pg={k,n};
   return rowH<=H()+1&&rows>=Math.min(need,el.closest('.tight')?1:+el.dataset.min||1);
 }
 function fitPanel(){
   const b=$('panelBox').querySelector('.pbody'), pin=b?.firstElementChild; if(!pin||!PANEL) return; emoWalk($('panelBox'));
   const pages=[...pin.querySelectorAll('.pg')], cols=[pin,...pin.querySelectorAll('.col,.hInfo,.fbCard,.pull,.cvInfo')]; pin.style.zoom=''; const W=b.clientWidth, H=b.clientHeight;
-  for(let z of [...(W>=1500&&H>=800?[Math.min(1.7,W/1450,H/680)]:[]),1,0,.94,.88,.82,.76,.7,.64,.58,.52,.46]){
+  const up=FRAMED?Math.min(1.7,W/1130,H/680):W>=1500&&H>=800?Math.min(1.7,W/1450,H/680):1;
+  for(let z of [...(up>1.04?[up,up*.93]:[]),1,0,.94,.88,.82,.76,.7,.64,.58,.52,.46]){
     if(z>=1) pin.classList.remove('tight'); else pin.classList.add('tight'); if(!z) z=1;   // แน่นไป: ซ่อนของรองก่อน แล้วค่อยย่อ
-    pin.style.zoom=z; pin.style.height=H/z+'px'; pin.style.width=Math.min(z>1?1120:1120/Math.max(z,.82),W/z)+'px';
+    pin.style.zoom=z; pin.style.setProperty('--tz',(1/Math.min(1,z)).toFixed(3)); pin.style.height=H/z+'px'; pin.style.width=Math.min(z>1?1120:1120/Math.max(z,.82),W/z)+'px';
     const ok=pages.map(paginate).every(Boolean); if(ok&&cols.every(c=>c.scrollHeight<=c.clientHeight+1)) break;
   }
 }
@@ -2802,24 +2858,41 @@ addEventListener('keydown',e=>{ if(!PANEL||STORY_UI||e.target.closest?.('input,s
 /* ป้ายชวนล็อกอินมุมขวาบนของเมือง: ขึ้นตลอดเฉพาะคนที่ยังไม่ล็อกอิน ป้ายแจ้งเตือนกลางจอหลบลงมาใต้ป้ายนี้ */
 let AUTH_OK=false;                               // รู้แล้วว่าล็อกอินอยู่หรือไม่ (กันป้ายแวบตอนเปิดเกม)
 function loginTip(){
-  const b=$('lgTip'), on=AUTH_OK&&!!SB&&!USER; b.classList.toggle('hide',!on); if(!on) return placeNote(); if(!b.firstChild){ b.innerHTML=`${G_ICON}<span>ล็อกอิน Google<small>รับ 💎 2,000 เพชร</small></span>`; b.onclick=login; }
+  const b=$('lgTip'), on=AUTH_OK&&!!SB&&!USER; b.classList.toggle('hide',!on); if(!on) return placeNote(); if(!b.firstChild){ b.innerHTML=`${G_ICON}<span>ล็อกอิน Google<small>รับ 💎 2,000 คริสตัล</small></span>`; b.onclick=login; }
   const v=$('townView').getBoundingClientRect(), w=$('townWrap').getBoundingClientRect(), t=$('town').getBoundingClientRect(); if(!w.width) return;
   if(w.height<90){ b.classList.add('hide'); return placeNote(); }   // จอเล็กมากจนเหลือเมืองนิดเดียว: ใช้ปุ่มล็อกอินด้านล่างแทน ไม่ให้ป้ายทับเมนู
   b.style.top=Math.max(w.top,t.top)-v.top+10+'px'; b.style.right=v.right-Math.min(w.right,t.right)+10+'px'; placeNote();
 }
-new ResizeObserver(()=>loginTip()).observe($('townWrap'));
+/* มือถือแนวตั้ง: เมืองกว้างกว่าจอ ลูกศรบอกว่ายังมีต่อทางซ้ายหรือขวา */
+function townArrows(){
+  const w=$('townWrap'), max=w.scrollWidth-w.clientWidth, on=max>8&&w.clientHeight>=90, v=$('townView').getBoundingClientRect(), b=w.getBoundingClientRect();
+  [['twL',on&&w.scrollLeft>6,-1],['twR',on&&w.scrollLeft<max-6,1]].forEach(([id,show,d])=>{ const n=$(id); n.classList.toggle('hide',!show); if(!show) return;
+    if(!n.firstChild){ n.innerHTML=ARW(d); n.onclick=()=>{ sfx('pick'); w.scrollBy({left:d*w.clientWidth*.7,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }; }
+    n.style.top=b.top-v.top+b.height/2-26+'px'; n.style.left=(d<0?b.left-v.left+4:b.right-v.left-48)+'px'; });
+}
+$('townWrap').addEventListener('scroll',townArrows,{passive:true});
+new ResizeObserver(()=>{ loginTip(); townArrows(); }).observe($('townWrap'));
 function placeNote(){ const n=$('townNote'), b=$('lgTip'); if(!n) return; const top=$('townWrap').getBoundingClientRect().top+8; n.style.top=top+'px'; if(b.classList.contains('hide')) return;
   const a=n.getBoundingClientRect(), c=b.getBoundingClientRect(); if(a.right>c.left-6&&a.bottom>c.top-6) n.style.top=c.bottom+6+'px'; }
-function fitTown(){ const w=$('townWrap'), W=w.clientWidth, H=w.clientHeight; if(!W||!H) return; const A=1920/1080, side=getComputedStyle($('townView')).gridTemplateColumns.split(' ').length>1, h=side?Math.min(H,W/A):Math.max(Math.min(H,W/A*2.9),W/A), t=$('town'); t.style.height=h+'px'; t.style.width=h*A+'px'; const f=$('townFx').style; f.left=t.offsetLeft+'px'; f.top=t.offsetTop+'px'; f.width=t.offsetWidth+'px'; f.height=t.offsetHeight+'px'; loginTip(); }
-/* PC: ปุ่มออโต้กับไปต่อเองอยู่ล่างแผงขวา · มือถือ: อยู่แถบใต้กระดานเหมือนเดิม */
 const PC_BTNS=matchMedia('(min-width:901px) and (min-height:481px)');
+/* PC: กรอบเดียวใช้ทุกโหมด = ช่องของภาพเมือง คำนวณเองเพราะตอนสู้หน้าเมืองถูกซ่อน (ความกว้างแถบข้างจำไว้จากตอนที่เห็น) */
+let DOCKS=[128,128], FRAMED=false;
+function fitFrame(){
+  const root=document.documentElement; if(!PC_BTNS.matches){ FRAMED=false; root.classList.remove('framed'); return; }
+  const w=document.querySelector('.wrap'), c=getComputedStyle(w), pl=parseFloat(c.paddingLeft), pt=w.querySelector('header').getBoundingClientRect().bottom+6, L=$('dockL').offsetWidth, R=$('dockR').offsetWidth; if(L&&R) DOCKS=[L,R];
+  const W=w.clientWidth-pl-parseFloat(c.paddingRight)-DOCKS[0]-DOCKS[1]-16, H=w.clientHeight-parseFloat(c.paddingBottom)-pt, h=Math.min(H,W*9/16), fw=h*16/9, x=pl+DOCKS[0]+8+(W-fw)/2, y=pt+(H-h)/2;
+  FRAMED=fw>=900; root.classList.toggle('framed',FRAMED); if(!FRAMED) return;   // หน้าต่างแคบ (แท็บเล็ต): กรอบเมืองเล็กเกินจะอ่าน ใช้เต็มจอเหมือนเดิม
+  for(const [k,v] of Object.entries({fx:x,fy:y,fw,fh:h,bx:x-pl,by:y-pt})) root.style.setProperty('--'+k,v+'px');
+}
+function fitTown(){ fitFrame(); const w=$('townWrap'), W=w.clientWidth, H=w.clientHeight; if(!W||!H) return; const A=1920/1080, side=getComputedStyle($('townView')).gridTemplateColumns.split(' ').length>1, h=side?Math.min(H,W/A):Math.max(Math.min(H,W/A*2.9),W/A), t=$('town'); t.style.height=h+'px'; t.style.width=h*A+'px'; const f=$('townFx').style; f.left=t.offsetLeft+'px'; f.top=t.offsetTop+'px'; f.width=t.offsetWidth+'px'; f.height=t.offsetHeight+'px'; loginTip(); }
+/* PC: ปุ่มออโต้กับไปต่อเองอยู่ล่างแผงขวา · มือถือ: อยู่แถบใต้กระดานเหมือนเดิม */
 function placeAuto(){ const a=$('btnAuto'), n=$('btnAutoNext'), box=$('autoBtns'); if(PC_BTNS.matches===(a.parentNode===box)) return; if(PC_BTNS.matches) box.append(a,n); else $('btnTown').after(a,n); }
 function fitBattle(){
-  placeAuto();
+  placeAuto(); fitFrame();
   const v=$('battleView'); if(v.classList.contains('hide')) return; emoWalk($('hud')); emoWalk($('deployBtns')); emoWalk($('autoBtns')); const side=getComputedStyle(v).gridTemplateColumns.split(' ').length>1, H=v.clientHeight-$('hud').offsetHeight-$('deployBtns').offsetHeight-12, W=v.clientWidth;
-  const w=side?Math.min(W-Math.max(290,W*.23),H/.54):Math.min(W,H*.62/.54); v.style.setProperty('--bw',Math.floor(w)+'px'); fitIntel();
+  setNarrow(!side&&W<=560); const w=side?Math.min(W-Math.max(FRAMED?300:290,W*(FRAMED?.2:.23)),H/.54):Math.min(W,NARROW?H*.62*NVW/VB_H:H*.62/.54); v.style.setProperty('--bw',Math.floor(w)+'px'); fitIntel();
 }
-function fitIntel(){ const o=$('intel'), i=o.firstElementChild; if(!i||o.classList.contains('hide')) return; emoWalk(i); for(const [z,k] of [...(o.clientWidth>400?[[o.clientWidth/330,''],[o.clientWidth/370,'']]:[]),...(innerWidth>900?[[1,''],[.92,''],[.88,'c1'],[.84,'c1 c2'],[.76,'c1 c2'],[.66,'c1 c2 c3']]:[[1,''],[1,'c1'],[1,'c1 c2'],[1,'c1 c2 c3'],[.92,'c1 c2 c3'],[.84,'c1 c2 c3'],[.76,'c1 c2 c3'],[.66,'c1 c2 c3']])]){ i.style.zoom=z; i.className='iIn '+k; if(i.getBoundingClientRect().height<=o.getBoundingClientRect().height+1) break; } }
+function fitIntel(){ const o=$('intel'), i=o.firstElementChild; if(!i||o.classList.contains('hide')) return; emoWalk(i); for(const [z,k] of [...(o.clientWidth>400?[[o.clientWidth/330,''],[o.clientWidth/370,'']]:[]),...(innerWidth>900?[[1,''],[.92,''],[.88,'c1'],[.84,'c1 c2'],[.76,'c1 c2'],[.66,'c1 c2 c3']]:[[1,''],[1,'c1'],[1,'c1 c2'],[1,'c1 c2 c4'],[.92,'c1 c2 c4'],[.84,'c1 c2 c4'],[.76,'c1 c2 c4'],[1,'c1 c2 c3'],[.92,'c1 c2 c3'],[.84,'c1 c2 c3'],[.76,'c1 c2 c3'],[.66,'c1 c2 c3']])]){ i.style.zoom=z; i.className='iIn '+k; if(i.getBoundingClientRect().height<=o.getBoundingClientRect().height+1) break; } }
 new ResizeObserver(()=>fitIntel()).observe($('side'));   // ป้ายข้อความขึ้นสองบรรทัดแล้วที่ของแผงหดลง: จัดขนาดใหม่
 let fitT=0; addEventListener('resize',()=>{ cancelAnimationFrame(fitT); fitT=requestAnimationFrame(()=>{ fitTown(); fitBattle(); fitPanel(); }); });
 document.fonts?.ready?.then?.(()=>{ fitTown(); fitBattle(); fitPanel(); });
@@ -2928,7 +3001,7 @@ function chestHTML(){
 ACT.ctab=v=>{ CHEST_TAB=v; EX.ask=EX.old=false; FLT={...FLT0}; };
 function bindChest(){}
 
-/* ── จัดทัพ: ย้ายช่อง · ย้อนกลับ · โบนัส · จัดอัตโนมัติ (ใช้ร่วมกันทั้งเต๊นท์และกระดานก่อนสู้) ── */
+/* ── จัดทัพ: ย้ายช่อง · ย้อนกลับ · โบนัส · จัดอัตโนมัติ (ใช้ร่วมกันทั้งเต็นท์และกระดานก่อนสู้) ── */
 /* src={k:ช่องเดิม หรือไม่มีถ้ามาจากคลัง, id} · dst=ช่องปลายทาง หรือ null = ถอดออก · คืน slots ชุดใหม่ หรือ null ถ้าทำไม่ได้ */
 function moveSlots(slots,src,dst){
   const s={...slots};
@@ -3001,7 +3074,7 @@ function placeArmy(us){
   return slots;
 }
 
-/* ── เต๊นท์ทหาร ── */
+/* ── เต็นท์ทหาร ── */
 let TENT={p:0, pick:null, unit:null};
 function tentHTML(){
   const P=G.presets[TENT.p];
@@ -3033,7 +3106,7 @@ ACT.tc=v=>{
   if(sl[from]!==undefined) setSlots(TENT.p,moveSlots(sl,{k:from,id:sl[from]},to));
 };
 ACT.undo=()=>{ TENT.pick=TENT.unit=null; if(undoArmy(TENT.p)) sfx('pick'); };
-ACT.auto=()=>{ TENT.pick=TENT.unit=null; const ok=setSlots(TENT.p,bestArmy(G.roster)); sfx('pick'); toast(ok?'จัดทัพให้แล้ว กดย้อนกลับได้ถ้าไม่ชอบ':'ทัพนี้ดีที่สุดเท่าที่มีแล้ว'); };
+ACT.auto=()=>{ TENT.pick=TENT.unit=null; const ok=setSlots(TENT.p,bestArmy(G.roster)); sfx('pick'); if(guideStep()===3){ guideEnd(); return toast('ทัพพร้อมแล้ว! ไปลุยด่านต่อที่สนามรบ'); } toast(ok?'จัดทัพให้แล้ว กดย้อนกลับได้ถ้าไม่ชอบ':'ทัพนี้ดีที่สุดเท่าที่มีแล้ว'); };
 $('panelBox').addEventListener('click',e=>{
   if(PANEL!=='tent') return;
   if(!TENT.pick){ const b=e.target.closest('.ucard.bench'); if(b){ const id=+b.dataset.id; TENT.unit=TENT.unit===id?null:id; sfx('pick'); renderPanel(); } return; }
@@ -3185,7 +3258,7 @@ function battleHTML(){
 ACT.chv=v=>{ BVIEW=+v; }; ACT.hchv=v=>{ HVIEW=+v; };
 ACT.bact=v=>{ G.active=+v; };
 ACT.story=k=>playStory(k);
-ACT.go=v=>{ const [ch,st]=v.split('-').map(Number); if(!Object.keys(G.presets[G.active].slots).length) return toast('ทัพว่าง! ไปจัดทัพที่เต๊นท์ก่อน'); PANEL=null; $('panel').classList.remove('show');
+ACT.go=v=>{ const [ch,st]=v.split('-').map(Number); if(!Object.keys(G.presets[G.active].slots).length) return toast('ทัพว่าง! ไปจัดทัพที่เต็นท์ก่อน'); PANEL=null; $('panel').classList.remove('show');
   S.farm={n:0,gold:0,lose:0}; if(G.farm) S.auto=S.autoNext=true;
   enterBattle(ch,st); };
 $('panelBox').addEventListener('change',e=>{ if(e.target.id==='farmChk'){ G.farm=e.target.checked; save(); renderPanel(); }
@@ -3197,7 +3270,7 @@ $('panelBox').addEventListener('change',e=>{ if(e.target.id==='farmChk'){ G.farm
 function showScreen(k){
   $('townView').classList.toggle('hide',k!=='town');
   $('battleView').classList.toggle('hide',k!=='battle');
-  if(k==='town'){ renderTown(); setMusic('town'); }
+  if(k==='town'){ renderTown(); setMusic('town'); if(G.promo!=='raven') setTimeout(maybePromo,600); }
 }
 function deployPreset(){
   clearSide('L');
@@ -3309,7 +3382,7 @@ function modeWin(gold,boss){
   if(boss){ G.stats.boss++; questProg('boss'); }
   rollShop();
 }
-const needTeam=()=>Object.keys(G.presets[G.active].slots).length? true : (toast('ทัพว่าง! ไปจัดทัพที่เต๊นท์ก่อน'),false);
+const needTeam=()=>Object.keys(G.presets[G.active].slots).length? true : (toast('ทัพว่าง! ไปจัดทัพที่เต็นท์ก่อน'),false);
 /* ── หอคอย: ชั้นเดียวกันเจอศัตรูชุดเดียวกันทุกคน · ฉากและบอสวนตามบททุก 10 ชั้น ── */
 const TOWER_OPEN=3, towerOpen=()=>isCleared(TOWER_OPEN,STAGES);
 const towerMult=f=>.9*Math.pow(1.022,Math.min(f,90))*Math.pow(1.008,Math.max(0,f-90)), towerCh=f=>Math.floor((f-1)/10)%CHAPTERS.length+1, towerSt=f=>(f-1)%10+1;
@@ -3614,7 +3687,7 @@ function duelDef(H){
   return `<p class="hint">ทัพนี้จะยืนป้องกันแทนคุณ AI เป็นคนคุม คนอื่นเห็นแค่ชื่อเล่นกับทัพ · ป้องกันชนะได้ครั้งละ +${DUEL.def} คะแนน (วันละไม่เกิน 30)</p>
    <h3>เลือกทัพที่จะส่ง</h3><div class="seg">${G.presets.map((p,i)=>`<button class="${k===i?'on':''}" data-a="duelPick" data-v="${i}">${esc(p.name)} (${Object.keys(p.slots).length})</button>`).join('')}</div>
    <div class="duo">${H.ghost?`<div class="dcard">${duelMini(H.ghost.team)}<div class="dinfo"><b>ทัพที่ส่งไว้ตอนนี้</b><small>พลัง ${H.ghost.power.toLocaleString()}</small><small>ถ้าอัปดาวหรือจัดทัพใหม่ ต้องกดส่งอีกครั้ง</small></div></div>`:''}
-   ${n?`<div class="dcard">${duelMini(code)}<div class="dinfo"><b>${esc(P.name)}</b><small>พลัง ${duelPow(code).toLocaleString()}</small></div><button class="btn sm main" data-a="duelSend" ${DU.busy||same?'disabled':''}>${same?'✔ ส่งแล้ว':'🛡️ ส่งทัพนี้'}</button></div>`:'<p class="warn">ทัพนี้ว่างอยู่ ไปจัดที่เต๊นท์ทหารก่อน</p>'}</div>`;
+   ${n?`<div class="dcard">${duelMini(code)}<div class="dinfo"><b>${esc(P.name)}</b><small>พลัง ${duelPow(code).toLocaleString()}</small></div><button class="btn sm main" data-a="duelSend" ${DU.busy||same?'disabled':''}>${same?'✔ ส่งแล้ว':'🛡️ ส่งทัพนี้'}</button></div>`:'<p class="warn">ทัพนี้ว่างอยู่ ไปจัดที่เต็นท์ทหารก่อน</p>'}</div>`;
 }
 const duelLog=H=>H.log.length?`<div class="pg" style="--w:360px" data-pg="log">${H.log.map(x=>`<div class="quest"><div>${x.win?'💥':'🛡️'} <b>${esc(x.name)}</b> ${x.win?'ตีทัพป้องกันแตก':'บุกแล้วแพ้'}</div>${x.pts?`<b>+${x.pts}</b>`:''}</div>`).join('')}</div>`:'<p class="hint">ยังไม่มีใครมาท้า</p>';
 const rkHead=(c,L)=>`<div class="rk h ${c}">${L.map(x=>`<span>${x}</span>`).join('')}</div>`;
@@ -3956,13 +4029,13 @@ function foeTips(){
   return out.slice(0,4);
 }
 const INTEL={sig:'',rate:null,busy:false,run:0};
-/* ระหว่างสู้: พลังตอนเริ่ม × เลือดที่เหลือของทั้งฝั่ง (ศัตรูนับรวมทุก wave ยกเว้นหนีตายที่ wave ไม่จบ นับเฉพาะ wave นี้) */
+/* ระหว่างสู้: พลังตอนเริ่ม × เลือดที่เหลือของทั้งฝั่ง (ศัตรูนับเฉพาะ wave ที่กำลังสู้) */
 let FIGHT=null, LOG_OPEN=false;
 const sumOf=(L,k)=>L.reduce((a,u)=>a+Math.max(0,u[k]),0), uniq=g=>[...new Set(g.flat().filter(Boolean))];
 function fightSnap(){
-  const wv=S.adv.mode==='endless', foes=()=>[S.g.R,...(wv?[]:S.g.R.more||[])].flatMap(uniq), pow=()=>wv?gridPower(S.g.R):foePow(S.g.R);
+  const wv=S.adv.mode==='endless', foes=()=>uniq(S.g.R), pow=()=>gridPower(S.g.R);
   if(FIGHT?.bid!==S.bid){ const L=uniq(S.g.L), R=foes(), skip=!R.length; FIGHT={bid:S.bid,wave:S.adv.wave,L,R,mL:sumOf(L,'max'),mR:sumOf(R,'max'),pL:gridPower(S.g.L),pR:skip?INTEL.foe||0:pow(),rate:INTEL.rate,key:''}; if(INTEL.rate===null&&!wv&&!skip) lateRate(FIGHT); }
-  else if(wv&&FIGHT.wave!==S.adv.wave&&unitsOf('R').length){ const R=foes(); Object.assign(FIGHT,{wave:S.adv.wave,R,mR:sumOf(R,'max'),pR:pow()}); }
+  else if(FIGHT.wave!==S.adv.wave&&unitsOf('R').length){ const R=foes(); Object.assign(FIGHT,{wave:S.adv.wave,R,mR:sumOf(R,'max'),pR:pow()}); }
   return FIGHT;
 }
 /* เริ่มสู้ก่อนคำนวณโอกาสชนะเสร็จ (เช่นไปต่อเอง): คำนวณต่อจากทัพตอนเริ่ม */
@@ -3971,6 +4044,8 @@ async function lateRate(F){
   const ok=()=>FIGHT===F&&S.bid===F.bid&&S.phase==='battle'; await new Promise(r=>setTimeout(r,140)); if(!ok()) return;
   const r=await winRate(L,R,aiLevel(),48,ok); if(r===null||!ok()) return; F.rate=r; drawIntel();
 }
+/* แถบพลังเทียบเฉพาะ wave ที่กำลังสู้ บรรทัดนี้บอกว่ายังเหลืออีกกี่ wave */
+const waveLeft=A=>A.waves>1?`<p class="iWv">พลังศัตรู wave ${A.wave}/${A.waves}${A.waves>A.wave?` · เหลืออีก ${A.waves-A.wave} wave`:' · wave สุดท้าย'}</p>`:'';
 function liveBar(){
   const F=FIGHT, i=$('intel').querySelector('.iFight .vs i'); if(!F||!i||F.bid!==S.bid) return;
   const part=(p,L,m)=>{ const h=sumOf(L,'hp'); return h&&m?Math.max(1,Math.round(p*h/m)):0; }, a=part(F.pL,F.L,F.mL), b=part(F.pR,F.R,F.mR), t=$('intel').querySelector('.iTurn b');
@@ -3990,7 +4065,7 @@ function drawFight(){
   const key=[F.bid,A.wave,more.length,F.rate,trs,tips].join('|'); if(F.key!==key||!box.querySelector('.iFight')){ F.key=key;
     box.innerHTML=`<div class="iIn"><div class="iFight">
    <div class="iTurn"><span>⏳ <b></b></span><button class="btn sm" data-i="log">📜 ดูบันทึก</button></div>
-   <div class="iPow"><span>เรา <b id="fpL"></b></span><div class="vs" role="img"><i></i></div><span><b id="fpR"></b> ศัตรู</span></div>
+   <div class="iPow"><span>เรา <b id="fpL"></b></span><div class="vs" role="img"><i></i></div><span><b id="fpR"></b> ศัตรู</span></div>${wv?'':waveLeft(A)}
    ${wv?'':`<p class="iWin">${term('win','โอกาสชนะ')} <b class="${winCls(p)}">${p===null?'กำลังคำนวณ...':winTxt(p)}</b> <small>ก่อนสู้</small></p>`}
    ${more.length?`<h4>🌊 ทัพเดิมสู้ต่อเนื่อง ${A.waves} wave</h4>${wavesHTML(more,A.wave+1)}`:!wv&&A.waves>1?'<h4>🌊 wave สุดท้ายแล้ว</h4>':''}
    ${A.mode==='cave'?caveTipHTML():''}${trs.length?traitsHTML(trs):''}
@@ -4003,12 +4078,12 @@ function drawIntel(){
   const sig=S.bid+'|'+JSON.stringify([G.active,G.presets[G.active].slots,G.skills]);
   if(sig!==INTEL.sig){ INTEL.sig=sig; INTEL.rate=null; INTEL.tips=foeTips(); clearTimeout(INTEL.t); INTEL.t=setTimeout(runIntel,140); }
   const more=S.g.R.more||[], wv=S.adv.mode==='endless', won=wonArmy(), wonOk=won&&!sameSlots(won,G.presets[G.active].slots)&&!ruleBad(won), weak=weakArmy();
-  const a=gridPower(S.g.L), b=wv?gridPower(S.g.R):foePow(S.g.R), k=(INTEL.foe=b,Math.round(a/(a+b||1)*100)), r=INTEL.rate, p=r===null?null:Math.round(r*100);
+  const a=gridPower(S.g.L), b=gridPower(S.g.R), k=(INTEL.foe=b,Math.round(a/(a+b||1)*100)), r=INTEL.rate, p=r===null?null:Math.round(r*100);
   const n=Object.keys(G.presets[G.active].slots).length;
   const trs=[...new Set(unitsOf('R').map(u=>u.trait).filter(Boolean))];
   box.innerHTML=`<div class="iIn"><div class="iTop"><div class="seg">${G.presets.map((q,i)=>`<button class="${G.active===i?'on':''}" data-i="army" data-v="${i}">${esc(q.name)} (${Object.keys(q.slots).length})</button>`).join('')}</div>
      <button class="btn gold" data-i="rec" ${INTEL.busy||!G.roster.length?'disabled':''}>${INTEL.busy?'⏳ กำลังลองจัดทัพ...':'🧠 จัดทัพแนะนำสำหรับ'+(S.adv.human?'คู่นี้':'ด่านนี้')+''}</button>${weak?'<button class="btn main" data-i="tent">🏰 จัดเอง</button>':''}</div>
-   <div class="iPow"><span>เรา <b>${a.toLocaleString()}</b></span><div class="vs" role="img" aria-label="พลังเรา ${a} ศัตรู ${b}"><i style="width:${k}%"></i></div><span><b>${b.toLocaleString()}</b> ศัตรู</span></div>
+   <div class="iPow"><span>เรา <b>${a.toLocaleString()}</b></span><div class="vs" role="img" aria-label="พลังเรา ${a} ศัตรู ${b}"><i style="width:${k}%"></i></div><span><b>${b.toLocaleString()}</b> ศัตรู</span></div>${wv?'':waveLeft(S.adv)}
    <p class="iWin">${wv?'ความอึด':term('win','โอกาสชนะ')} <b class="${wv?'':winCls(p)}">${!n?'ยังไม่มีทหารในทัพ':p===null?'กำลังคำนวณ...':wv?`คาดว่าถึงราว wave ${Math.max(1,Math.round(r))}`:winTxt(p)}</b> <small>${term('power','พลังรวม')}</small></p>
    ${weak?`<div class="weak"><b>⚠️ ทัพนี้อ่อนกว่าศัตรูมาก น่าจะแพ้</b></div>`:''}
    ${wonOk||canSkip()?`<div class="row qk">${wonOk?`<button class="btn sm" data-i="won">🏆 ใช้ทัพที่ชนะล่าสุด (${Object.keys(won).length} ตัว)</button>`:''}${canSkip()?`<button class="btn sm gold" data-i="skip" ${skipLeft()?'':'disabled'}>⏩ ข้ามการต่อสู้ (เหลือ ${skipLeft()}/${skipMax()})</button>`:''}</div>`:''}
@@ -4126,9 +4201,43 @@ const TIP_MS=10000, TIPS=[
 ];
 let TIP_I=-1, TIP_AT=0, TIP_OPEN=false;      // TIP_OPEN = กดเปิดเองบนจอเตี้ยที่ปกติย่อไว้
 const tipOk=t=>!t[4]||t[4]();
+/* ── นำทางผู้เล่นใหม่ 3 ขั้น: สู้ด่าน 1 · เรียกทหาร 1 ครั้ง · จัดทัพ (G.guide: 1 = กำลังนำทาง 0 = จบหรือกดข้าม) ── */
+function guideStep(){
+  if(!G.guide) return 0; if(!isCleared(1,1)) return 1; if(isCleared(1,3)) return 0;
+  return !G.gacha.n&&G.cry>=PULL?2:3;
+}
+const guideEnd=()=>{ G.guide=0; save(); drawGuide(); };
+function guideAim(){                                  // → [กรอบบนจอ, ข้อความ] หรือ null = จังหวะนี้ไม่ต้องชี้
+  const n=guideStep(), P=$('panelBox'), at=(q,t)=>{ const e=typeof q==='string'?document.querySelector(q):q; if(!e||e.disabled) return null; const r=e.getBoundingClientRect(); return r.width?[r,t]:null; };
+  if(!n||$('title')||$('promo')||$('nameBox')||$('story').classList.contains('show')) return null;
+  if(PANEL){
+    if(n===1&&PANEL==='battle') return at(P.querySelector('.stg button.cur'),'แตะด่าน 1');
+    if(n===2&&PANEL==='gacha') return at(P.querySelector('[data-a=pull][data-v="1"]'),'ใช้ 100 คริสตัล เรียก 1 ครั้ง');
+    if(n===3&&PANEL==='tent') return at(P.querySelector('[data-a=auto]'),'กดให้ช่วยจัดทัพ');
+    return n===3&&PANEL==='gacha'&&GACHA.res&&!GACHA.anim||n!==3&&PANEL!=='gacha'?at(P.querySelector('.phead .back'),n===3?'ได้ทหารใหม่แล้ว กลับไปจัดทัพ':'กลับเมืองก่อน'):null;
+  }
+  if($('overlay').classList.contains('show')) return n===2?at('#endCard [data-e=guide]',''):null;
+  if(!$('townView').classList.contains('hide')) return at(`.dock [data-go=${[,'battle','gacha','tent'][n]}]`,[,'เริ่มที่สนามรบ','ไปเรียกทหารใหม่','ใส่ทหารใหม่เข้าทัพ'][n]);
+  if(n!==1||S.adv?.mode) return null;
+  if(S.phase==='deploy') return at('#btnStart','พร้อมแล้วกดเริ่ม');
+  if(S.phase!=='battle'||S.busy||S.auto||!isHuman(S.turn)||S.turnNo>3) return null;
+  const foe=S.attacker&&unitsOf('R').find(u=>resolveHits('R',targetCells(S.attacker,'R',...cellsOf(u)[0])).some(h=>h.u===u)), u=S.attacker?foe:unitsOf('L').find(u=>u.type==='knight')||unitsOf('L')[0]; if(!u) return null;
+  const [r,c]=cellsOf(u)[0]; return at(tiles[u.side][r][c].base,S.attacker?'แตะศัตรูที่มีกรอบแดง':'แตะทหารของเรา');
+}
+function drawGuide(){
+  const n=$('guide'), a=document.hidden?null:guideAim(); n.classList.toggle('hide',!a); if(!a) return; n.classList.toggle('bare',!a[1]);
+  const [r,t]=a, side=innerWidth>innerHeight&&r.right<innerWidth*.3&&!!$('townView').querySelector('.dock')&&!PANEL&&!$('townView').classList.contains('hide'), up=r.top>innerHeight*.45||r.top>150, b=$('guBox'), txt=`${guideStep()}/3 ${t}`; if($('guTxt').textContent!==txt) $('guTxt').textContent=txt;
+  Object.assign($('guRing').style,{left:r.left-5+'px',top:r.top-5+'px',width:r.width+10+'px',height:r.height+10+'px'});
+  n.classList.toggle('side',side);
+  if(side){ const m=r.top+r.height/2; Object.assign($('guArr').style,{left:r.right+10+'px',top:m-18+'px'}); b.style.left=r.right+52+'px'; b.style.top=m-b.offsetHeight/2+'px'; return n.classList.remove('dn'); }
+  const cx=r.left+r.width/2, y=up?r.top-46:r.bottom+10; n.classList.toggle('dn',!up); Object.assign($('guArr').style,{left:Math.max(4,Math.min(innerWidth-40,cx-18))+'px',top:y+'px'});
+  b.style.left=Math.max(6,Math.min(innerWidth-b.offsetWidth-6,cx-b.offsetWidth/2))+'px'; b.style.top=(up?y-b.offsetHeight-4:y+42)+'px';
+}
+$('guSkip').onclick=()=>{ sfx('pick'); guideEnd(); toast('ปิดคำแนะนำแล้ว อ่านวิธีเล่นได้ที่ห้องสมุด'); };
+setInterval(drawGuide,160); addEventListener('resize',drawGuide);
 function drawTip(){
   const n=$('tipBox'), w=$('townWrap').getBoundingClientRect();
-  if(!inTown()||!w.width||w.height<90||$('townNote')) return n.classList.add('hide');
+  if(!inTown()||!w.width||w.height<90||$('townNote')||guideStep()) return n.classList.add('hide');
   const back=n.classList.contains('hide'), low=w.height<200, min=low?!TIP_OPEN:!!CFG.tipMin, v=$('townView').getBoundingClientRect(), t=$('town').getBoundingClientRect(), g=$('lgTip'), x=Math.max(w.left,t.left)+10, end=g.classList.contains('hide')?Math.min(w.right,t.right)-4:g.getBoundingClientRect().left, was=n.classList.contains('min');
   if(TIP_I<0||back||was!==min||Date.now()-TIP_AT>=TIP_MS){
     if(!(was&&!min)||TIP_I<0) do TIP_I=(TIP_I+1)%TIPS.length; while(!tipOk(TIPS[TIP_I]));
@@ -4347,6 +4456,17 @@ function libHTML(){
 }
 /* ── ประวัติอัปเดต: อัปเดตทุกครั้งให้เพิ่มรายการใหม่ไว้บนสุด ── */
 const CHANGELOG=[
+  {v:'2.4', t:'เล่นง่ายขึ้นทั้งคอมและมือถือ', L:[
+    ['🎯 เห็นว่าตีใครได้','เลือกทหารแล้ว ศัตรูทุกตัวที่ตีโดนได้จะมีกรอบแดง'],
+    ['🖥️ จอคอมอยู่ในกรอบเดียวกัน','ทุกหน้าและหน้าต่อสู้เปิดในกรอบเดียวกับภาพเมือง'],
+    ['📊 แถบพลังเทียบทีละ wave','แถบฟ้าแดงเทียบกับศัตรู wave ที่กำลังสู้ พร้อมบอกว่าเหลืออีกกี่ wave'],
+    ['📱 มือถือจัดหน้าใหม่','เมืองมีลูกศรเลื่อนซ้ายขวา ปุ่มเสียงไม่ตกขอบ และป้ายด่านไม่ทับกัน'],
+    ['🌟 ผู้เล่นใหม่มีคนนำทาง','เริ่มเซฟใหม่จะมีลูกศรพาสู้ด่านแรก เรียกทหาร และจัดทัพ กดข้ามได้'],
+    ['📱 กระดานใหญ่ขึ้น','มือถือแนวตั้งช่องใหญ่ขึ้นราว 1 ใน 4 แตะง่ายกว่าเดิม'],
+    ['🪖 การ์ดทหารอ่านง่าย','บนคอมตัวหนังสือใหญ่ขึ้น ชื่อแสดงครบไม่ถูกตัด'],
+    ['🏆 หน้าชนะใหม่','ทหารที่รอดมายืนฉลองด้วยกัน'],
+    ['🔧 แก้ศัตรูค้างบนกระดาน','ศัตรูบท 12 13 และ 15 ที่ล้มแล้วหายไปตามปกติ'],
+  ]},
   {v:'2.3', t:'หน้าต่อสู้อ่านง่ายขึ้น', L:[
     ['📖 ห้องสมุดเปิดแล้ว','อาคารใหม่ข้างตลาดในเมือง มีภาพเคลื่อนไหวว่าแต่ละอาชีพและฮีโร่ตีโดนช่องไหน พร้อมอธิบายระบบเกมและศัตรู'],
     ['📊 แถบพลังขยับตามเลือดจริง','ระหว่างสู้ แถบฟ้าแดงเพิ่มลดตามเลือดที่เหลือของแต่ละฝั่ง ด่านหลาย wave นับศัตรูรวมทุก wave'],
@@ -4369,7 +4489,7 @@ const CHANGELOG=[
     ['💪 แพ้แล้วไปต่อถูก','แพ้ด่าน หอคอย หรือบอสถ้ำ เกมจะแนะนำวิธีทำให้ทัพเก่งขึ้นพร้อมปุ่มพาไป แล้วกดกลับมาสู้ด่านเดิมได้ทันที'],
   ]},
   {v:'1.9', t:'ของขวัญล็อกอิน', L:[
-    ['💎 ล็อกอินรับ 2,000 เพชร','ล็อกอินด้วย Google แล้วเปิดตู้จดหมายในเมืองเพื่อกดรับ บัญชีละ 1 ครั้ง ใครล็อกอินอยู่แล้วก็ได้ด้วย'],['👑 อาเธอร์โฉมใหม่','หน้าตาในเกมเป็นหนุ่มเหมือนภาพฮีโร่แล้ว ค่าพลังเท่าเดิม'],['💥 เอฟเฟกต์ต่อสู้ใหม่','ท่าโจมตีสวยขึ้นทุกอาชีพ และสกิลฮีโร่ทั้ง 8 อลังการกว่าเดิม พร้อมหน้าฮีโร่ที่มุมจอ'],['😈 ถ้ำปีศาจโฉมใหม่','ถ้ำในเมืองอยู่ในภูเขาหินและมีหิมะเกาะตามฤดู หน้าถ้ำมีแท่นบอสและแสงประจำตัวบอสแต่ละวัน'],['✨ เปลี่ยนชื่อนักบวช','ฮีโร่เซราฟีนเปลี่ยนชื่อเป็น ราฟาเอล สังฆราชแห่งแสง'],
+    ['💎 ล็อกอินรับ 2,000 คริสตัล','ล็อกอินด้วย Google แล้วเปิดตู้จดหมายในเมืองเพื่อกดรับ บัญชีละ 1 ครั้ง ใครล็อกอินอยู่แล้วก็ได้ด้วย'],['👑 อาเธอร์โฉมใหม่','หน้าตาในเกมเป็นหนุ่มเหมือนภาพฮีโร่แล้ว ค่าพลังเท่าเดิม'],['💥 เอฟเฟกต์ต่อสู้ใหม่','ท่าโจมตีสวยขึ้นทุกอาชีพ และสกิลฮีโร่ทั้ง 8 อลังการกว่าเดิม พร้อมหน้าฮีโร่ที่มุมจอ'],['😈 ถ้ำปีศาจโฉมใหม่','ถ้ำในเมืองอยู่ในภูเขาหินและมีหิมะเกาะตามฤดู หน้าถ้ำมีแท่นบอสและแสงประจำตัวบอสแต่ละวัน'],['✨ เปลี่ยนชื่อนักบวช','ฮีโร่เซราฟีนเปลี่ยนชื่อเป็น ราฟาเอล สังฆราชแห่งแสง'],
   ]},
   {v:'1.8', t:'หน้าแรกโฉมใหม่', L:[
     ['🏰 หน้าแรกโฉมใหม่','โลโก้ใหม่ พร้อมฉากปราสาทยามเย็นที่มีฮีโร่และเงาบอสถ้ำ ขยับได้ทั้งบนคอมและมือถือ'],
@@ -4403,7 +4523,7 @@ const CHANGELOG=[
     ['💎 คริสตัล','เล่นด่านซ้ำได้ครั้งละ 5 บอส 20 (เดิม 10 และ 40) แต่เก็บได้ถึงวันละ 3,000 (เดิม 300)'],['👹 บอสเนื้อเรื่อง','บท 5 ขึ้นไปดรอปตั๋วเสริมแกร่งเป็นหลัก แทนทหารที่ล้นคลัง']]},
   {v:'1.0', t:'Grid Guild ฉบับแรก', L:[
     ['🗺️ เนื้อเรื่อง','15 บท 150 ด่าน พร้อมบอสและเรื่องราวของแต่ละบท'],['🧑 ทหาร 7 อาชีพ','ผสมได้ถึง ★5 จัดทัพ 6 ตัวบนตาราง 3×3'],['👑 ฮีโร่ 7 ตำนาน','เรียกด้วยคริสตัล มีสกิลเฉพาะตัว'],['🗼 หอคอย','ปีนได้ไม่จำกัดชั้น'],['🔥 โหมดยาก','เปิดหลังจบบทที่ 10'],['⚔️ ลานดวล','ท้าทัพของผู้เล่นคนอื่น มีอันดับรายสัปดาห์'],
-    ['🏰 เมือง','โรงเตี๊ยม ลานฝึก หีบ กระดานเควส อัปเกรดได้'],['🌟 ทักษะอาชีพและสมุดสะสม','เก็บแต้มจากด่านที่ผ่าน'],['🔑 เซฟออนไลน์','ล็อกอิน Google เล่นต่อได้ทุกเครื่อง และขึ้นกระดานอันดับ']]},
+    ['🏰 เมือง','โรงเตี๊ยม ลานฝึก คลังทหาร กระดานเควส อัปเกรดได้'],['🌟 ทักษะอาชีพและสมุดสะสม','เก็บแต้มจากด่านที่ผ่าน'],['🔑 เซฟออนไลน์','ล็อกอิน Google เล่นต่อได้ทุกเครื่อง และขึ้นกระดานอันดับ']]},
 ];
 const VERSION=CHANGELOG[0].v; let VER_AT=0; ACT.vtab=v=>{ VER_AT=+v; };
 function verHTML(){ const C=CHANGELOG[VER_AT]||CHANGELOG[0]; return `<div class="seg">${CHANGELOG.map((c,i)=>`<button class="${i===VER_AT?'on':''}" data-a="vtab" data-v="${i}">V${c.v}${i?'':' (ล่าสุด)'}</button>`).join('')}</div><h3 class="verT">V${C.v} · ${C.t}</h3><div class="pg mid" style="--w:320px" data-pg="v${C.v}">${C.L.map(([a,b])=>`<div class="stt"><b>${a}</b><small>${b}</small></div>`).join('')}</div>`; }
@@ -4489,7 +4609,7 @@ function checkEnd(){
     btns+=`<button class="btn gold" data-e="retry">🔁 เล่นด่านนี้อีกครั้ง</button>`;
   }else{
     const prev=prevStage(ch,st);
-    sub=`ด่านนี้ยากเกินไป ไม่ได้เงิน · ${prev?`กลับไปเก็บเงินที่ด่าน ${prev.ch}-${prev.st} แล้วซื้อหรือผสมทหารให้เก่งขึ้นก่อน`:'ลองจัดทัพใหม่ที่เต๊นท์'}`;
+    sub=`ด่านนี้ยากเกินไป ไม่ได้เงิน · ${prev?`กลับไปเก็บเงินที่ด่าน ${prev.ch}-${prev.st} แล้วซื้อหรือผสมทหารให้เก่งขึ้นก่อน`:'ลองจัดทัพใหม่ที่เต็นท์'}`;
     if(prev) btns+=`<button class="btn main" data-e="prev">⬅️ ไปด่าน ${prev.ch}-${prev.st} (ง่ายกว่า)</button>`;
     if(G.farm&&S.autoNext){
       if(++S.farm.lose<3){
@@ -4506,14 +4626,21 @@ function checkEnd(){
     btns+=`<button class="btn" data-e="retry">🔁 ลองอีกครั้ง</button>`;
   }
   btns+=`<button class="btn" data-e="town">🏰 กลับเมือง</button>`;
+  if(win&&guideStep()===2&&!S.autoNext){ sub=`คริสตัลครบ ${PULL} แล้ว เรียกทหารใหม่ได้ 1 ครั้ง`; btns=`<button class="btn main" data-e="guide">💎 เรียกทหาร</button>`+btns.replace('btn main','btn'); }
   save();
-  $('endCard').innerHTML=`<h2 style="color:${win?TEAM.L.dark:TEAM.R.dark}">${title}</h2>${reward}<p>${sub}</p>${!win&&!S.autoNext&&!['duel','endless'].includes(S.adv.mode)?growHTML():''}<div class="row">${btns}</div>`;
+  $('endCard').innerHTML=`<h2 style="color:${win?TEAM.L.dark:TEAM.R.dark}">${title}</h2>${win?cheerHTML():''}${reward}<p>${sub}</p>${!win&&!S.autoNext&&!['duel','endless'].includes(S.adv.mode)?growHTML():''}<div class="row">${btns}</div>`;
   const showEnd=()=>{ if(S.phase==='over') $('overlay').classList.add('show'); };
   setTimeout(()=>{ if(S.phase!=='over') return; win&&st===STAGES&&!M? storyOnce('o'+ch,showEnd) : showEnd(); }, 500/S.speed);
   log(`════ ${title} ${sub} ════`, win?'L':'R');
   setBanner(title, win?'L':'R');
   renderAll();
   return true;
+}
+/* ทหารที่รอดกระโดดฉลอง พร้อมกระดาษสีพิกเซล */
+function cheerHTML(){
+  const L=uniq(S.g.L).filter(u=>u.hp>0&&u.type!=='shade'); if(!L.length) return '';
+  const C=['#ffc94a','#ff5a5a','#5ad1c0','#8c50e8','#ffffff'], bits=Array.from({length:18},(_,i)=>`<i style="left:${(i*53+7)%98}%;background:${C[i%5]};animation-delay:${-(i*37%24)/10}s"></i>`).join('');
+  return `<div class="cheer" aria-label="ทหารที่รอด ${L.length} ตัว"><div class="cfBits" aria-hidden="true">${bits}</div>${L.map((u,i)=>`<span style="animation-delay:${i*.13}s">${iconSVG(skinOf(u),'L',u.skinVar)}</span>`).join('')}</div>`;
 }
 function prevStage(ch,st){ if(st>1) return {ch,st:st-1}; if(ch>1) return {ch:ch-1,st:STAGES}; return null; }
 function nextStage(ch,st){ return st<STAGES?{ch,st:st+1}:{ch:ch+1,st:1}; }
@@ -4528,6 +4655,7 @@ $('endCard').addEventListener('click',e=>{
   else if(k==='retry'){ enterBattle(S.adv.ch,S.adv.st); }
   else if(k==='grow'){ const a=S.adv; goTown(); BACK=a; goPage(b.dataset.v); }
   else if(k==='town'){ goTown(); }
+  else if(k==='guide'){ goTown(); goPage('pull'); }
   else if(k==='duel'){ goTown(); openDuel(); }
 });
 function autoContinue(){ if(S.adv.mode){ MODES[S.adv.mode].enter(S.hardNext); S.auto=true; return startBattle(); }
@@ -4579,9 +4707,9 @@ function showBadge(u){
   hideBadge(); if(!u) return; const v=views.get(u); if(!v) return;
   const T=UNIT_TYPES[u.type], name=nameOf(u), st=stars(u.star||1);
   const w=Math.max(120, name.length*13+70), y=Math.max(48,v.y-(u.boss?v.topY-6:146));
-  const g=el('g',{id:'badge',transform:`translate(${v.x},${y})`},L_TOP);
+  const bx=inView(v.x,w/2), tip=Math.max(16-w/2,Math.min(w/2-16,v.x-bx)), g=el('g',{id:'badge',transform:`translate(${bx},${y})`},L_TOP);
   g.innerHTML=`<rect x="${-w/2}" y="-30" width="${w}" height="44" rx="10" fill="#fff7e8" stroke="${INK}" stroke-width="3"/>
-    <polygon points="-8,14 8,14 0,24" fill="${INK}"/><polygon points="-5,12 5,12 0,18" fill="#fff7e8"/>
+    <g transform="translate(${tip},0)"><polygon points="-8,14 8,14 0,24" fill="${INK}"/><polygon points="-5,12 5,12 0,18" fill="#fff7e8"/></g>
     <text x="${-w/2+10}" y="-6" font-size="18">${ICON[u.type]}</text>
     <text x="${-w/2+36}" y="-10" font-family="Kanit" font-weight="800" font-size="14" fill="${INK}">${name}</text>
     <text x="${-w/2+36}" y="7" font-family="Kanit" font-weight="800" font-size="12" fill="#d8a23c">${st}<tspan fill="${u.bst?'#1f9a3c':INK}" font-weight="${u.bst?800:600}"> ❤ ${u.hp}/${u.max}${u.bst?` ⚔ ${u.atk}`:''}</tspan></text>`;
@@ -4673,7 +4801,7 @@ const askAct=(t,m,y,cb,red)=>askBox(t,m,y,()=>{ cb(); save(); if(PANEL) renderPa
 ACT.reset=()=>askBox('⚠️ ลบเซฟแล้วเริ่มใหม่?',`ทหาร ฮีโร่ เงิน และด่านทั้งหมดจะหายถาวร${USER?' รวมถึงเซฟในบัญชีที่ล็อกอินอยู่':''} ถ้ายังไม่แน่ใจ ให้คัดลอกรหัสเซฟเก็บไว้ก่อน`,'ลบทั้งหมด',()=>{ G=newSave(); rollShop(); ensureQuests(); save(); closePanel(); goTown(); toast('เริ่มเกมใหม่แล้ว'); });
 
 /* ════════════════════════════════════════════════════════════
-   14.1) ลากจัดทัพ: เต๊นท์ (คลัง ↔ ตาราง) และกระดานก่อนเริ่มสู้ · เมาส์ นิ้ว ปากกา
+   14.1) ลากจัดทัพ: เต็นท์ (คลัง ↔ ตาราง) และกระดานก่อนเริ่มสู้ · เมาส์ นิ้ว ปากกา
    ════════════════════════════════════════════════════════════ */
 let DRAG=null, NO_CLICK=false;                   // DRAG.on = ยกขึ้นมาแล้ว
 function dragBegin(e,d){
@@ -5028,7 +5156,7 @@ function mailAdminHTML(){
   if(t==='to') h+=`<div class="seg"><button class="${MA.all?'on':''}" data-a="maAll" data-v="1">ทุกคน${MA.total?` (${MA.total})`:''}</button><button class="${MA.all?'':'on'}" data-a="maAll" data-v="">เลือกชื่อ (${MA.pick.size})</button></div>`
     +(MA.all?'<p class="hint">ส่งให้ผู้เล่นทุกคนที่มีบัญชีอยู่ตอนนี้ รวมตัวคุณเอง</p><div class="pg"></div>':`<div class="dfind"><input id="maQ" value="${esc(MA.q)}" placeholder="ค้นหาชื่อหรือรหัส" aria-label="ค้นหาผู้เล่น">${MA.pick.size?'<button class="btn sm" data-a="maClear">ล้างที่เลือก</button>':''}</div><div class="pg" style="--w:190px" id="maList" data-pg="mp${esc(MA.q)}">${maList()}</div>`);
   else{ const u=MA.u, sel=(id,L,v)=>`<select id="${id}" aria-label="${id}">${L.map(([k,n])=>`<option value="${k}" ${String(k)===String(v)?'selected':''}>${n}</option>`).join('')}</select>`;
-    h+=`<div class="maF fbCard"><div class="maN">${[['gold','💰','ทอง'],['cry','💎','เพชร'],['shard','🌑','เศษเงา']].map(([k,i,n])=>`<label>${i} ${n}<input type="number" inputmode="numeric" min="0" max="${MA_MAX[k]}" data-ma="${k}" value="${MA[k]||''}" placeholder="0"><small>สูงสุด ${MA_MAX[k].toLocaleString()}</small></label>`).join('')}</div>
+    h+=`<div class="maF fbCard"><div class="maN">${[['gold','💰','ทอง'],['cry','💎','คริสตัล'],['shard','🌑','เศษเงา']].map(([k,i,n])=>`<label>${i} ${n}<input type="number" inputmode="numeric" min="0" max="${MA_MAX[k]}" data-ma="${k}" value="${MA[k]||''}" placeholder="0"><small>สูงสุด ${MA_MAX[k].toLocaleString()}</small></label>`).join('')}</div>
      <div class="maU">${sel('maH',[[0,'ทหาร'],[1,'ฮีโร่']],u.h)}${sel('maT',(u.h?ALLT:ORDER).map(k=>[k,u.h?HEROES[k].name:UNIT_TYPES[k].name]),u.t)}${sel('maS',[1,2,3,4,5].map(s=>[s,'★'+s]),u.s)}${u.h?'':sel('maC',Array.from({length:10},(_,i)=>[i+1,(i+1)+' ตัว']),u.n)}<button class="btn sm main" data-a="maAdd" ${MA.units.length>=10?'disabled':''}>แนบ</button></div>
      ${MA.units.length?`<div class="mlG">${MA.units.map((x,i)=>`<button class="maX" data-a="maDel" data-v="${i}" aria-label="เอาออก">${mailGoods({units:[x]})}<span>✖</span></button>`).join('')}</div>`:''}
      <textarea class="fbText" id="maText" maxlength="${MA_TEXT}" aria-label="ข้อความ" placeholder="ข้อความถึงผู้เล่น (ไม่ใส่ก็ได้)">${esc(MA.text)}</textarea></div>`; }
