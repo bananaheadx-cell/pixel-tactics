@@ -147,7 +147,7 @@ details{margin-top:12px} summary{cursor:pointer;font-weight:800}
 .tag.on{background:#c9f0d2;font-size:12px;padding:1px 6px}
 .ucard.empty{justify-content:center;min-height:66px;color:var(--muted);border-style:dashed;min-width:140px}
 .ucard.pickable,.ucard.pickable2{cursor:pointer}
-.ucard.pickable:hover,.ucard.pickable2:hover{background:#fff2c2}
+@media(hover:hover){.ucard.pickable:hover,.ucard.pickable2:hover{background:#fff2c2}}
 .ucard.chosen{background:#ffe9a6;box-shadow:inset 0 0 0 3px var(--gold);cursor:pointer}
 .ucard.dim{opacity:.45}
 .ucard.preview{background:#eafbe9}
@@ -227,7 +227,7 @@ textarea.code{width:100%;height:70px;font-family:monospace;font-size:11px;border
 .upg .lack,.row .lack{align-self:center}.upg .btn{margin-left:auto}
 .phead .pgold{flex:none;color:var(--ink);background:#ffe9a6;border:3px solid var(--ink);border-radius:999px;padding:1px 12px;font-weight:800;white-space:nowrap}
 .cell[data-id],.ucard.bench{cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.ucard.bench:hover{background:#fff8dc}
+@media(hover:hover){.ucard.bench:hover{background:#fff8dc}}
 body.dragging,body.dragging *{cursor:grabbing!important;user-select:none!important;-webkit-user-select:none!important}
 .cell.can{box-shadow:inset 0 0 0 4px #fff}
 .cell.no{opacity:.45}
@@ -293,7 +293,7 @@ small.ok,.pb small.ok{display:block;text-align:center;color:#2f8f46;font-weight:
 .ucard small.ok{text-align:left}
 .ucard.hero,.cell.hero{background:linear-gradient(180deg,#fff6cf,#ffe08a)}
 .ucard.hero{border-color:#8a5a24;box-shadow:inset 0 0 0 2px #ffc23c}
-.ucard.hero.bench:hover{background:#ffeeb0}
+@media(hover:hover){.ucard.hero.bench:hover{background:#ffeeb0}}
 .bonus .br.hr{background:#fff6dc}
 #town [data-unit],#town [data-unit] *{pointer-events:auto;cursor:pointer}
 #say{pointer-events:none}
@@ -542,7 +542,7 @@ header{flex:none;flex-wrap:nowrap;margin:0;position:relative;z-index:12}
 .dot{position:absolute;top:-3px;right:-1px;min-width:18px;height:19px;padding:0 4px;box-sizing:border-box;background:#e0503e;border:2px solid var(--ink);color:#fff;font:800 11.5px/14px Kanit,sans-serif;text-align:center;z-index:2;pointer-events:none}
 .topbar .stat.shd{background:#e6d6ff}.topbar .stat.ro.full{background:#ffb4a4}
 .rw{display:flex;flex-wrap:nowrap;gap:6px;justify-content:center;align-items:center;margin:4px 0 8px}.rw b{display:inline-flex;align-items:center;gap:4px;border:3px solid var(--ink);background:#ffe9a6;color:var(--ink);font-size:20px;line-height:1.15;padding:2px 10px 4px;white-space:nowrap}.rw .c{background:#dfe4ff}.rw .s{background:#e6d6ff}.rw .t{background:#ffd9c2}.rw .ic{width:22px;height:22px}
-.fav{position:absolute;top:0;right:0;width:30px;height:28px;border:0;background:none;padding:0;font:800 19px/26px Kanit,Tahoma,sans-serif;color:rgba(90,64,48,.32);cursor:pointer;z-index:2}.fav.on{color:#f0a000;text-shadow:0 0 0 #000,1px 1px 0 var(--ink),-1px -1px 0 var(--ink),1px -1px 0 var(--ink),-1px 1px 0 var(--ink)}.fav:hover{color:#ffb820}.ucard:has(.fav) .nm{padding-right:20px}
+.fav{position:absolute;top:0;right:0;width:30px;height:28px;border:0;background:none;padding:0;font:800 19px/26px Kanit,Tahoma,sans-serif;color:rgba(90,64,48,.32);cursor:pointer;z-index:2}.fav.on{color:#f0a000;text-shadow:0 0 0 #000,1px 1px 0 var(--ink),-1px -1px 0 var(--ink),1px -1px 0 var(--ink),-1px 1px 0 var(--ink)}@media(hover:hover){.fav:hover{color:#ffb820}}.ucard:has(.fav) .nm{padding-right:20px}
 #townView{position:relative}.btn.twArr{position:absolute;z-index:10;width:44px;height:52px;min-height:0;padding:0 0 4px;display:grid;place-items:center}.btn.twArr.hide{display:none}.twArr .arw{width:20px;height:23px}#lgTip{position:absolute;z-index:11;display:flex;align-items:center;gap:8px;min-height:46px;padding:5px 12px 7px 10px;border:3px solid var(--ink);clip-path:var(--nc);background:#ffe9a6;color:var(--ink);font:inherit;font-weight:800;font-size:14px;line-height:1.3;text-align:left;cursor:pointer}#lgTip.hide{display:none}#lgTip:hover{background:#fff1c8}#lgTip:focus-visible{outline:3px solid #fff;outline-offset:-6px}#lgTip small{display:block;font-size:12px;font-weight:700}#lgTip svg{flex:none}
 #townNote{position:fixed;z-index:12;transform:translateX(-50%);display:flex;align-items:center;gap:8px;background:#fff1c8;border:3px solid var(--ink);clip-path:var(--nc);padding:4px 6px 6px 12px;font-weight:800;font-size:14px;max-width:min(94vw,600px);line-height:1.2}#townNote.full{background:#ffd0c0}#townNote .btn{flex:none}
 .wvPop{transform-box:fill-box;transform-origin:center;animation:wvPop .55s cubic-bezier(.3,1.7,.5,1)}@keyframes wvPop{0%{transform:scale(.4)}55%{transform:scale(1.18)}100%{transform:scale(1)}}
@@ -583,7 +583,7 @@ header{flex:none;flex-wrap:nowrap;margin:0;position:relative;z-index:12}
 .btn.sm{min-height:40px;font-size:14px;padding:5px 12px 8px}.seg button{min-height:44px;font-size:14.5px}.seg button.on{background-color:#ffc94a}
 .flt input,.flt select,.chapRow select,.tinfo input{min-height:44px}.dock .btn{min-height:46px}.dock{width:142px}.toolbar .btn{min-height:50px}.topbar .chip{min-height:40px}.pgr .btn{min-width:76px;min-height:44px}.dkEnd{justify-content:flex-end}#btnVer{min-height:32px;min-width:52px}
 .term{position:relative}.term::after{content:'';position:absolute;inset:-11px -5px}
-.fav{width:42px;height:40px;display:flex;align-items:flex-start;justify-content:flex-end;padding:5px 6px;font-size:16px;line-height:1}.fav .ic{width:20px;height:20px}.fav:not(.on){opacity:.38;filter:grayscale(1)}.fav:not(.on):hover{opacity:.8}
+.fav{width:42px;height:40px;display:flex;align-items:flex-start;justify-content:flex-end;padding:5px 6px;font-size:16px;line-height:1}.fav .ic{width:20px;height:20px}.fav:not(.on){opacity:.38;filter:grayscale(1)}@media(hover:hover){.fav:not(.on):hover{opacity:.8}}
 .ucard.chosen{background:#ffe27a;box-shadow:inset 0 0 0 4px #e08a1c}.ucard .ui small,.ucard .hint{color:#5c4a3c}
 .cvInfo [data-a=cvgo]{flex:none}.cvInfo .tag.on{font-size:13px}.cvWin{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.cvWin>span{background:var(--paper2);border:2px solid var(--ink);padding:0 8px 1px;font-weight:700}
 body:has(#battleView.hide) #btnSpeed{display:none}
@@ -682,6 +682,34 @@ body:has(#battleView.hide) #btnSpeed{display:none}
 .mCard{display:flex;flex-direction:column;gap:7px;border:3px solid var(--ink);background:#fff6dc;padding:10px 12px 12px;box-shadow:inset 0 -5px 0 #e2c99c;text-align:center;min-width:0}.mCard h4{margin:0;font-size:15px}.mCard h4 small,.mCard>small{color:var(--muted);font-weight:400}.mCard>.btn{margin-top:auto}
 .mPick{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.mPick button{font:inherit;font-size:17px;min-height:38px;border:2px solid var(--ink);background:var(--paper2);padding:0;cursor:pointer}.mPick button.on{background:#ffc94a}
 .mSk{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mSk>div{display:flex;flex-direction:column;align-items:center;gap:3px}.mSk svg{width:92px;height:84px}.mSk .btn{width:100%}.mDc{height:120px;display:flex;align-items:center;justify-content:center;background:#bcd8f0;border:2px solid var(--ink)}.mDc svg{height:112px;max-width:94%}
+/* มือถือแนวตั้ง (V2.9): ตัวหนังสือไม่เล็กกว่า 13 px และเห็นหน้าฮีโร่เต็ม */
+.skBtn{display:none}
+@media(max-width:560px){
+ .hOne{grid-template-rows:minmax(0,calc((100vw - 20px)*.7334)) auto;align-content:center}.hOne .posterBox{aspect-ratio:auto;width:100%;height:100%}.hInfo .skBtn{display:block}.hInfo:not(.sk) .skins{display:none}.hInfo.sk>p{display:none}
+
+ .pin{--f:calc(13px*var(--tz,1));--g:calc(14px*var(--tz,1))}
+ .phead .pgold,.topbar .stat,.dot,.topbar .stat span{font-size:13px}#btnAcc::after,#btnSnd::after,.phead .back::after,#authBar span,#authBar .gbtn,#btnVer,.dock .btn{font-size:13px}#townNote>span{font-size:13px}
+ .toolbar .btn,#deployBtns .btn{font-size:14px;padding-inline:4px}#boardWrap~* small,#modeTag small{font-size:13px}
+ .iIn small,.iIn .term,.iIn .iWv,.iIn p>small{font-size:13px}.iIn .iPow span,.iIn .iPow b{font-size:14px}.iIn .iWin,.iIn .iWin .term,.iIn .iWin b{font-size:14px}.iTop .btn{font-size:14px}.grow button{font-size:13px}
+ .pin .seg button{font-size:var(--f);padding-inline:2px}
+ .pin small,.pin .ucard .ui small,.pin .hint,.pin .hint.keep,.pin .warn,.pin .tag,.pin .stt small,.pin .prz span,.pin .rk,.pin .rk span,.pin .rk b,.pin .dinfo small,.pin .upg small,.pin .upg b,.pin .upg span,.pin .bs span,.pin .bs small,.pin .skB,.pin .skB small,.pin .foes span,.pin .ask p,.pin .decoC em,.pin .dcK b,.pin .dcK span,.pin .dcK u,.pin .cvD b,.pin .hPick button,.pin .skins button,.pin .skins small,.pin .lbSt span,.pin .fbMsg small,.pin .chapRow .btn .lbl,.pin .dmini i b,.pin h3 small,.pin .pity span,.pin .stars{font-size:var(--f)}
+ .pin .ucard .nm{font-size:var(--g);line-height:1.2}.pin .ucard .st{font-size:var(--f);color:#4a382c}.pin .pg>.ucard{padding:5px 4px 8px}.pin .pg>.ucard>svg{width:46px;height:44px;flex-basis:46px}.pin .pg>.ucard .nm{white-space:normal;overflow:visible}.pin .pg>.ucard .nm>.ic{display:none}.pin .pg>.ucard .st{white-space:nowrap;letter-spacing:-.3px}
+ .cell .cs{font-size:calc(13px*var(--tz,1))!important;letter-spacing:-1.5px}
+ .pin .stg button small{line-height:1.2;letter-spacing:-.2px}.pin .stg button{padding:2px 0 5px}
+ .pin .pcIn{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:4px;align-content:center;align-items:center;justify-items:start;text-align:left;font-size:var(--g);line-height:1.2;padding:2px 5px 4px}.pin .pcs.n10 .pcIn>svg{width:42px;height:40px;grid-column:1;grid-row:1/span 6}.pin .pcs.n10 .pcIn>:not(svg){grid-column:2}.pin .pcs.n1 .pcIn{display:flex;text-align:center}.pin .pcIn em{font-size:var(--f)}
+ .pin .pbs .btn{font-size:var(--g)}
+ .pin .lbL{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr))}.pin .lbB{flex-direction:row;font-size:var(--f);gap:1px;padding:1px}.pin .lbB svg{width:26px;height:26px}.pin .lbM,.pin .lbR p,.pin .lbH,.pin .lbH span{font-size:var(--f)}
+  .hInfo{flex-direction:row;flex-wrap:wrap;align-content:center}.hInfo>*{flex:1 1 100%}.hInfo>.btn{flex:1 1 40%;padding-inline:4px;font-size:14px}.hInfo>.row{gap:6px}.hInfo>.row .btn{flex:1 1 40%;padding-inline:4px;font-size:14px}
+ .pin .hPick button{padding-inline:0;letter-spacing:-.5px;font-weight:600}
+ .pin .stg button small{font-size:13px}.stg .nb{display:block}
+ .pin[data-k=gacha] .pull~.pbs{gap:6px}.pull~.pbs .pb{flex:1 1 40%;min-width:0}.pull~.pbs .pb .ok{display:none}.pin .pb small.ok{font-size:var(--f)}.pin .btn.sm{font-size:var(--g)}.pin .pg:not(.papers,.book,.jobs,.skList,.one,.mid){--w:calc(150px*var(--tz,1))}.pin .flt select,.pin .chapRow select{font-size:var(--g)}.pin .flt input{font-size:calc(16px*var(--tz,1))}.pin .dcG b,.pin .dcT b,.pin .dcT span,.pin .decoC b{font-size:var(--f)}.pin .dcK b u{display:block;float:none;margin:0}.pin .rare,.pin .bs b{font-size:var(--f)}#deployBtns #btnUndo,#deployBtns #btnAuto,#deployBtns #btnAutoNext{font-size:13px;letter-spacing:-.3px;padding-inline:2px}.chapRow .lbl{white-space:nowrap}.pin .chapRow .btn.sm{padding-inline:3px}.pin .pcs.n10 .pcIn em{left:1px;right:auto;top:auto;bottom:3px;margin:0;padding:0 4px;line-height:1.3;transform:none}.lkd b,#tipGo b{font-size:13px}
+ .floors.pg{grid-auto-rows:max-content}.stg.hard button:disabled{background:#5a3a4c;color:#ffe6dc}
+ .pin .ucard .st{font-size:var(--g)}.pin .bonus h4,.pin .bonus .term,.pin .bonus .tot span,.pin .pgr b{font-size:max(var(--g),1em)}.pin h3{font-size:calc(16px*var(--tz,1))}.pin .hInfo h3{font-size:20px}.pin .ask .btn,.pin .ask b,.pin .ask label,.pin .dcard .btn,.pin .quest .btn,.pin .upg .btn,.pin .tag.on{font-size:var(--g)}.wvs b,#tipGo>span{font-size:13px}
+ .iIn{--f:calc(13px*var(--tz,1));--g:calc(14px*var(--tz,1))}#intel .iIn small,#intel .iIn .iWv,#intel .iIn small>.term,#intel .iIn .seg button{font-size:var(--f)}#intel .iIn .iPow span,#intel .iIn .iPow b,#intel .iIn .iWin,#intel .iIn .iWin .term,#intel .iIn .iWin b,#intel .iTop .btn{font-size:var(--g)}
+ .towerCard .lore,.towerCard .lore~*{display:none}.pin .towerCard{display:grid;grid-template-columns:1fr 1.5fr;align-items:center;justify-items:center}.towerCard>*{grid-column:1/-1}.towerCard>.btn{grid-column:auto;width:100%;padding-inline:3px}.towerCard>span:first-child{display:none}.towerCard>big{grid-column:1}.towerCard>big+b{grid-column:2}
+ .towerCard{padding:9px;gap:6px}.pin .towerCard,.pin .towerCard .btn{font-size:var(--g)}.towerCard big{font-size:30px}.pin .fl b,.pin .fl span{font-size:var(--g)}.pin .armyRow .btn,.pin .armyRow b{font-size:var(--g)}
+}
+@media(max-width:560px) and (max-height:760px){.hOne~.hint{display:none}}
 </style>
 </head>
 <body>
@@ -2865,8 +2893,8 @@ $('town').addEventListener('mouseleave',()=>townHover());
    11) PANELS
    ════════════════════════════════════════════════════════════ */
 let PANEL=null;
-function openPanel(k){ PANEL=k; TVTAB='shop'; TENT.unit=TENT.pick=null; PAGES={}; hideTerm(); FLT={...FLT0}; EX.ask=EX.old=false; TRAIN.warn=TRAIN.low=false; GACHA.res=null; sfx('pick'); $('panel').classList.add('show'); renderPanel(); }
-function closePanel(){ PANEL=null; $('panelBg').dataset.k=''; hideTerm(); $('panel').classList.remove('show'); renderTown(); }
+function openPanel(k){ PANEL=k; TVTAB='shop'; TENT.unit=TENT.pick=null; PAGES={}; hideTerm(); FLT={...FLT0}; FAV_AT.k=''; GACHA.skin=false; EX.ask=EX.old=false; TRAIN.warn=TRAIN.low=false; GACHA.res=null; sfx('pick'); $('panel').classList.add('show'); renderPanel(); }
+function closePanel(){ PANEL=null; FL_AT=0; $('panelBg').dataset.k=''; hideTerm(); $('panel').classList.remove('show'); renderTown(); }
 /* ── ฉากเต็มจอ: แบ่งหน้าให้พอดีจอแทนการเลื่อน ──
    .pg = ตะแกรงที่กินที่ที่เหลือ ถ้าของเกินจะขึ้นปุ่มพลิกหน้า · ถ้าส่วนอื่นยังล้น จะย่อทั้งหน้าลงทีละนิด */
 let PAGES={};
@@ -2880,8 +2908,8 @@ function paginate(el){
   const gap=R[cols]?Math.max(0,R[cols].top-Math.max(...R.slice(0,cols).map(r=>r.bottom))):0, H=()=>el.getBoundingClientRect().height, last=Math.max(...R.map(r=>r.bottom))-Math.min(...R.map(r=>r.top));
   if(last<=H()+1) return true;
   const p=document.createElement('div'); p.className='pgr'; p.innerHTML=`<button class="btn sm" data-pgd="-1" aria-label="หน้าก่อน">${ARW(-1)}</button><b></b><button class="btn sm" data-pgd="1" aria-label="หน้าถัดไป">${ARW(1)}</button>`; el.after(p);
-  const rows=Math.max(1,Math.floor((H()+gap+1)/(rowH+gap))), pg=[]; { let y=1e9; for(let i=0;i<it.length;i+=cols){ const h=Math.max(...R.slice(i,i+cols).map(r=>r.height)); if(y+h>H()+1){ pg.push(i); y=0; } y+=h+gap; } pg.push(it.length); }   // แบ่งหน้าตามความสูงจริงของแต่ละแถว
-  const n=pg.length-1, k=pgKey(el), at=PAGES[k]=Math.max(0,Math.min(n-1,PAGES[k]||0));
+  const rows=Math.max(1,Math.floor((H()+gap+1)/(rowH+gap))), pg=[]; { let y=1e9; for(let i=0;i<it.length;i+=cols){ const h=Math.max(...R.slice(i,i+cols).map(r=>r.height)); if(y+h>H()+1){ pg.push(i); y=0; } y+=h+gap; } pg.push(it.length); if(el.dataset.pg==='fl') pg.splice(0,pg.length,0,...it.map((x,i)=>i).filter(i=>i&&(it.length-i)%rows===0),it.length); }   // หอคอยนับหน้าจากชั้นล่าง · แบ่งหน้าตามความสูงจริงของแต่ละแถว
+  const n=pg.length-1, k=pgKey(el); if(el.dataset.pg==='fl'&&FL_GO>=0) PAGES[k]=pg.findIndex((x,i)=>FL_GO>=x&&FL_GO<pg[i+1]); const at=PAGES[k]=Math.max(0,Math.min(n-1,PAGES[k]||0));
   it.forEach((x,i)=>{ if(i<pg[at]||i>=pg[at+1]) x.style.display='none'; }); p.children[1].textContent=`${at+1} / ${n}`; p.children[0].disabled=!at; p.children[2].disabled=at>=n-1; el._pg={k,n};
   return rowH<=H()+1&&rows>=Math.min(need,el.closest('.tight')?1:+el.dataset.min||1);
 }
@@ -2895,7 +2923,7 @@ function fitPanel(){
     const ok=pages.map(paginate).every(Boolean); if(ok&&cols.every(c=>c.scrollHeight<=c.clientHeight+1)) break;
   }
 }
-function flipPage(d,at){ const el=at||$('panelBox').querySelector('.pgr')?.previousElementSibling; if(!el?._pg||!el.nextElementSibling?.classList.contains('pgr')) return; const {k,n}=el._pg, to=Math.max(0,Math.min(n-1,(PAGES[k]||0)+d)); if(to===PAGES[k]) return; PAGES[k]=to; sfx('pick'); paginate(el); }
+function flipPage(d,at){ const el=at||$('panelBox').querySelector('.pgr')?.previousElementSibling; if(!el?._pg||!el.nextElementSibling?.classList.contains('pgr')) return; const {k,n}=el._pg, to=Math.max(0,Math.min(n-1,(PAGES[k]||0)+d)); if(to===PAGES[k]) return; PAGES[k]=to; sfx('pick'); FL_GO=-1; paginate(el); }
 $('panelBox').addEventListener('click',e=>{ const b=e.target.closest('[data-pgd]'); if(b) flipPage(+b.dataset.pgd,b.parentNode.previousElementSibling); });
 { let w=0, sx=null, sy=0; const pgAt=e=>{ const p=e.target.closest?.('.pg'); return p&&p.nextElementSibling?.classList.contains('pgr')?p:null; };
   $('panelBox').addEventListener('wheel',e=>{ if(e.target.closest('.fbMsg,textarea')||Date.now()-w<220||Math.abs(e.deltaY)<4) return; w=Date.now(); flipPage(Math.sign(e.deltaY),pgAt(e)); },{passive:true});
@@ -2940,7 +2968,7 @@ function fitBattle(){
   const v=$('battleView'); if(v.classList.contains('hide')) return; emoWalk($('hud')); emoWalk($('deployBtns')); emoWalk($('autoBtns')); const side=getComputedStyle(v).gridTemplateColumns.split(' ').length>1, H=v.clientHeight-$('hud').offsetHeight-$('deployBtns').offsetHeight-12, W=v.clientWidth;
   setNarrow(!side&&W<=560); const w=side?Math.min(W-Math.max(FRAMED?300:290,W*(FRAMED?.2:.23)),H/.54):Math.min(W,NARROW?H*.62*NVW/VB_H:H*.62/.54); v.style.setProperty('--bw',Math.floor(w)+'px'); fitIntel();
 }
-function fitIntel(){ const o=$('intel'), i=o.firstElementChild; if(!i||o.classList.contains('hide')) return; emoWalk(i); for(const [z,k] of [...(o.clientWidth>400?[[o.clientWidth/330,''],[o.clientWidth/370,'']]:[]),...(innerWidth>900?[[1,''],[.92,''],[.88,'c1'],[.84,'c1 c2'],[.76,'c1 c2'],[.66,'c1 c2 c3']]:[[1,''],[1,'c1'],[1,'c1 c2'],[1,'c1 c2 c4'],[.92,'c1 c2 c4'],[.84,'c1 c2 c4'],[.76,'c1 c2 c4'],[1,'c1 c2 c3'],[.92,'c1 c2 c3'],[.84,'c1 c2 c3'],[.76,'c1 c2 c3'],[.66,'c1 c2 c3']])]){ i.style.zoom=z; i.className='iIn '+k; if(i.getBoundingClientRect().height<=o.getBoundingClientRect().height+1) break; } }
+function fitIntel(){ const o=$('intel'), i=o.firstElementChild; if(!i||o.classList.contains('hide')) return; emoWalk(i); for(const [z,k] of [...(o.clientWidth>400?[[o.clientWidth/330,''],[o.clientWidth/370,'']]:[]),...(innerWidth>900?[[1,''],[.92,''],[.88,'c1'],[.84,'c1 c2'],[.76,'c1 c2'],[.66,'c1 c2 c3']]:[[1,''],[1,'c1'],[1,'c1 c2'],[1,'c1 c2 c4'],[.92,'c1 c2 c4'],[.84,'c1 c2 c4'],[.76,'c1 c2 c4'],[1,'c1 c2 c3'],[.92,'c1 c2 c3'],[.84,'c1 c2 c3'],[.76,'c1 c2 c3'],[.66,'c1 c2 c3']])]){ i.style.zoom=z; i.style.setProperty('--tz',(1/Math.min(1,z)).toFixed(3)); i.className='iIn '+k; if(i.getBoundingClientRect().height<=o.getBoundingClientRect().height+1) break; } }
 new ResizeObserver(()=>fitIntel()).observe($('side'));   // ป้ายข้อความขึ้นสองบรรทัดแล้วที่ของแผงหดลง: จัดขนาดใหม่
 let fitT=0; addEventListener('resize',()=>{ cancelAnimationFrame(fitT); fitT=requestAnimationFrame(()=>{ fitTown(); fitBattle(); fitPanel(); }); });
 document.fonts?.ready?.then?.(()=>{ fitTown(); fitBattle(); fitPanel(); });
@@ -2964,7 +2992,7 @@ function unitCard(u, extra='', cls=''){
     <div class="stars s${u.star}">${stars(u.star)}</div><div class="st">❤ <span class="${u.boost?'gr':''}">${s.hp}</span> · ⚔ <span class="${u.boost?'gr':''}">${s.atk}</span></div>${need?`<div class="st">ตัวซ้ำ ${u.dup||0}/${need}</div>`:''}${tags}${extra}</div></div>`;
 }
 /* ติดดาว: จับก่อนตัวการ์ด ไม่ให้กลายเป็นเลือกหรือลาก */
-['pointerdown','click'].forEach(ev=>document.addEventListener(ev,e=>{ const b=e.target.closest?.('[data-fav]'); if(!b) return; e.stopPropagation(); if(ev!=='click') return; const u=unitById(+b.dataset.fav); if(!u) return; if(u.fav) delete u.fav; else u.fav=1; EX.sel.delete(u.id); sfx('pick'); toast(u.fav?`🔒 ล็อก ${uName(u)} แล้ว จะไม่ถูกขาย แลก ส่งสงคราม หรือใช้ผสม`:`ปลดล็อก ${uName(u)} แล้ว`); save(); renderPanel(); },true));
+['pointerdown','click'].forEach(ev=>document.addEventListener(ev,e=>{ const b=e.target.closest?.('[data-fav]'); if(!b) return; e.stopPropagation(); if(ev!=='click') return; const u=unitById(+b.dataset.fav); if(!u) return; if(!FAV_AT.m.has(u.id)) FAV_AT.m.set(u.id,u.fav||0); if(u.fav) delete u.fav; else u.fav=1; EX.sel.delete(u.id); sfx('pick'); toast(u.fav?`🔒 ล็อก ${uName(u)} แล้ว จะไม่ถูกขาย แลก ส่งสงคราม หรือใช้ผสม`:`ปลดล็อก ${uName(u)} แล้ว`); save(); renderPanel(); },true));
 function renderPanel(){
   const k=PANEL; if(!k) return; dragEnd();
   const B=BUILDINGS.find(b=>b.k===k)||EXTRA_PANELS[k];
@@ -3491,13 +3519,15 @@ function modeTabs(k,hard){ return `<div class="seg">${[['battle','🗺️ เน
 ACT.mode=v=>{ PANEL=v; if(v==='duel'&&!DU.busy) loadDuel(); };
 const armyPick=()=>{ const n=Object.keys(G.presets[G.active].slots).length;
   return `<div class="armyRow"><b>ทัพออกรบ</b><div class="seg">${G.presets.map((p,i)=>`<button class="${G.active===i?'on':''}" data-a="bact" data-v="${i}">${esc(p.name)} (${Object.keys(p.slots).length})</button>`).join('')}</div><button class="btn sm" data-a="goto" data-v="tent">จัดทัพ</button></div>${n?'':'<p class="warn">⚠️ ทัพนี้ยังไม่มีทหาร ไปจัดที่เต็นท์ก่อน</p>'}`; };
+const PHONE=matchMedia('(max-width:560px)'); let FL_AT=0, FL_GO=-1;      // มือถือ: รายการชั้นแบ่งหน้าแทนการย่อ เปิดมาที่หน้าของชั้นถัดไป
 function towerHTML(){
   if(!towerOpen()) return modeTabs('tower')+`<p class="warn">🔒 หอคอยเปิดเมื่อผ่านบทที่ ${TOWER_OPEN} (${CHAPTERS[TOWER_OPEN-1].name})</p><p class="hint">ชั้นละ 1 ด่าน ทุก 10 ชั้นเจอบอส ปีนได้ไม่จำกัด</p>`;
   const T=G.tower, f=T.cur, base=towerCamp(f), ch=towerCh(f); let fl='';
   for(let i=base+9;i>=base;i--) fl+=`<div class="fl ${i<f?'done':i===f?'cur':''} ${i%10===0?'boss':''}"><b>${i%10===0?'👑':''} ${i}</b><span>${i===f?'⚔️ อยู่ตรงนี้':i<f?'✔ ผ่านแล้ว':i%10===0?CHAPTERS[ch-1].boss:''}</span><small>${i>T.best?`💰${towerGold(i)} 💎${towerCry(i)}${i%10===0?` 🎫${TOWER_TIC} 🌑${TOWER_SHARD}`:''}`:'รับรางวัลแล้ว'}</small></div>`;
+  if(PHONE.matches&&FL_AT!==f){ FL_AT=f; FL_GO=base+9-f; }
   const R=towerRule(f), W=towerWaves(f), wk=towerWeekly();
   return modeTabs('tower')+`<div class="two" style="--l:340px"><div class="col" style="justify-content:center"><div class="towerCard"><span>ชั้นถัดไป</span><big>🗼 ${f}</big><b>สูงสุดที่เคยถึง: ชั้น ${T.best}</b><button class="btn main" data-a="climb">⚔️ ขึ้นชั้น ${f}</button><button class="btn gold" data-a="towWeek" ${wk?'':'disabled'}>${wk?`🎁 รับโบนัสสัปดาห์นี้ 💎${wk.toLocaleString()}`:T.best?'รับโบนัสสัปดาห์นี้แล้ว':'🎁 ผ่านชั้นแรกเพื่อรับโบนัส'}</button>${W>1?`<b>🌊 ชั้นนี้สู้ต่อเนื่อง ${W} wave</b>`:''}${R?`<b>📜 กติกา: ${R.txt}</b>`:''}<small>แพ้แล้วกลับจุดพักชั้น ${base} · ทุก 5 ชั้นได้ 1 แต้มทักษะ<br>โบนัสสัปดาห์ละ 💎${TOWER_WEEK} × ชั้นสูงสุด เริ่มใหม่ทุกวันจันทร์<br>ชั้น 50 100 150 ... ได้คริสตัลพิเศษ 💎${TOWER_BIG.toLocaleString()}${G.tw.old?`<br>สถิติหอเก่า: ชั้น ${G.tw.old}`:''}</small><small class="lore">ผู้สร้างมหาโกเลมสร้างหอนี้ไว้ให้กิลด์รุ่นหลังซ้อม แต่ละชั้นคือความทรงจำของศึกเก่า</small></div></div>
-   <div class="col"><div class="floors pg" data-np="1">${fl}</div></div></div>${armyPick()}`;
+   <div class="col"><div class="floors pg" ${PHONE.matches?'data-pg="fl"':'data-np="1"'}>${fl}</div></div></div>${armyPick()}`;
 }
 ACT.climb=()=>{ if(!towerOpen()||!needTeam()) return; PANEL=null; $('panel').classList.remove('show'); S.farm={n:0,gold:0,lose:0}; S.autoNext=false; MODES.tower.enter(); };
 
@@ -3912,7 +3942,7 @@ function takePull(r){                                 // ใส่ของเ�
   return {type:h.type,star:h.star,hero:1,sure:r.sure,note:`ตัวซ้ำ ${h.dup}/${need}`};
 }
 let GACHA={res:null, anim:false, tab:'pull', see:null};
-ACT.gtab=v=>{ GACHA.tab=v; }; ACT.gsee=v=>{ GACHA.see=v; };
+ACT.gtab=v=>{ GACHA.tab=v; GACHA.skin=false; }; ACT.gskin=()=>{ GACHA.skin=!GACHA.skin; sfx('pick'); }; ACT.gsee=v=>{ GACHA.see=v; };
 function pull(n){
   const cost=PULL*n; if(G.cry<cost) return null; G.cry-=cost;
   const out=[]; let top=false;
@@ -3955,7 +3985,7 @@ function heroPoster(t,cur){
      <path fill="#140c1c" d="M${x-15} 164h30v11h-30z"/><path fill="${on?'#ffd23f':'#fff6dc'}" d="M${x-14} 165h28v9h-28z"/><text x="${x}" y="172.4">★${f}</text>`; };
   let fade=''; for(let i=0;i<8;i++) fade+=`<rect y="${112+i*8}" width="240" height="${i===7?8:8}" fill="#0c0824" opacity="${(.12+i*.1).toFixed(2)}"/>`;
   const [bg,bolt,hero,eye]=PCACHE[t]=PCACHE[t]||PORTRAIT[t].map(l=>pxPaths(l));
-  return `<svg class="poster hp" viewBox="0 0 240 176" role="img" aria-label="ภาพ${HEROES[t].name} พร้อมร่าง 1 ดาว 3 ดาว และ 5 ดาว" shape-rendering="crispEdges">${bg}<g class="hpB">${bolt}</g>${hero}<g class="hpE">${eye}</g>${fade}
+  return `<svg class="poster hp" viewBox="0 0 240 176" preserveAspectRatio="xMidYMin slice" role="img" aria-label="ภาพ${HEROES[t].name} พร้อมร่าง 1 ดาว 3 ดาว และ 5 ดาว" shape-rendering="crispEdges">${bg}<g class="hpB">${bolt}</g>${hero}<g class="hpE">${eye}</g>${fade}
    <path fill="#ffd23f" d="M78 138h3v2h3v2h3v2h-3v2h-3v2h-3zM152 138h3v2h3v2h3v2h-3v2h-3v2h-3z"/><g font-family="Kanit,Tahoma,sans-serif" font-weight="800" font-size="7.5" fill="#5a2818" text-anchor="middle">${fig(1,44,0)}${fig(3,120,1)}${fig(5,196,2)}</g></svg>`;
 }
 const skinKeys=t=>['',...Object.keys(HSKIN).filter(k=>!HSKIN[k].m||G.hown[t+':'+k])];
@@ -3991,7 +4021,7 @@ function gachaHTML(){
    <div class="pg mid" style="--w:300px" data-pg="src">${[['ผ่านด่านครั้งแรก',`💎${CRY.first[0]} · บอส 💎${CRY.first[1]}`],['เล่นด่านซ้ำ',`💎${CRY.rep[0]} · บอส 💎${CRY.rep[1]} (วันนี้เหลือ ${cryLeft()}/${CRY.cap})`],['ขึ้นหอคอยชั้นใหม่',`💎${CRY.tower[0]} · ชั้นที่ 10 20 30 ได้ 💎${CRY.tower[1]} · ทุก 50 ชั้นเพิ่ม 💎${TOWER_BIG.toLocaleString()}`],['โบนัสหอคอยรายสัปดาห์',`💎${TOWER_WEEK} × ชั้นสูงสุด`],['ด่านโหมดยากครั้งแรก',`💎${CRY.hard[0]} · บอส 💎${CRY.hard[1]}`],['ชนะดวล',`💎${DUEL.win} (วันละ ${DUEL.day} ครั้ง) · อันดับสัปดาห์สูงสุด 💎${DUEL.prize[0][1]}`],['แลกทหารที่ไม่ใช้',`★1-★5 = 💎${EXCH.join(' / ')} (ที่หีบ)`]].map(([a,b])=>`<div class="stt"><small>${a}</small><b style="font-size:15px">${b}</b></div>`).join('')}</div>`;
   if(GACHA.tab==='hero'){ const t=GACHA.see||g.target||ORDER[0], h=heroOf(t), on=g.target===t, H=HEROES[t], need=h&&h.star<MAX_STAR?HERO_DUP[h.star-1]:0;
     return tabs+`<div class="hPick">${ORDER.map(x=>`<button class="${x===t?'on':''} ${heroOf(x)?'':'no'}" data-a="gsee" data-v="${x}" aria-label="${HEROES[x].name}">${iconSVG('h'+x+'5')}${g.target===x?'🎯':''}${nick(x)}</button>`).join('')}</div>
-     <div class="hOne"><div class="posterBox">${heroPoster(t,h?formOf(h.star):0)}</div><div class="hInfo"><h3>${ICON[t]} ${H.name}</h3><span class="cls">${UNIT_TYPES[t].name} · ${term('lore_'+t,'📖 ประวัติ')}</span><p><b>${H.skill}:</b> ${H.ds}</p>${H.ps?`<p><b>ติดตัว:</b> ${H.ps}</p>`:''}<span>${h?`<span class="stars s${h.star}">${stars(h.star)}</span> ${need?`ตัวซ้ำ ${h.dup}/${need} ถึง ★${h.star+1}`:'ดาวเต็มแล้ว'}`:'ยังไม่มีฮีโร่ตัวนี้'}</span><button class="btn ${on?'gold':'main'}" data-a="gtarget" data-v="${t}" aria-pressed="${on}">${on?'🎯 เป้าหมายอยู่':'🎯 ตั้งเป็นเป้าหมาย'}</button>${h?skinRow(t,h):''}</div></div>
+     <div class="hOne"><div class="posterBox">${heroPoster(t,h?formOf(h.star):0)}</div><div class="hInfo${GACHA.skin&&h?' sk':''}"><h3>${ICON[t]} ${H.name}</h3><span class="cls">${UNIT_TYPES[t].name} · ${term('lore_'+t,'📖 ประวัติ')}</span><p><b>${H.skill}:</b> ${H.ds}</p>${H.ps?`<p><b>ติดตัว:</b> ${H.ps}</p>`:''}<span>${h?`<span class="stars s${h.star}">${stars(h.star)}</span> ${need?`ตัวซ้ำ ${h.dup}/${need} ถึง ★${h.star+1}`:'ดาวเต็มแล้ว'}`:'ยังไม่มีฮีโร่ตัวนี้'}</span><button class="btn ${on?'gold':'main'}" data-a="gtarget" data-v="${t}" aria-pressed="${on}">${on?'🎯 เป้าหมายอยู่':'🎯 ตั้งเป็นเป้าหมาย'}</button>${h?`<button class="btn skBtn" data-a="gskin" aria-expanded="${!!GACHA.skin}">${GACHA.skin?'📖 ข้อมูลฮีโร่':'🎨 ชุดสี'}</button>`+skinRow(t,h):''}</div></div>
      <p class="hint">ได้ฮีโร่ทีไร มีโอกาสครึ่งหนึ่งเป็น${term('target','เป้าหมาย')} ถ้าได้จากการันตีเป็นเป้าหมายแน่นอน · ใส่ได้ทัพละ ${MAX_HEROES} ตัว</p>`; }
   return tabs+`<div class="gPoster">${posterSVG()}</div><p class="hint lore">คริสตัลคือความกล้าที่ตกผลึกหลังชนะศึก ฮีโร่ได้ยินมันเหมือนเสียงเรียกชื่อ</p>
    <div class="pity"><div><b>${term('pity','การันตีฮีโร่')}ในอีก ${left} ครั้ง</b><span>${g.target?`🎯 เป้าหมาย: ${HEROES[g.target].name}`:'ยังไม่ได้เลือกฮีโร่เป้าหมาย'}</span></div><div class="bar"><i style="width:${Math.round(g.pity/PITY*100)}%"></i></div></div>
@@ -4032,11 +4062,13 @@ $('panelBox').addEventListener('click',e=>{ const c=PANEL==='chest'&&CHEST_TAB==
 /* ════════════════════════════════════════════════════════════
    11.2) ค้นหา/กรอง/เรียงทหาร · คำอธิบายศัพท์
    ════════════════════════════════════════════════════════════ */
-const FLT0={q:'',type:'all',star:'0',sort:'star'}; let FLT={...FLT0};
+const FLT0={q:'',type:'all',star:'0',sort:'star'}; let FLT={...FLT0}; const FAV_AT={k:'',m:new Map()};
 function fltApply(list){
   const q=FLT.q.trim().toLowerCase(), key={star:u=>u.star*100+(u.hero?50:0), power:rosterPower, type:u=>-ALLT.indexOf(u.type)*10+u.star, new:u=>u.id}[FLT.sort];
+  const at=JSON.stringify([PANEL,FLT,CHEST_TAB,TRAIN.tab,TENT.p]); if(FAV_AT.k!==at){ FAV_AT.k=at; FAV_AT.m.clear(); }
+  const fav=u=>FAV_AT.m.has(u.id)?FAV_AT.m.get(u.id):u.fav||0;   // เพิ่งกดล็อกหรือปลด: ให้การ์ดอยู่ที่เดิมก่อน กดซ้ำจะได้โดนตัวเดิม
   return list.filter(u=>(FLT.type==='all'||FLT.type==='hero'&&u.hero||u.type===FLT.type)&&(FLT.star==='0'||u.star===+FLT.star)&&(!q||(uName(u)+' '+UNIT_TYPES[u.type].name+' '+UNIT_TYPES[u.type].role).toLowerCase().includes(q)))
-    .sort((a,b)=>(b.fav||0)-(a.fav||0)||key(b)-key(a)||b.star-a.star||ALLT.indexOf(a.type)-ALLT.indexOf(b.type));
+    .sort((a,b)=>fav(b)-fav(a)||key(b)-key(a)||b.star-a.star||ALLT.indexOf(a.type)-ALLT.indexOf(b.type));
 }
 function fltBar(hero){
   const o=(v,n,c)=>`<option value="${v}" ${String(c)===String(v)?'selected':''}>${n}</option>`;
@@ -4554,6 +4586,11 @@ function libHTML(){
 }
 /* ── ประวัติอัปเดต: อัปเดตทุกครั้งให้เพิ่มรายการใหม่ไว้บนสุด ── */
 const CHANGELOG=[
+  {v:'2.9', t:'อ่านง่ายขึ้นบนมือถือ', L:[
+    ['🔒 ปุ่มล็อกไม่กระโดด','กดล็อกแล้วการ์ดอยู่ที่เดิม กดซ้ำเพื่อปลดได้เลย ตัวที่ล็อกจะเรียงไปหน้าสุดเมื่อเปิดหน้านั้นใหม่'],
+    ['🔎 ตัวหนังสือใหญ่ขึ้น','ทุกหน้าในมือถือแนวตั้งอ่านง่ายขึ้น รายการชั้นหอคอยแบ่งเป็นหน้าแทนการย่อ'],
+    ['👑 เห็นหน้าฮีโร่เต็มๆ','หน้าฮีโร่ 7 และตู้เงาบนมือถือแสดงภาพใหญ่ขึ้น ชุดสีย้ายไปอยู่หลังปุ่มชุดสี'],
+  ]},
   {v:'2.8', t:'พ่อค้าเร่มาเยือน', L:[
     ['🎒 พ่อค้าเร่ประจำสัปดาห์','เปิดเมื่อถึงบทที่ 5 ยืนอยู่บนทางหน้าลานเรียกทหาร ของเปลี่ยนทุกวันจันทร์'],
     ['⭐ เลือกอาชีพทหารเองได้','สัปดาห์ละ 1 ตัว ★3 และถึงบทที่ 8 เป็น ★4'],
